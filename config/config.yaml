@@ -1,0 +1,62 @@
+# Graphify 配置文件 v2.3
+# wiki_link_builder.py 和 note_collector.py 共用
+
+# 语义匹配规则（用于 wiki_link_builder.py）
+semantic_groups:
+  智慧:
+    keywords: [智慧, 道理, 开窍, 顿悟]
+  认知:
+    keywords: [认知, 体系, 转变, 开窍]
+  创造力:
+    keywords: [创造力, 创造]
+  时间:
+    keywords: [时间, 意识, 精神]
+  沟通:
+    keywords: [沟通, 道理, 包装]
+  悲剧:
+    keywords: [悲剧, 苦难, 表达]
+  生命:
+    keywords: [生命, 活着, 死亡]
+  哲学:
+    keywords: [哲学, 思考, 反思]
+
+# 分类规则（用于 note_collector.py）
+categories:
+  Knowledge:
+    keywords: [知识, 概念, 原理, 方法, 技巧, 理论, AI, LLM, 架构, 设计]
+    subcategories:
+      Wisdom:
+        keywords: [智慧, 认知, 哲学, 思考, 道理, 人生, 顿悟]
+      AI-ML:
+        keywords: [AI, 机器学习, LLM, 模型, Agent, 神经网络]
+      Architecture:
+        keywords: [架构, 系统设计, 分布式, 微服务]
+      Tools:
+        keywords: [工具, 技巧, Obsidian, Git, Python]
+      Research:
+        keywords: [研究, 论文, 实验, 方法论]
+  Projects:
+    keywords: [项目, 开发, 实现, 集成, 部署, Graphify, Hermes]
+    subcategories:
+      Graphify:
+        keywords: [Graphify, 图谱, 知识图谱]
+      Hermes-Agent:
+        keywords: [Hermes, Agent, 飞书]
+      Integration:
+        keywords: [集成, 对接, API]
+  Materials:
+    keywords: []
+    subcategories:
+      Articles:
+        keywords: [文章, 收藏]
+      Feishu:
+        keywords: [飞书]
+      References:
+        keywords: [参考, API文档]
+  System:
+    keywords: [系统, 配置, 核心, 设计理念, SOUL]
+    subcategories:
+      Core:
+        keywords: [核心, SOUL, 设计理念]
+      Config:
+        keywords: [配置, 技能]

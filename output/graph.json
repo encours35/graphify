@@ -1,0 +1,7218 @@
+{
+ "nodes": [
+  {
+   "id": 1,
+   "label": "index",
+   "group": "General",
+   "tooltip": "# Index du wiki\n\nCatalogue *orienté contenu* de tout le wiki. Mis à jour à chaque **ingest**.\nForm",
+   "file_path": "index.md",
+   "type": "schema",
+   "wiki_links": [
+    "Nom",
+    "Hermes-Agent",
+    "Obsidian",
+    "Site-Poursavoirfaire-Symfony",
+    "Hermes-Agent-Obsidian-Integration",
+    "Second-Cerveau-IA-Obsidian",
+    "Obsidian-as-Note-Layer",
+    "Liens-internes-Obsidian",
+    "Note",
+    "Modules-principaux-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Memory-Providers-Hermes",
+    "Skills-System-Hermes",
+    "Installation-Hermes",
+    "Managed-Scope-Hermes",
+    "Vue-Graphique-Couleurs-Obsidian",
+    "Agents-IA-Obsidian-Graphify",
+    "Overview",
+    "wifi-tools-Overview",
+    "aircrack-ng",
+    "bully",
+    "pixiedust-ibm",
+    "Pyrit",
+    "wifite2",
+    "checkairmon",
+    "dico-john",
+    "captures",
+    "Hermes-Agent-Obsidian-Setup",
+    "Sessions-Index",
+    "Sessions-Hermes_Agent",
+    "Sessions-Obsidian___Vault",
+    "pentest-Overview",
+    "wep-crack",
+    "wpa-crack",
+    "airolib-ng",
+    "mac-spoofing",
+    "john-the-ripper",
+    "crunch",
+    "loic",
+    "gerix",
+    "backtrack",
+    "krack-detector",
+    "rtl8723be-driver",
+    "awus036-fix",
+    "secu-hardening",
+    "wireshark-tshark",
+    "shodan",
+    "SID",
+    "Sessions-Index",
+    "Sessions-Index",
+    "shodan",
+    "wep-vs-wpa",
+    "cheat-sheet",
+    "pentest-dashboard"
+   ],
+   "wikiLinks": [],
+   "connections": 54
+  },
+  {
+   "id": 2,
+   "label": "default",
+   "group": "General",
+   "tooltip": "# Bienvenue dans le second cerveau 🧠\n\nCeci est le vault Obsidian piloté par Hermes, structuré sur",
+   "file_path": "default.md",
+   "type": "daily",
+   "wiki_links": [
+    "README",
+    "index",
+    "log",
+    "wiki/topics/Overview"
+   ],
+   "wikiLinks": [],
+   "connections": 4
+  },
+  {
+   "id": 3,
+   "label": "SOURCES",
+   "group": "General",
+   "tooltip": "# Sources\n\nRéférences ayant servi à construire / alimenter ce vault. Format :\n`- [[type]] Titre —",
+   "file_path": "SOURCES.md",
+   "type": "schema",
+   "wiki_links": [
+    "type",
+    "Hermes-Agent",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Hermes-Agent-Obsidian-Setup",
+    "Obsidian",
+    "Liens-internes-Obsidian",
+    "Modules-principaux-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Memory-Providers-Hermes",
+    "Skills-System-Hermes",
+    "Installation-Hermes",
+    "Managed-Scope-Hermes"
+   ],
+   "wikiLinks": [],
+   "connections": 13
+  },
+  {
+   "id": 4,
+   "label": "log",
+   "group": "General",
+   "tooltip": "# Log du wiki\n\nJournal *chronologique* et *append-only*. Chaque entrée commence par un préfixe con",
+   "file_path": "log.md",
+   "type": "schema",
+   "wiki_links": [
+    "Graph-First-Recall-Skill",
+    "Agents-IA-Obsidian-Graphify",
+    "Memory-Providers-Hermes",
+    "Skills-System-Hermes",
+    "Installation-Hermes",
+    "Managed-Scope-Hermes",
+    "Obsidian",
+    "Liens-internes-Obsidian",
+    "Modules-principaux-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Overview",
+    "Hermes-Agent",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Hermes-Agent-Obsidian-Setup",
+    "Overview",
+    "Vue-Graphique-Couleurs-Obsidian",
+    "Obsidian",
+    "Modules-principaux-Obsidian",
+    "SID",
+    "bully",
+    "pixiedust-pixiewps",
+    "wifi-tools-Overview",
+    "aircrack-ng",
+    "bully",
+    "Pyrit",
+    "wifite2",
+    "checkairmon",
+    "dico-john",
+    "captures",
+    "pentest-Overview",
+    "wep-crack",
+    "wpa-crack",
+    "airolib-ng",
+    "mac-spoofing",
+    "john-the-ripper",
+    "crunch",
+    "loic",
+    "gerix",
+    "backtrack",
+    "krack-detector",
+    "rtl8723be-driver",
+    "awus036-fix",
+    "secu-hardening",
+    "wireshark-tshark",
+    "shodan",
+    "wifite2",
+    "shodan",
+    "wep-vs-wpa",
+    "cheat-sheet",
+    "audit-wifi-aaz",
+    "PixieDust (IBM) — dossier non-WiFi",
+    "pixiedust-ibm",
+    "wifi-tools-Overview",
+    "pentest-Overview",
+    "pixiedust-ibm",
+    "pentest-dashboard",
+    "pentest-dashboard",
+    "pentest-dashboard",
+    "^^ bloc",
+    "Fichier.png",
+    "Agents-IA-Obsidian-Graphify",
+    "Obsidian",
+    "Second-Cerveau-IA-Obsidian",
+    "Obsidian-as-Note-Layer",
+    "Modules-principaux-Obsidian",
+    "Liens-internes-Obsidian",
+    "...",
+    "Cible",
+    "Agents-IA-Obsidian-Graphify",
+    "pixiedust-pixiewps",
+    "raw/articles/..."
+   ],
+   "wikiLinks": [],
+   "connections": 72
+  },
+  {
+   "id": 5,
+   "label": "README",
+   "group": "General",
+   "tooltip": "# LLM Wiki — Second cerveau personnel (Obsidian)\n\n> Modèle **LLM Wiki** d'Andrej Karpathy (https:/",
+   "file_path": "README.md",
+   "type": "schema",
+   "wiki_links": [
+    "Nom de la page"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 6,
+   "label": "DECISIONS",
+   "group": "General",
+   "tooltip": "# Décisions pérennes\n\nRegistre des décisions durables concernant ce vault et son fonctionnement. F",
+   "file_path": "DECISIONS.md",
+   "type": "schema",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 7,
+   "label": "NEXT-ACTIONS",
+   "group": "General",
+   "tooltip": "# Next Actions — 5 prochaines tâches concrètes\n\nListe vive des 5 prochaines actions sur le vault.",
+   "file_path": "NEXT-ACTIONS.md",
+   "type": "schema",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 8,
+   "label": "Project",
+   "group": "Templates",
+   "tooltip": "# {{projet}}\n\n> Une note par projet / dépôt actif.\n\n## Objectif\n_\n\n## État / statut\n🟠 en cours — _",
+   "file_path": "Templates/Project.md",
+   "type": "project",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 9,
+   "label": "Concept",
+   "group": "Templates",
+   "tooltip": "# {{concept}}\n\n> Page concept — idée, théorie, mécanisme.\n\n## Définition (simple)\n_\n\n## Approfondi",
+   "file_path": "Templates/Concept.md",
+   "type": "concept",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 10,
+   "label": "Ingest-Entry",
+   "group": "Templates",
+   "tooltip": "<!-- Colle cette entrée en haut de log.md à chaque ingest -->\n\n## [{{YYYY-MM-DD}}] ingest | {{Titre",
+   "file_path": "Templates/Ingest-Entry.md",
+   "type": "original",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 11,
+   "label": "Daily",
+   "group": "Templates",
+   "tooltip": "# {{YYYY-MM-DD}} — Daily\n\n## Résumé de cours / compte rendu\n_\n\n## Points clés\n-\n\n## Tâches / suivi",
+   "file_path": "Templates/Daily.md",
+   "type": "daily",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 12,
+   "label": "Topic",
+   "group": "Templates",
+   "tooltip": "# {{sujet}}\n\n> Page sujet / dossier thématique.\n\n## Vue d'ensemble\n_\n\n## Sous-thèmes\n- [[ ]]\n\n## S",
+   "file_path": "Templates/Topic.md",
+   "type": "topic",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 13,
+   "label": "Entity",
+   "group": "Templates",
+   "tooltip": "# {{nom}}\n\n> Page entité — personne, organisation, produit, lieu.\n\n## Résumé\n_1–2 phrases._\n\n## Dé",
+   "file_path": "Templates/Entity.md",
+   "type": "entity",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 14,
+   "label": "Skill",
+   "group": "Templates",
+   "tooltip": "# {{compétence}} — Skill Note\n\n> Explication *humaine* d'une compétence acquise (pas la doc techni",
+   "file_path": "Templates/Skill.md",
+   "type": "skill",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 15,
+   "label": "Comparison",
+   "group": "Templates",
+   "tooltip": "# Comparaison : {{A}} vs {{B}}\n\n| Critère | {{A}} | {{B}} |\n|---------|-------|-------|\n| ...",
+   "file_path": "Templates/Comparison.md",
+   "type": "comparison",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 16,
+   "label": "Source",
+   "group": "Templates",
+   "tooltip": "# {{titre source}} — Fiche source\n\n> Document brut dans `raw/`. Immuté ; lu, jamais modifié.\n\n## M",
+   "file_path": "Templates/Source.md",
+   "type": "source",
+   "wiki_links": [
+    ""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 17,
+   "label": "Research",
+   "group": "Templates",
+   "tooltip": "# {{sujet}} — Recherche sourcée\n\n## Question de recherche\n_\n\n## Preuves collectées\n- _\n\n## Analyse",
+   "file_path": "Templates/Research.md",
+   "type": "research",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 18,
+   "label": "cron_2737d51fdb53_20260709_000003",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 09 03:39\n\n> Session Hermes `cron_2737d51fdb53_20260709_000003`",
+   "file_path": "sessions/cron_2737d51fdb53_20260709_000003.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 19,
+   "label": "20260630_093032_b059c4",
+   "group": "sessions",
+   "tooltip": "# Routines d'optimisation proposées #4\n\n> Session Hermes `20260630_093032_b059c4` — source tui, 18",
+   "file_path": "sessions/20260630_093032_b059c4.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 20,
+   "label": "cron_55188484b265_20260706_194218",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 06 19:42\n\n> Session Hermes `cron_55188484b265_20260706_194218` — sour",
+   "file_path": "sessions/cron_55188484b265_20260706_194218.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 21,
+   "label": "cron_2737d51fdb53_20260701_000037",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 01 05:42\n\n> Session Hermes `cron_2737d51fdb53_20260701_000037`",
+   "file_path": "sessions/cron_2737d51fdb53_20260701_000037.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 22,
+   "label": "20260630_000231_fe6e55",
+   "group": "sessions",
+   "tooltip": "# 20260630_000231_fe6e55\n\n> Session Hermes `20260630_000231_fe6e55` — source subagent, 2 messages,",
+   "file_path": "sessions/20260630_000231_fe6e55.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 23,
+   "label": "20260709_074329_b59ede",
+   "group": "sessions",
+   "tooltip": "# 20260709_074329_b59ede\n\n> Session Hermes `20260709_074329_b59ede` — source subagent, 17 messages",
+   "file_path": "sessions/20260709_074329_b59ede.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 24,
+   "label": "20260709_074605_11a1e6",
+   "group": "sessions",
+   "tooltip": "# 20260709_074605_11a1e6\n\n> Session Hermes `20260709_074605_11a1e6` — source subagent, 13 messages",
+   "file_path": "sessions/20260709_074605_11a1e6.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 25,
+   "label": "20260625_092805_21a834",
+   "group": "sessions",
+   "tooltip": "# Pentesting #22\n\n> Session Hermes `20260625_092805_21a834` — source tui, 279 messages, archivee=T",
+   "file_path": "sessions/20260625_092805_21a834.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 26,
+   "label": "20260626_085108_3bde2d",
+   "group": "sessions",
+   "tooltip": "# Pentesting #28\n\n> Session Hermes `20260626_085108_3bde2d` — source tui, 144 messages, archivee=T",
+   "file_path": "sessions/20260626_085108_3bde2d.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 27,
+   "label": "20260626_133841_ad475f",
+   "group": "sessions",
+   "tooltip": "# Pentesting #29\n\n> Session Hermes `20260626_133841_ad475f` — source tui, 315 messages, archivee=T",
+   "file_path": "sessions/20260626_133841_ad475f.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 28,
+   "label": "20260715_132648_931c1599",
+   "group": "sessions",
+   "tooltip": "# Transfert Hermes et Obsidian sur VPS\n\n> Session Hermes `20260715_132648_931c1599` — source teleg",
+   "file_path": "sessions/20260715_132648_931c1599.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 29,
+   "label": "cron_ac54a6d36cbe_20260709_091457",
+   "group": "sessions",
+   "tooltip": "# Météo Bretagne Samedi-Dimanche · Jul 09 09:20\n\n> Session Hermes `cron_ac54a6d36cbe_20260709_0914",
+   "file_path": "sessions/cron_ac54a6d36cbe_20260709_091457.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 30,
+   "label": "20260701_044855_c0a091",
+   "group": "sessions",
+   "tooltip": "# 20260701_044855_c0a091\n\n> Session Hermes `20260701_044855_c0a091` — source subagent, 29 messages",
+   "file_path": "sessions/20260701_044855_c0a091.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 31,
+   "label": "20260709_000749_b924f0",
+   "group": "sessions",
+   "tooltip": "# 20260709_000749_b924f0\n\n> Session Hermes `20260709_000749_b924f0` — source subagent, 36 messages",
+   "file_path": "sessions/20260709_000749_b924f0.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 32,
+   "label": "cron_55188484b265_20260709_090528",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 09 09:11\n\n> Session Hermes `cron_55188484b265_20260709_090528` — sour",
+   "file_path": "sessions/cron_55188484b265_20260709_090528.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 33,
+   "label": "20260619_222550_b840c4",
+   "group": "sessions",
+   "tooltip": "# Pentesting #2\n\n> Session Hermes `20260619_222550_b840c4` — source tui, 55 messages, archivee=Fal",
+   "file_path": "sessions/20260619_222550_b840c4.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 34,
+   "label": "20260625_080717_eba1d2",
+   "group": "sessions",
+   "tooltip": "# Pentesting #17\n\n> Session Hermes `20260625_080717_eba1d2` — source tui, 269 messages, archivee=T",
+   "file_path": "sessions/20260625_080717_eba1d2.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 35,
+   "label": "20260627_155113_13d19c",
+   "group": "sessions",
+   "tooltip": "# 20260627_155113_13d19c\n\n> Session Hermes `20260627_155113_13d19c` — source subagent, 101 message",
+   "file_path": "sessions/20260627_155113_13d19c.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 36,
+   "label": "20260715_121415_1511e716",
+   "group": "sessions",
+   "tooltip": "# Migration Hermes Obsidian vers VPS sans perte\n\n> Session Hermes `20260715_121415_1511e716` — sou",
+   "file_path": "sessions/20260715_121415_1511e716.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 37,
+   "label": "20260709_145710_9cc0d7",
+   "group": "sessions",
+   "tooltip": "# Ingestion dossiers fichiers pour pentesting\n\n> Session Hermes `20260709_145710_9cc0d7` — source",
+   "file_path": "sessions/20260709_145710_9cc0d7.md",
+   "type": "source",
+   "wiki_links": [
+    "john",
+    "wifite",
+    "wifite",
+    "john",
+    "john-the-ripper",
+    "shodan",
+    "pentest-Overview",
+    "shodan",
+    "shodan",
+    "wep-vs-wpa",
+    "wifite2",
+    "cheat-sheet",
+    "audit-wifi-aaz"
+   ],
+   "wikiLinks": [],
+   "connections": 13
+  },
+  {
+   "id": 38,
+   "label": "20260709_103811_f3d073",
+   "group": "sessions",
+   "tooltip": "# LM Studio docs raw content extraction\n\n> Session Hermes `20260709_103811_f3d073` — source cli, 7",
+   "file_path": "sessions/20260709_103811_f3d073.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 39,
+   "label": "cron_55188484b265_20260709_081512",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 09 09:03\n\n> Session Hermes `cron_55188484b265_20260709_081512` — sour",
+   "file_path": "sessions/cron_55188484b265_20260709_081512.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 40,
+   "label": "cron_55188484b265_20260708_183000",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 08 18:30\n\n> Session Hermes `cron_55188484b265_20260708_183000` — sour",
+   "file_path": "sessions/cron_55188484b265_20260708_183000.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 41,
+   "label": "20260714_134548_7954ac",
+   "group": "sessions",
+   "tooltip": "# Mise à jour GPS Mazda CX-5 radar\n\n> Session Hermes `20260714_134548_7954ac` — source desktop, 90",
+   "file_path": "sessions/20260714_134548_7954ac.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 42,
+   "label": "cron_2737d51fdb53_20260706_194218",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 06 19:42\n\n> Session Hermes `cron_2737d51fdb53_20260706_194218`",
+   "file_path": "sessions/cron_2737d51fdb53_20260706_194218.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 43,
+   "label": "20260716_133007_5c356c38",
+   "group": "sessions",
+   "tooltip": "# 20260716_133007_5c356c38\n\n> Session Hermes `20260716_133007_5c356c38` — source telegram, 0 messa",
+   "file_path": "sessions/20260716_133007_5c356c38.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 44,
+   "label": "cron_7e5599513ca4_20260630_071206",
+   "group": "sessions",
+   "tooltip": "# Météo SENS DE BRETAGNE - Lundi-Vendredi 7h · Jun 30 07:27\n\n> Session Hermes `cron_7e5599513ca4_2",
+   "file_path": "sessions/cron_7e5599513ca4_20260630_071206.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 45,
+   "label": "cron_55188484b265_20260701_070041",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 01 07:47\n\n> Session Hermes `cron_55188484b265_20260701_070041` — sour",
+   "file_path": "sessions/cron_55188484b265_20260701_070041.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 46,
+   "label": "20260709_143121_b97bf2",
+   "group": "sessions",
+   "tooltip": "# Liste des dossiers et droits\n\n> Session Hermes `20260709_143121_b97bf2` — source desktop, 87 mes",
+   "file_path": "sessions/20260709_143121_b97bf2.md",
+   "type": "source",
+   "wiki_links": [
+    "pixiedust-pixiewps"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 47,
+   "label": "cron_2737d51fdb53_20260709_073705",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 09 09:03\n\n> Session Hermes `cron_2737d51fdb53_20260709_073705`",
+   "file_path": "sessions/cron_2737d51fdb53_20260709_073705.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 48,
+   "label": "20260625_080717_3ba9df",
+   "group": "sessions",
+   "tooltip": "# Pentesting #18\n\n> Session Hermes `20260625_080717_3ba9df` — source tui, 339 messages, archivee=T",
+   "file_path": "sessions/20260625_080717_3ba9df.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 49,
+   "label": "20260630_124537_d12a59e8",
+   "group": "sessions",
+   "tooltip": "# 20260630_124537_d12a59e8\n\n> Session Hermes `20260630_124537_d12a59e8` — source telegram, 3 messa",
+   "file_path": "sessions/20260630_124537_d12a59e8.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 50,
+   "label": "20260701_000225_7fe4be",
+   "group": "sessions",
+   "tooltip": "# 20260701_000225_7fe4be\n\n> Session Hermes `20260701_000225_7fe4be` — source subagent, 28 messages",
+   "file_path": "sessions/20260701_000225_7fe4be.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 51,
+   "label": "20260716_152645_44128a",
+   "group": "sessions",
+   "tooltip": "# Analyse du dossier graf et skill\n\n> Session Hermes `20260716_152645_44128a` — source desktop, 63",
+   "file_path": "sessions/20260716_152645_44128a.md",
+   "type": "source",
+   "wiki_links": [
+    "..."
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 52,
+   "label": "20260625_114745_de521d",
+   "group": "sessions",
+   "tooltip": "# Pentesting #25\n\n> Session Hermes `20260625_114745_de521d` — source tui, 170 messages, archivee=T",
+   "file_path": "sessions/20260625_114745_de521d.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 53,
+   "label": "20260621_135459_8e413f",
+   "group": "sessions",
+   "tooltip": "# Pentesting #5\n\n> Session Hermes `20260621_135459_8e413f` — source tui, 68 messages, archivee=Tru",
+   "file_path": "sessions/20260621_135459_8e413f.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 54,
+   "label": "20260626_073949_cbbaad",
+   "group": "sessions",
+   "tooltip": "# Pentesting #27\n\n> Session Hermes `20260626_073949_cbbaad` — source tui, 132 messages, archivee=T",
+   "file_path": "sessions/20260626_073949_cbbaad.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 55,
+   "label": "20260709_073922_a95add",
+   "group": "sessions",
+   "tooltip": "# 20260709_073922_a95add\n\n> Session Hermes `20260709_073922_a95add` — source subagent, 27 messages",
+   "file_path": "sessions/20260709_073922_a95add.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 56,
+   "label": "cron_55188484b265_20260707_070007",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 07 07:04\n\n> Session Hermes `cron_55188484b265_20260707_070007` — sour",
+   "file_path": "sessions/cron_55188484b265_20260707_070007.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 57,
+   "label": "cron_55188484b265_20260713_110432",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 13 11:04\n\n> Session Hermes `cron_55188484b265_20260713_110432` — sour",
+   "file_path": "sessions/cron_55188484b265_20260713_110432.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 58,
+   "label": "cron_2737d51fdb53_20260707_065807",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 07 06:58\n\n> Session Hermes `cron_2737d51fdb53_20260707_065807`",
+   "file_path": "sessions/cron_2737d51fdb53_20260707_065807.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 59,
+   "label": "cron_5b2053f01fc7_20260630_130705",
+   "group": "sessions",
+   "tooltip": "# Météo Bretagne Samedi-Dimanche · Jun 30 13:16\n\n> Session Hermes `cron_5b2053f01fc7_20260630_1307",
+   "file_path": "sessions/cron_5b2053f01fc7_20260630_130705.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 60,
+   "label": "20260623_142856_9d88c4",
+   "group": "sessions",
+   "tooltip": "# Pentesting #11\n\n> Session Hermes `20260623_142856_9d88c4` — source tui, 168 messages, archivee=T",
+   "file_path": "sessions/20260623_142856_9d88c4.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 61,
+   "label": "20260626_143847_00c799",
+   "group": "sessions",
+   "tooltip": "# 20260626_143847_00c799\n\n> Session Hermes `20260626_143847_00c799` — source subagent, 69 messages",
+   "file_path": "sessions/20260626_143847_00c799.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 62,
+   "label": "20260713_112328_1da131",
+   "group": "sessions",
+   "tooltip": "# Prix des dix premières cryptomonnaies\n\n> Session Hermes `20260713_112328_1da131` — source deskto",
+   "file_path": "sessions/20260713_112328_1da131.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 63,
+   "label": "20260702_134213_ae00b5",
+   "group": "sessions",
+   "tooltip": "# 20260702_134213_ae00b5\n\n> Session Hermes `20260702_134213_ae00b5` — source tui, 108 messages, ar",
+   "file_path": "sessions/20260702_134213_ae00b5.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 64,
+   "label": "20260626_143848_0be263",
+   "group": "sessions",
+   "tooltip": "# 20260626_143848_0be263\n\n> Session Hermes `20260626_143848_0be263` — source subagent, 2 messages,",
+   "file_path": "sessions/20260626_143848_0be263.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 65,
+   "label": "20260620_211348_45f0e2",
+   "group": "sessions",
+   "tooltip": "# Pentesting #4\n\n> Session Hermes `20260620_211348_45f0e2` — source tui, 102 messages, archivee=Tr",
+   "file_path": "sessions/20260620_211348_45f0e2.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 66,
+   "label": "20260630_071515_0589ae",
+   "group": "sessions",
+   "tooltip": "# 20260630_071515_0589ae\n\n> Session Hermes `20260630_071515_0589ae` — source subagent, 67 messages",
+   "file_path": "sessions/20260630_071515_0589ae.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 67,
+   "label": "cron_55188484b265_20260709_093629",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 09 09:43\n\n> Session Hermes `cron_55188484b265_20260709_093629` — sour",
+   "file_path": "sessions/cron_55188484b265_20260709_093629.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 68,
+   "label": "20260626_103946_979241",
+   "group": "sessions",
+   "tooltip": "# secu dossier #2\n\n> Session Hermes `20260626_103946_979241` — source tui, 77 messages, archivee=T",
+   "file_path": "sessions/20260626_103946_979241.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 69,
+   "label": "20260630_095400_657abf",
+   "group": "sessions",
+   "tooltip": "# telegram\n\n> Session Hermes `20260630_095400_657abf` — source tui, 142 messages, archivee=True.",
+   "file_path": "sessions/20260630_095400_657abf.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 70,
+   "label": "cron_2737d51fdb53_20260708_183000",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 08 18:30\n\n> Session Hermes `cron_2737d51fdb53_20260708_183000`",
+   "file_path": "sessions/cron_2737d51fdb53_20260708_183000.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 71,
+   "label": "20260623_143238_f983ca",
+   "group": "sessions",
+   "tooltip": "# Pentesting #12\n\n> Session Hermes `20260623_143238_f983ca` — source tui, 442 messages, archivee=T",
+   "file_path": "sessions/20260623_143238_f983ca.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 72,
+   "label": "20260630_071515_96d5ae",
+   "group": "sessions",
+   "tooltip": "# 20260630_071515_96d5ae\n\n> Session Hermes `20260630_071515_96d5ae` — source subagent, 35 messages",
+   "file_path": "sessions/20260630_071515_96d5ae.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 73,
+   "label": "20260709_020605_88bf8c",
+   "group": "sessions",
+   "tooltip": "# 20260709_020605_88bf8c\n\n> Session Hermes `20260709_020605_88bf8c` — source cli, 3 messages, arch",
+   "file_path": "sessions/20260709_020605_88bf8c.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 74,
+   "label": "20260625_090637_7a5df3",
+   "group": "sessions",
+   "tooltip": "# Pentesting #20\n\n> Session Hermes `20260625_090637_7a5df3` — source tui, 263 messages, archivee=T",
+   "file_path": "sessions/20260625_090637_7a5df3.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 75,
+   "label": "20260716_134053_1e9bf6",
+   "group": "sessions",
+   "tooltip": "# obsi\n\n> Session Hermes `20260716_134053_1e9bf6` — source desktop, 138 messages, archivee=True.",
+   "file_path": "sessions/20260716_134053_1e9bf6.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 76,
+   "label": "20260626_160625_a0ab24",
+   "group": "sessions",
+   "tooltip": "# 20260626_160625_a0ab24\n\n> Session Hermes `20260626_160625_a0ab24` — source subagent, 72 messages",
+   "file_path": "sessions/20260626_160625_a0ab24.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 77,
+   "label": "20260630_000231_372c7f",
+   "group": "sessions",
+   "tooltip": "# 20260630_000231_372c7f\n\n> Session Hermes `20260630_000231_372c7f` — source subagent, 2 messages,",
+   "file_path": "sessions/20260630_000231_372c7f.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 78,
+   "label": "20260630_145737_55b683",
+   "group": "sessions",
+   "tooltip": "# AWUS036H\n\n> Session Hermes `20260630_145737_55b683` — source tui, 129 messages, archivee=True.",
+   "file_path": "sessions/20260630_145737_55b683.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 79,
+   "label": "cron_ac54a6d36cbe_20260630_143931",
+   "group": "sessions",
+   "tooltip": "# Météo Bretagne Samedi-Dimanche · Jun 30 14:45\n\n> Session Hermes `cron_ac54a6d36cbe_20260630_1439",
+   "file_path": "sessions/cron_ac54a6d36cbe_20260630_143931.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 80,
+   "label": "20260625_074150_3c05ab",
+   "group": "sessions",
+   "tooltip": "# Pentesting #14\n\n> Session Hermes `20260625_074150_3c05ab` — source tui, 277 messages, archivee=T",
+   "file_path": "sessions/20260625_074150_3c05ab.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 81,
+   "label": "cron_ac54a6d36cbe_20260705_142119",
+   "group": "sessions",
+   "tooltip": "# Météo Bretagne Samedi-Dimanche · Jul 05 14:21\n\n> Session Hermes `cron_ac54a6d36cbe_20260705_1421",
+   "file_path": "sessions/cron_ac54a6d36cbe_20260705_142119.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 82,
+   "label": "20260625_130941_abff13",
+   "group": "sessions",
+   "tooltip": "# Pentesting #26\n\n> Session Hermes `20260625_130941_abff13` — source tui, 129 messages, archivee=T",
+   "file_path": "sessions/20260625_130941_abff13.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 83,
+   "label": "cron_55188484b265_20260710_070037",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 10 07:00\n\n> Session Hermes `cron_55188484b265_20260710_070037` — sour",
+   "file_path": "sessions/cron_55188484b265_20260710_070037.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 84,
+   "label": "20260707_113219_000ff0",
+   "group": "sessions",
+   "tooltip": "# 20260707_113219_000ff0\n\n> Session Hermes `20260707_113219_000ff0` — source tui, 105 messages, ar",
+   "file_path": "sessions/20260707_113219_000ff0.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 85,
+   "label": "20260620_112926_2c6b5f",
+   "group": "sessions",
+   "tooltip": "# Pentesting #3\n\n> Session Hermes `20260620_112926_2c6b5f` — source tui, 95 messages, archivee=Tru",
+   "file_path": "sessions/20260620_112926_2c6b5f.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 86,
+   "label": "20260701_044855_3d4078",
+   "group": "sessions",
+   "tooltip": "# 20260701_044855_3d4078\n\n> Session Hermes `20260701_044855_3d4078` — source subagent, 42 messages",
+   "file_path": "sessions/20260701_044855_3d4078.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 87,
+   "label": "cron_2737d51fdb53_20260703_000031",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 03 01:05\n\n> Session Hermes `cron_2737d51fdb53_20260703_000031`",
+   "file_path": "sessions/cron_2737d51fdb53_20260703_000031.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 88,
+   "label": "20260709_000216_6976cd",
+   "group": "sessions",
+   "tooltip": "# 20260709_000216_6976cd\n\n> Session Hermes `20260709_000216_6976cd` — source subagent, 77 messages",
+   "file_path": "sessions/20260709_000216_6976cd.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 89,
+   "label": "20260714_133141_4a78e1",
+   "group": "sessions",
+   "tooltip": "# App\n\n> Session Hermes `20260714_133141_4a78e1` — source desktop, 18 messages, archivee=True.\n\n##",
+   "file_path": "sessions/20260714_133141_4a78e1.md",
+   "type": "source",
+   "wiki_links": [
+    "detecteur-radar-android"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 90,
+   "label": "20260630_071515_1cffcc",
+   "group": "sessions",
+   "tooltip": "# 20260630_071515_1cffcc\n\n> Session Hermes `20260630_071515_1cffcc` — source subagent, 15 messages",
+   "file_path": "sessions/20260630_071515_1cffcc.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 91,
+   "label": "cron_55188484b265_20260709_093038",
+   "group": "sessions",
+   "tooltip": "# cron_55188484b265_20260709_093038\n\n> Session Hermes `cron_55188484b265_20260709_093038` — source",
+   "file_path": "sessions/cron_55188484b265_20260709_093038.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 92,
+   "label": "20260630_093033_d9809b",
+   "group": "sessions",
+   "tooltip": "# Routines d'optimisation\n\n> Session Hermes `20260630_093033_d9809b` — source tui, 179 messages, a",
+   "file_path": "sessions/20260630_093033_d9809b.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 93,
+   "label": "20260709_075112_89b0ae",
+   "group": "sessions",
+   "tooltip": "# Clarifying the exit command intent\n\n> Session Hermes `20260709_075112_89b0ae` — source cli, 112",
+   "file_path": "sessions/20260709_075112_89b0ae.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 94,
+   "label": "20260709_000701_3916c7",
+   "group": "sessions",
+   "tooltip": "# 20260709_000701_3916c7\n\n> Session Hermes `20260709_000701_3916c7` — source subagent, 62 messages",
+   "file_path": "sessions/20260709_000701_3916c7.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 95,
+   "label": "20260709_093359_1a1bee",
+   "group": "sessions",
+   "tooltip": "# Salut et proposition d'aide\n\n> Session Hermes `20260709_093359_1a1bee` — source cli, 142 message",
+   "file_path": "sessions/20260709_093359_1a1bee.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 96,
+   "label": "cron_2737d51fdb53_20260630_071106",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jun 30 08:37\n\n> Session Hermes `cron_2737d51fdb53_20260630_071106`",
+   "file_path": "sessions/cron_2737d51fdb53_20260630_071106.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 97,
+   "label": "20260623_142304_f8fdc0",
+   "group": "sessions",
+   "tooltip": "# Pentesting #10\n\n> Session Hermes `20260623_142304_f8fdc0` — source tui, 171 messages, archivee=T",
+   "file_path": "sessions/20260623_142304_f8fdc0.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 98,
+   "label": "20260630_093033_2a3ba1",
+   "group": "sessions",
+   "tooltip": "# Routines d'optimisation proposées #5\n\n> Session Hermes `20260630_093033_2a3ba1` — source tui, 18",
+   "file_path": "sessions/20260630_093033_2a3ba1.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 99,
+   "label": "20260627_151608_56d55c",
+   "group": "sessions",
+   "tooltip": "# Routines d'optimisation proposées #2\n\n> Session Hermes `20260627_151608_56d55c` — source tui, 23",
+   "file_path": "sessions/20260627_151608_56d55c.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 100,
+   "label": "20260623_104944_318a04",
+   "group": "sessions",
+   "tooltip": "# Pentesting #8\n\n> Session Hermes `20260623_104944_318a04` — source tui, 218 messages, archivee=Tr",
+   "file_path": "sessions/20260623_104944_318a04.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 101,
+   "label": "cron_55188484b265_20260701_172347",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 01 17:27\n\n> Session Hermes `cron_55188484b265_20260701_172347` — sour",
+   "file_path": "sessions/cron_55188484b265_20260701_172347.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 102,
+   "label": "20260701_000225_3b71ca",
+   "group": "sessions",
+   "tooltip": "# 20260701_000225_3b71ca\n\n> Session Hermes `20260701_000225_3b71ca` — source subagent, 101 message",
+   "file_path": "sessions/20260701_000225_3b71ca.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 103,
+   "label": "cron_7e5599513ca4_20260630_070006",
+   "group": "sessions",
+   "tooltip": "# Météo SENS DE BRETAGNE - Lundi-Vendredi 7h · Jun 30 07:02\n\n> Session Hermes `cron_7e5599513ca4_2",
+   "file_path": "sessions/cron_7e5599513ca4_20260630_070006.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 104,
+   "label": "20260707_092148_f2e72e",
+   "group": "sessions",
+   "tooltip": "# skill obsidian\n\n> Session Hermes `20260707_092148_f2e72e` — source tui, 56 messages, archivee=Tr",
+   "file_path": "sessions/20260707_092148_f2e72e.md",
+   "type": "source",
+   "wiki_links": [
+    "Note Name"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 105,
+   "label": "20260625_104202_f2e50c",
+   "group": "sessions",
+   "tooltip": "# Pentesting #23\n\n> Session Hermes `20260625_104202_f2e50c` — source tui, 129 messages, archivee=T",
+   "file_path": "sessions/20260625_104202_f2e50c.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 106,
+   "label": "20260710_092333_70695e",
+   "group": "sessions",
+   "tooltip": "# wpa3\n\n> Session Hermes `20260710_092333_70695e` — source desktop, 2 messages, archivee=True.\n\n##",
+   "file_path": "sessions/20260710_092333_70695e.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 107,
+   "label": "20260703_000235_5b26e8",
+   "group": "sessions",
+   "tooltip": "# 20260703_000235_5b26e8\n\n> Session Hermes `20260703_000235_5b26e8` — source subagent, 1 messages,",
+   "file_path": "sessions/20260703_000235_5b26e8.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 108,
+   "label": "20260626_110543_3015c7",
+   "group": "sessions",
+   "tooltip": "# Securisation Hermes/Pc\n\n> Session Hermes `20260626_110543_3015c7` — source tui, 116 messages, ar",
+   "file_path": "sessions/20260626_110543_3015c7.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 109,
+   "label": "20260626_143846_9df418",
+   "group": "sessions",
+   "tooltip": "# 20260626_143846_9df418\n\n> Session Hermes `20260626_143846_9df418` — source subagent, 101 message",
+   "file_path": "sessions/20260626_143846_9df418.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 110,
+   "label": "cron_55188484b265_20260703_070033",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 03 07:02\n\n> Session Hermes `cron_55188484b265_20260703_070033` — sour",
+   "file_path": "sessions/cron_55188484b265_20260703_070033.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 111,
+   "label": "cron_2737d51fdb53_20260705_142119",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 05 14:21\n\n> Session Hermes `cron_2737d51fdb53_20260705_142119`",
+   "file_path": "sessions/cron_2737d51fdb53_20260705_142119.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 112,
+   "label": "20260714_104301_05dc60",
+   "group": "sessions",
+   "tooltip": "# Météo du jour sans connexion réseau\n\n> Session Hermes `20260714_104301_05dc60` — source desktop,",
+   "file_path": "sessions/20260714_104301_05dc60.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 113,
+   "label": "20260703_000235_12d103",
+   "group": "sessions",
+   "tooltip": "# 20260703_000235_12d103\n\n> Session Hermes `20260703_000235_12d103` — source subagent, 2 messages,",
+   "file_path": "sessions/20260703_000235_12d103.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 114,
+   "label": "20260626_143126_ab8ad3",
+   "group": "sessions",
+   "tooltip": "# Routines d'optimisation proposées\n\n> Session Hermes `20260626_143126_ab8ad3` — source tui, 163 m",
+   "file_path": "sessions/20260626_143126_ab8ad3.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 115,
+   "label": "20260630_000231_2febad",
+   "group": "sessions",
+   "tooltip": "# 20260630_000231_2febad\n\n> Session Hermes `20260630_000231_2febad` — source subagent, 2 messages,",
+   "file_path": "sessions/20260630_000231_2febad.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 116,
+   "label": "cron_ac54a6d36cbe_20260712_112157",
+   "group": "sessions",
+   "tooltip": "# Météo Bretagne Samedi-Dimanche · Jul 12 11:22\n\n> Session Hermes `cron_ac54a6d36cbe_20260712_1121",
+   "file_path": "sessions/cron_ac54a6d36cbe_20260712_112157.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 117,
+   "label": "20260625_092627_972e42",
+   "group": "sessions",
+   "tooltip": "# Pentesting #21\n\n> Session Hermes `20260625_092627_972e42` — source tui, 237 messages, archivee=T",
+   "file_path": "sessions/20260625_092627_972e42.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 118,
+   "label": "cron_7e5599513ca4_20260629_070021",
+   "group": "sessions",
+   "tooltip": "# Météo SENS DE BRETAGNE - Lundi-Vendredi 7h · Jun 29 07:00\n\n> Session Hermes `cron_7e5599513ca4_2",
+   "file_path": "sessions/cron_7e5599513ca4_20260629_070021.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 119,
+   "label": "20260701_000225_03a39e",
+   "group": "sessions",
+   "tooltip": "# 20260701_000225_03a39e\n\n> Session Hermes `20260701_000225_03a39e` — source subagent, 77 messages",
+   "file_path": "sessions/20260701_000225_03a39e.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 120,
+   "label": "cron_2737d51fdb53_20260630_000030",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jun 30 00:17\n\n> Session Hermes `cron_2737d51fdb53_20260630_000030`",
+   "file_path": "sessions/cron_2737d51fdb53_20260630_000030.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 121,
+   "label": "20260703_000235_7d5f2b",
+   "group": "sessions",
+   "tooltip": "# 20260703_000235_7d5f2b\n\n> Session Hermes `20260703_000235_7d5f2b` — source subagent, 2 messages,",
+   "file_path": "sessions/20260703_000235_7d5f2b.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 122,
+   "label": "cron_2737d51fdb53_20260629_000019",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jun 29 00:02\n\n> Session Hermes `cron_2737d51fdb53_20260629_000019`",
+   "file_path": "sessions/cron_2737d51fdb53_20260629_000019.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 123,
+   "label": "20260625_074151_a94a9d",
+   "group": "sessions",
+   "tooltip": "# Pentesting #15\n\n> Session Hermes `20260625_074151_a94a9d` — source tui, 279 messages, archivee=T",
+   "file_path": "sessions/20260625_074151_a94a9d.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 124,
+   "label": "20260623_085613_16a740",
+   "group": "sessions",
+   "tooltip": "# Pentesting #6\n\n> Session Hermes `20260623_085613_16a740` — source tui, 180 messages, archivee=Tr",
+   "file_path": "sessions/20260623_085613_16a740.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 125,
+   "label": "20260716_113809_b4b31a",
+   "group": "sessions",
+   "tooltip": "# Fonctionnement du coffre Obsidian\n\n> Session Hermes `20260716_113809_b4b31a` — source desktop, 2",
+   "file_path": "sessions/20260716_113809_b4b31a.md",
+   "type": "source",
+   "wiki_links": [
+    "Nom",
+    "Note",
+    "type",
+    "john",
+    "wifite",
+    "^^ bloc",
+    "Fichier.png",
+    "wikilinks",
+    "Cron-Troubleshooting",
+    "^^ bloc"
+   ],
+   "wikiLinks": [],
+   "connections": 10
+  },
+  {
+   "id": 126,
+   "label": "cron_2737d51fdb53_20260709_070803",
+   "group": "sessions",
+   "tooltip": "# Optimization Maison - Nuit · Jul 09 07:09\n\n> Session Hermes `cron_2737d51fdb53_20260709_070803`",
+   "file_path": "sessions/cron_2737d51fdb53_20260709_070803.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 127,
+   "label": "20260623_111128_43ae98",
+   "group": "sessions",
+   "tooltip": "# Pentesting #9\n\n> Session Hermes `20260623_111128_43ae98` — source tui, 196 messages, archivee=Tr",
+   "file_path": "sessions/20260623_111128_43ae98.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 128,
+   "label": "20260619_115318_f7f984",
+   "group": "sessions",
+   "tooltip": "# Pentesting\n\n> Session Hermes `20260619_115318_f7f984` — source tui, 81 messages, archivee=True.",
+   "file_path": "sessions/20260619_115318_f7f984.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 129,
+   "label": "20260625_080716_0b6776",
+   "group": "sessions",
+   "tooltip": "# Pentesting #16\n\n> Session Hermes `20260625_080716_0b6776` — source tui, 272 messages, archivee=T",
+   "file_path": "sessions/20260625_080716_0b6776.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 130,
+   "label": "cron_2737d51fdb53_20260702_000001",
+   "group": "sessions",
+   "tooltip": "# cron_2737d51fdb53_20260702_000001\n\n> Session Hermes `cron_2737d51fdb53_20260702_000001` — source",
+   "file_path": "sessions/cron_2737d51fdb53_20260702_000001.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 131,
+   "label": "cron_55188484b265_20260630_130038",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jun 30 13:04\n\n> Session Hermes `cron_55188484b265_20260630_130038` — sour",
+   "file_path": "sessions/cron_55188484b265_20260630_130038.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 132,
+   "label": "cron_55188484b265_20260709_070003",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 09 07:04\n\n> Session Hermes `cron_55188484b265_20260709_070003` — sour",
+   "file_path": "sessions/cron_55188484b265_20260709_070003.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 133,
+   "label": "20260701_044855_ca65fa",
+   "group": "sessions",
+   "tooltip": "# 20260701_044855_ca65fa\n\n> Session Hermes `20260701_044855_ca65fa` — source subagent, 3 messages,",
+   "file_path": "sessions/20260701_044855_ca65fa.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 134,
+   "label": "20260702_000154_78281e",
+   "group": "sessions",
+   "tooltip": "# 20260702_000154_78281e\n\n> Session Hermes `20260702_000154_78281e` — source subagent, 80 messages",
+   "file_path": "sessions/20260702_000154_78281e.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 135,
+   "label": "20260626_090226_fae44f",
+   "group": "sessions",
+   "tooltip": "# secu dossier\n\n> Session Hermes `20260626_090226_fae44f` — source tui, 113 messages, archivee=Tru",
+   "file_path": "sessions/20260626_090226_fae44f.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 136,
+   "label": "20260702_000154_53951b",
+   "group": "sessions",
+   "tooltip": "# 20260702_000154_53951b\n\n> Session Hermes `20260702_000154_53951b` — source subagent, 33 messages",
+   "file_path": "sessions/20260702_000154_53951b.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 137,
+   "label": "cron_55188484b265_20260630_121003",
+   "group": "sessions",
+   "tooltip": "# Météo Bretagne Lundi-Vendredi · Jun 30 12:16\n\n> Session Hermes `cron_55188484b265_20260630_12100",
+   "file_path": "sessions/cron_55188484b265_20260630_121003.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 138,
+   "label": "cron_55188484b265_20260702_070038",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 02 07:04\n\n> Session Hermes `cron_55188484b265_20260702_070038` — sour",
+   "file_path": "sessions/cron_55188484b265_20260702_070038.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 139,
+   "label": "cron_5b2053f01fc7_20260630_133649",
+   "group": "sessions",
+   "tooltip": "# Météo Bretagne Samedi-Dimanche · Jun 30 14:05\n\n> Session Hermes `cron_5b2053f01fc7_20260630_1336",
+   "file_path": "sessions/cron_5b2053f01fc7_20260630_133649.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 140,
+   "label": "20260707_094548_4ccd3a",
+   "group": "sessions",
+   "tooltip": "# test script\n\n> Session Hermes `20260707_094548_4ccd3a` — source tui, 76 messages, archivee=True.",
+   "file_path": "sessions/20260707_094548_4ccd3a.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 141,
+   "label": "cron_55188484b265_20260713_113013",
+   "group": "sessions",
+   "tooltip": "# Météo Lundi-Vendredi · Jul 13 11:30\n\n> Session Hermes `cron_55188484b265_20260713_113013` — sour",
+   "file_path": "sessions/cron_55188484b265_20260713_113013.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 142,
+   "label": "20260716_142857_de5079",
+   "group": "sessions",
+   "tooltip": "# graphify\n\n> Session Hermes `20260716_142857_de5079` — source desktop, 314 messages, archivee=Fal",
+   "file_path": "sessions/20260716_142857_de5079.md",
+   "type": "source",
+   "wiki_links": [
+    "Agents-IA-Obsidian-Graphify"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 143,
+   "label": "20260713_165346_87782a",
+   "group": "sessions",
+   "tooltip": "# Wifite2 tourne parfaitement en zéro-mutation\n\n> Session Hermes `20260713_165346_87782a` — source",
+   "file_path": "sessions/20260713_165346_87782a.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 144,
+   "label": "20260702_000154_4b52ab",
+   "group": "sessions",
+   "tooltip": "# 20260702_000154_4b52ab\n\n> Session Hermes `20260702_000154_4b52ab` — source subagent, 82 messages",
+   "file_path": "sessions/20260702_000154_4b52ab.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 145,
+   "label": "20260713_161731_9d1784",
+   "group": "sessions",
+   "tooltip": "# Alertes Telegram pour captures réussies\n\n> Session Hermes `20260713_161731_9d1784` — source desk",
+   "file_path": "sessions/20260713_161731_9d1784.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 146,
+   "label": "20260625_074150_590f0e",
+   "group": "sessions",
+   "tooltip": "# Pentesting #13\n\n> Session Hermes `20260625_074150_590f0e` — source tui, 280 messages, archivee=T",
+   "file_path": "sessions/20260625_074150_590f0e.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 147,
+   "label": "20260630_072709_9cd08b",
+   "group": "sessions",
+   "tooltip": "# 20260630_072709_9cd08b\n\n> Session Hermes `20260630_072709_9cd08b` — source cron, 5 messages, arc",
+   "file_path": "sessions/20260630_072709_9cd08b.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 148,
+   "label": "20260716_102427_52700e",
+   "group": "sessions",
+   "tooltip": "# Vérification et création anti-injection prompt\n\n> Session Hermes `20260716_102427_52700e` — sour",
+   "file_path": "sessions/20260716_102427_52700e.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 149,
+   "label": "20260627_181336_751b36",
+   "group": "sessions",
+   "tooltip": "# Routines d'optimisation proposées #3\n\n> Session Hermes `20260627_181336_751b36` — source tui, 19",
+   "file_path": "sessions/20260627_181336_751b36.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 150,
+   "label": "20260709_111521_e17aaf",
+   "group": "sessions",
+   "tooltip": "# Recherche session linter Obsidian\n\n> Session Hermes `20260709_111521_e17aaf` — source cli, 154 m",
+   "file_path": "sessions/20260709_111521_e17aaf.md",
+   "type": "source",
+   "wiki_links": [
+    "dossier/note",
+    "wiki/topics/Overview",
+    "liens wiki",
+    "Three laws of motion",
+    "Three laws of motion.md",
+    "Persistence-Layers",
+    "Persistence-Layers.md",
+    "liens wiki",
+    "Note",
+    "Nom de la page",
+    "NEXT-ACTIONS",
+    "lien"
+   ],
+   "wikiLinks": [],
+   "connections": 12
+  },
+  {
+   "id": 151,
+   "label": "20260701_073243_a42ef528",
+   "group": "sessions",
+   "tooltip": "# Correction des crons météo et alternatives\n\n> Session Hermes `20260701_073243_a42ef528` — source",
+   "file_path": "sessions/20260701_073243_a42ef528.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 152,
+   "label": "20260625_084831_900862",
+   "group": "sessions",
+   "tooltip": "# Pentesting #19\n\n> Session Hermes `20260625_084831_900862` — source tui, 251 messages, archivee=T",
+   "file_path": "sessions/20260625_084831_900862.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 153,
+   "label": "20260618_081951_69cbf2fd",
+   "group": "sessions",
+   "tooltip": "# Demande de météo sans localisation\n\n> Session Hermes `20260618_081951_69cbf2fd` — source telegra",
+   "file_path": "sessions/20260618_081951_69cbf2fd.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 154,
+   "label": "20260625_110521_623ca9",
+   "group": "sessions",
+   "tooltip": "# Pentesting #24\n\n> Session Hermes `20260625_110521_623ca9` — source tui, 156 messages, archivee=T",
+   "file_path": "sessions/20260625_110521_623ca9.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 155,
+   "label": "20260627_155214_0bed67",
+   "group": "sessions",
+   "tooltip": "# 20260627_155214_0bed67\n\n> Session Hermes `20260627_155214_0bed67` — source subagent, 63 messages",
+   "file_path": "sessions/20260627_155214_0bed67.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 156,
+   "label": "20260623_093913_1f286b",
+   "group": "sessions",
+   "tooltip": "# Pentesting #7\n\n> Session Hermes `20260623_093913_1f286b` — source tui, 238 messages, archivee=Tr",
+   "file_path": "sessions/20260623_093913_1f286b.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 157,
+   "label": "wep-vs-wpa",
+   "group": "wiki",
+   "tooltip": "# Comparaison — Crack WEP vs WPA/WPA2\n\nLes deux cassent une clé WiFi, mais par des mécanismes **ra",
+   "file_path": "wiki/comparisons/wep-vs-wpa.md",
+   "type": "comparison",
+   "wiki_links": [
+    "wep-crack",
+    "wpa-crack",
+    "secu-hardening",
+    "krack-detector",
+    "wep-crack",
+    "wpa-crack",
+    "airolib-ng",
+    "crunch",
+    "john-the-ripper",
+    "mac-spoofing",
+    "Pentest — Cheat-sheet"
+   ],
+   "wikiLinks": [],
+   "connections": 11
+  },
+  {
+   "id": 158,
+   "label": "Obsidian",
+   "group": "wiki",
+   "tooltip": "# Obsidian\n\n> Entité : application de prise de notes locale, basée fichiers, avec graphe de liens.",
+   "file_path": "wiki/entities/Obsidian.md",
+   "type": "entity",
+   "wiki_links": [
+    "Note",
+    "Liens-internes-Obsidian",
+    "Modules-principaux-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Liens-internes-Obsidian",
+    "Modules-principaux-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Hermes-Agent",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "raw/articles/hermes-agent-obsidian-integration",
+    "Kali Tools — Classification officielle",
+    "Memory Providers (Hermes)",
+    "Installation (Hermes)",
+    "Managed Scope (Hermes)",
+    "Skills System (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 18
+  },
+  {
+   "id": 159,
+   "label": "Hermes-Agent",
+   "group": "wiki",
+   "tooltip": "# Hermes Agent\n\n> Entité : agent IA local/pilotable (CLI, Telegram, Discord, gateway, cron) créé p",
+   "file_path": "wiki/entities/Hermes-Agent.md",
+   "type": "entity",
+   "wiki_links": [
+    "Persistence-Layers",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Hermes-Agent-Obsidian-Setup",
+    "raw/articles/hermes-agent-obsidian-integration",
+    "Hermes Agent — sessions liées",
+    "Intégration Hermes Agent + Obsidian",
+    "Obsidian",
+    "Obsidian / Vault — sessions liées",
+    "Google Workspace (Hermes skill)"
+   ],
+   "wikiLinks": [],
+   "connections": 10
+  },
+  {
+   "id": 160,
+   "label": "Sessions-Index",
+   "group": "wiki",
+   "tooltip": "# Sessions Hermes — Index maitre\n\nIndex exhaustif des **139** sessions Hermes (actives + archivees",
+   "file_path": "wiki/topics/Sessions-Index.md",
+   "type": "topic",
+   "wiki_links": [
+    "Sessions-Hermes...",
+    "Sessions-Obsidian...",
+    "Sessions-WiFi...",
+    "20260716_152645_44128a",
+    "20260716_113809_b4b31a",
+    "20260715_132648_931c1599",
+    "20260715_121415_1511e716",
+    "cron_55188484b265_20260713_113013",
+    "cron_55188484b265_20260713_110432",
+    "cron_ac54a6d36cbe_20260712_112157",
+    "cron_55188484b265_20260710_070037",
+    "20260709_111521_e17aaf",
+    "cron_55188484b265_20260709_093629",
+    "cron_55188484b265_20260709_093038",
+    "cron_ac54a6d36cbe_20260709_091457",
+    "cron_55188484b265_20260709_090528",
+    "cron_55188484b265_20260709_081512",
+    "20260709_074605_11a1e6",
+    "20260709_074329_b59ede",
+    "20260709_073922_a95add",
+    "cron_2737d51fdb53_20260709_073705",
+    "cron_2737d51fdb53_20260709_070803",
+    "cron_55188484b265_20260709_070003",
+    "20260709_000749_b924f0",
+    "20260709_000701_3916c7",
+    "20260709_000216_6976cd",
+    "cron_2737d51fdb53_20260709_000003",
+    "cron_55188484b265_20260708_183000",
+    "cron_2737d51fdb53_20260708_183000",
+    "20260707_092148_f2e72e",
+    "cron_55188484b265_20260707_070007",
+    "cron_2737d51fdb53_20260707_065807",
+    "cron_55188484b265_20260706_194218",
+    "cron_2737d51fdb53_20260706_194218",
+    "cron_2737d51fdb53_20260705_142119",
+    "cron_ac54a6d36cbe_20260705_142119",
+    "cron_55188484b265_20260703_070033",
+    "20260703_000235_12d103",
+    "20260703_000235_5b26e8",
+    "20260703_000235_7d5f2b",
+    "cron_2737d51fdb53_20260703_000031",
+    "cron_55188484b265_20260702_070038",
+    "20260702_000154_4b52ab",
+    "20260702_000154_53951b",
+    "20260702_000154_78281e",
+    "cron_2737d51fdb53_20260702_000001",
+    "cron_55188484b265_20260701_172347",
+    "20260701_073243_a42ef528",
+    "cron_55188484b265_20260701_070041",
+    "20260701_044855_ca65fa",
+    "20260701_044855_c0a091",
+    "20260701_044855_3d4078",
+    "20260701_000225_03a39e",
+    "20260701_000225_7fe4be",
+    "20260701_000225_3b71ca",
+    "cron_2737d51fdb53_20260701_000037",
+    "cron_ac54a6d36cbe_20260630_143931",
+    "cron_5b2053f01fc7_20260630_133649",
+    "cron_5b2053f01fc7_20260630_130705",
+    "cron_55188484b265_20260630_130038",
+    "cron_55188484b265_20260630_121003",
+    "20260630_072709_9cd08b",
+    "20260630_071515_1cffcc",
+    "20260630_071515_96d5ae",
+    "20260630_071515_0589ae",
+    "cron_7e5599513ca4_20260630_071206",
+    "cron_2737d51fdb53_20260630_071106",
+    "cron_7e5599513ca4_20260630_070006",
+    "20260630_000231_fe6e55",
+    "20260630_000231_372c7f",
+    "20260630_000231_2febad",
+    "cron_2737d51fdb53_20260630_000030",
+    "cron_7e5599513ca4_20260629_070021",
+    "cron_2737d51fdb53_20260629_000019",
+    "20260627_155214_0bed67",
+    "20260627_155113_13d19c",
+    "20260626_160625_a0ab24",
+    "20260626_143848_0be263",
+    "20260626_143847_00c799",
+    "20260626_143846_9df418",
+    "20260626_110543_3015c7",
+    "20260716_113809_b4b31a",
+    "20260715_132648_931c1599",
+    "20260715_121415_1511e716",
+    "20260709_111521_e17aaf",
+    "20260707_092148_f2e72e",
+    "20260713_165346_87782a",
+    "20260716_142857_de5079",
+    "20260716_134053_1e9bf6",
+    "20260716_133007_5c356c38",
+    "20260716_102427_52700e",
+    "20260714_134548_7954ac",
+    "20260714_133141_4a78e1",
+    "20260714_104301_05dc60",
+    "20260713_161731_9d1784",
+    "20260713_112328_1da131",
+    "20260710_092333_70695e",
+    "20260709_145710_9cc0d7",
+    "20260709_143121_b97bf2",
+    "20260709_103811_f3d073",
+    "20260709_093359_1a1bee",
+    "20260709_075112_89b0ae",
+    "20260709_020605_88bf8c",
+    "20260707_113219_000ff0",
+    "20260707_094548_4ccd3a",
+    "20260702_134213_ae00b5",
+    "20260630_145737_55b683",
+    "20260630_124537_d12a59e8",
+    "20260630_095400_657abf",
+    "20260630_093033_d9809b",
+    "20260630_093033_2a3ba1",
+    "20260630_093032_b059c4",
+    "20260627_181336_751b36",
+    "20260627_151608_56d55c",
+    "20260626_143126_ab8ad3",
+    "20260626_133841_ad475f",
+    "20260618_081951_69cbf2fd",
+    "20260626_103946_979241",
+    "20260626_090226_fae44f",
+    "20260626_085108_3bde2d",
+    "20260626_073949_cbbaad",
+    "20260625_130941_abff13",
+    "20260625_114745_de521d",
+    "20260625_110521_623ca9",
+    "20260625_104202_f2e50c",
+    "20260625_092805_21a834",
+    "20260625_092627_972e42",
+    "20260625_090637_7a5df3",
+    "20260625_084831_900862",
+    "20260625_080717_3ba9df",
+    "20260625_080717_eba1d2",
+    "20260625_080716_0b6776",
+    "20260625_074151_a94a9d",
+    "20260625_074150_3c05ab",
+    "20260625_074150_590f0e",
+    "20260623_143238_f983ca",
+    "20260623_142856_9d88c4",
+    "20260623_142304_f8fdc0",
+    "20260623_111128_43ae98",
+    "20260623_104944_318a04",
+    "20260623_093913_1f286b",
+    "20260623_085613_16a740",
+    "20260621_135459_8e413f",
+    "20260620_211348_45f0e2",
+    "20260620_112926_2c6b5f",
+    "20260619_222550_b840c4",
+    "20260619_115318_f7f984"
+   ],
+   "wikiLinks": [],
+   "connections": 147
+  },
+  {
+   "id": 161,
+   "label": "Hermes-Agent-Obsidian-Setup",
+   "group": "wiki",
+   "tooltip": "# Hermes Agent Obsidian Setup (safe)\n\n> Dossier thématique : comment brancher Hermes sur Obsidian",
+   "file_path": "wiki/topics/Hermes-Agent-Obsidian-Setup.md",
+   "type": "topic",
+   "wiki_links": [
+    "Obsidian-as-Note-Layer",
+    "NEXT-ACTIONS",
+    "DECISIONS",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Hermes-Agent",
+    "raw/articles/hermes-agent-obsidian-integration",
+    "Intégration Hermes Agent + Obsidian",
+    "Hermes Agent — sessions liées",
+    "Google Workspace (Hermes skill)",
+    "Installation (Hermes)",
+    "Sessions Hermes — Index maitre"
+   ],
+   "wikiLinks": [],
+   "connections": 12
+  },
+  {
+   "id": 162,
+   "label": "Sessions-Hermes_Agent",
+   "group": "wiki",
+   "tooltip": "# Hermes Agent\n\n76 sessions Hermes reliées à ce thème :\n\n- [[20260715_132648_931c1599]] — Transfer",
+   "file_path": "wiki/topics/Sessions-Hermes_Agent.md",
+   "type": "topic",
+   "wiki_links": [
+    "20260715_132648_931c1599",
+    "20260715_121415_1511e716",
+    "cron_55188484b265_20260713_113013",
+    "cron_55188484b265_20260713_110432",
+    "cron_ac54a6d36cbe_20260712_112157",
+    "cron_55188484b265_20260710_070037",
+    "20260709_111521_e17aaf",
+    "cron_55188484b265_20260709_093629",
+    "cron_55188484b265_20260709_093038",
+    "cron_ac54a6d36cbe_20260709_091457",
+    "cron_55188484b265_20260709_090528",
+    "cron_55188484b265_20260709_081512",
+    "20260709_074605_11a1e6",
+    "20260709_074329_b59ede",
+    "20260709_073922_a95add",
+    "cron_2737d51fdb53_20260709_073705",
+    "cron_2737d51fdb53_20260709_070803",
+    "cron_55188484b265_20260709_070003",
+    "20260709_000749_b924f0",
+    "20260709_000701_3916c7",
+    "20260709_000216_6976cd",
+    "cron_2737d51fdb53_20260709_000003",
+    "cron_55188484b265_20260708_183000",
+    "cron_2737d51fdb53_20260708_183000",
+    "20260707_092148_f2e72e",
+    "cron_55188484b265_20260707_070007",
+    "cron_2737d51fdb53_20260707_065807",
+    "cron_55188484b265_20260706_194218",
+    "cron_2737d51fdb53_20260706_194218",
+    "cron_2737d51fdb53_20260705_142119",
+    "cron_ac54a6d36cbe_20260705_142119",
+    "cron_55188484b265_20260703_070033",
+    "20260703_000235_12d103",
+    "20260703_000235_5b26e8",
+    "20260703_000235_7d5f2b",
+    "cron_2737d51fdb53_20260703_000031",
+    "cron_55188484b265_20260702_070038",
+    "20260702_000154_4b52ab",
+    "20260702_000154_53951b",
+    "20260702_000154_78281e",
+    "cron_2737d51fdb53_20260702_000001",
+    "cron_55188484b265_20260701_172347",
+    "20260701_073243_a42ef528",
+    "cron_55188484b265_20260701_070041",
+    "20260701_044855_ca65fa",
+    "20260701_044855_c0a091",
+    "20260701_044855_3d4078",
+    "20260701_000225_03a39e",
+    "20260701_000225_7fe4be",
+    "20260701_000225_3b71ca",
+    "cron_2737d51fdb53_20260701_000037",
+    "cron_ac54a6d36cbe_20260630_143931",
+    "cron_5b2053f01fc7_20260630_133649",
+    "cron_5b2053f01fc7_20260630_130705",
+    "cron_55188484b265_20260630_130038",
+    "cron_55188484b265_20260630_121003",
+    "20260630_072709_9cd08b",
+    "20260630_071515_1cffcc",
+    "20260630_071515_96d5ae",
+    "20260630_071515_0589ae",
+    "cron_7e5599513ca4_20260630_071206",
+    "cron_2737d51fdb53_20260630_071106",
+    "cron_7e5599513ca4_20260630_070006",
+    "20260630_000231_fe6e55",
+    "20260630_000231_372c7f",
+    "20260630_000231_2febad",
+    "cron_2737d51fdb53_20260630_000030",
+    "cron_7e5599513ca4_20260629_070021",
+    "cron_2737d51fdb53_20260629_000019",
+    "20260627_155214_0bed67",
+    "20260627_155113_13d19c",
+    "20260626_160625_a0ab24",
+    "20260626_143848_0be263",
+    "20260626_143847_00c799",
+    "20260626_143846_9df418",
+    "20260626_110543_3015c7",
+    "Obsidian / Vault — sessions liées",
+    "Hermes Agent",
+    "Hermes Agent Obsidian Setup (safe)",
+    "Intégration Hermes Agent + Obsidian",
+    "Sessions Hermes — Index maitre"
+   ],
+   "wikiLinks": [],
+   "connections": 81
+  },
+  {
+   "id": 163,
+   "label": "Overview",
+   "group": "wiki",
+   "tooltip": "# Overview — Hub de synthèse du wiki\n\n> Page hub : résume et relie les pages clés du wiki. À enric",
+   "file_path": "wiki/topics/Overview.md",
+   "type": "topic",
+   "wiki_links": [
+    "README",
+    "Hermes-Agent-Obsidian-Setup",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Liens-internes-Obsidian",
+    "Note",
+    "Modules-principaux-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Memory-Providers-Hermes",
+    "Skills-System-Hermes",
+    "Cron-Troubleshooting",
+    "Google-Workspace",
+    "Installation-Hermes",
+    "Managed-Scope-Hermes",
+    "Vue-Graphique-Couleurs-Obsidian",
+    "Agents-IA-Obsidian-Graphify",
+    "detecteur-radar-android",
+    "Hermes-Agent",
+    "Obsidian",
+    "log",
+    "index",
+    "README",
+    "index",
+    "log",
+    "DECISIONS",
+    "NEXT-ACTIONS",
+    "SOURCES",
+    "Sessions-Index"
+   ],
+   "wikiLinks": [],
+   "connections": 28
+  },
+  {
+   "id": 164,
+   "label": "Sessions-Obsidian___Vault",
+   "group": "wiki",
+   "tooltip": "# Obsidian / Vault\n\n4 sessions Hermes reliées à ce thème :\n\n- [[20260715_132648_931c1599]] — Trans",
+   "file_path": "wiki/topics/Sessions-Obsidian___Vault.md",
+   "type": "topic",
+   "wiki_links": [
+    "20260715_132648_931c1599",
+    "20260715_121415_1511e716",
+    "20260709_111521_e17aaf",
+    "20260707_092148_f2e72e",
+    "Hermes Agent — sessions liées",
+    "Sessions Hermes — Index maitre"
+   ],
+   "wikiLinks": [],
+   "connections": 6
+  },
+  {
+   "id": 165,
+   "label": "bully",
+   "group": "wiki",
+   "tooltip": "# bully\n\nImplémentation C de l'attaque brute-force **WPS** (même faille de conception que reaver),",
+   "file_path": "wiki/topics/wifi-tools/bully.md",
+   "type": "topic",
+   "wiki_links": [
+    "aircrack-ng",
+    "wifi-tools-Overview",
+    "pixiedust-ibm",
+    "Liens internes (Obsidian)",
+    "Installation (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 5
+  },
+  {
+   "id": 166,
+   "label": "dico-john",
+   "group": "wiki",
+   "tooltip": "# dico_john\n\nDossier de **wordlists** pour le bruteforce (contient ~4 fichiers, 2,1M).\n\n## Contenu",
+   "file_path": "wiki/topics/wifi-tools/dico-john.md",
+   "type": "topic",
+   "wiki_links": [
+    "aircrack-ng",
+    "Pyrit",
+    "checkairmon",
+    "wifi-tools-Overview",
+    "captures",
+    "Pentest — Cheat-sheet",
+    "John the Ripper",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 8
+  },
+  {
+   "id": 167,
+   "label": "pixiedust-ibm",
+   "group": "wiki",
+   "tooltip": "# pixiedust-ibm\n\n⚠️ **CORRECTION (2026-07-09)** : ce dossier ne contient **pas** un outil d'attaqu",
+   "file_path": "wiki/topics/wifi-tools/pixiedust-ibm.md",
+   "type": "topic",
+   "wiki_links": [
+    "bully",
+    "bully",
+    "wifi-tools-Overview",
+    "Audit WiFi de A à Z",
+    "Références outils WiFi (dashboard)",
+    "wifite2",
+    "Gerix WiFi Cracker",
+    "Kali wifite (descriptif outil)"
+   ],
+   "wikiLinks": [],
+   "connections": 8
+  },
+  {
+   "id": 168,
+   "label": "aircrack-ng",
+   "group": "wiki",
+   "tooltip": "# aircrack-ng\n\nSuite d'outils de référence pour l'audit WiFi 802.11 (WEP/WPA/WPA2). Version présen",
+   "file_path": "wiki/topics/wifi-tools/aircrack-ng.md",
+   "type": "topic",
+   "wiki_links": [
+    "wifite2",
+    "bully",
+    "Pyrit",
+    "wifi-tools-Overview",
+    "Références outils WiFi (dashboard)",
+    "Pentest Dashboard",
+    "Pentest — Cheat-sheet",
+    "WPA / WPA2 crack",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 169,
+   "label": "checkairmon",
+   "group": "wiki",
+   "tooltip": "# checkairmon\n\nDossier utilitaire d'appui à l'audit (contient ~4 fichiers, 2,1M).\n\n## Contenu réel",
+   "file_path": "wiki/topics/wifi-tools/checkairmon.md",
+   "type": "topic",
+   "wiki_links": [
+    "aircrack-ng",
+    "dico-john",
+    "Pyrit",
+    "wifi-tools-Overview",
+    "captures",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 6
+  },
+  {
+   "id": 170,
+   "label": "captures",
+   "group": "wiki",
+   "tooltip": "# captures\n\nDossier de **captures WiFi d'exemple** (5 fichiers, 80K) — données binaires NON copiée",
+   "file_path": "wiki/topics/wifi-tools/captures.md",
+   "type": "topic",
+   "wiki_links": [
+    "aircrack-ng",
+    "checkairmon",
+    "wifi-tools-Overview",
+    "dico_john",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 5
+  },
+  {
+   "id": 171,
+   "label": "Overview",
+   "group": "wiki",
+   "tooltip": "# wifi-tools — Overview (hub)\n\nEnsemble d'outils d'audit/attaque WiFi présents dans `/home/titof/`",
+   "file_path": "wiki/topics/wifi-tools/Overview.md",
+   "type": "topic",
+   "wiki_links": [
+    "aircrack-ng",
+    "bully",
+    "pixiedust-ibm",
+    "Pyrit",
+    "wifite2",
+    "checkairmon",
+    "dico-john",
+    "captures",
+    "pixiedust-ibm",
+    "pentest-Overview"
+   ],
+   "wikiLinks": [],
+   "connections": 10
+  },
+  {
+   "id": 172,
+   "label": "pyrit",
+   "group": "wiki",
+   "tooltip": "# Pyrit\n\nOutil qui pré-calcule des bases de **Pairwise Master Keys (PMK)** WPA/WPA2-PSK (space-tim",
+   "file_path": "wiki/topics/wifi-tools/pyrit.md",
+   "type": "topic",
+   "wiki_links": [
+    "aircrack-ng",
+    "dico-john",
+    "wifi-tools-Overview",
+    "Shodan",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 5
+  },
+  {
+   "id": 173,
+   "label": "wifite2",
+   "group": "wiki",
+   "tooltip": "# wifite2\n\nAuditeur WiFi **automatisé** (Python, fork `kimocoder/wifite2`, v2.9.9-beta). Clone loc",
+   "file_path": "wiki/topics/wifi-tools/wifite2.md",
+   "type": "topic",
+   "wiki_links": [
+    "pentest-dashboard",
+    "aircrack-ng",
+    "bully",
+    "Pyrit",
+    "checkairmon",
+    "dico-john",
+    "pentest-dashboard",
+    "wifi-tools-Overview",
+    "Références outils WiFi (dashboard)",
+    "Kali wifite (descriptif outil)",
+    "Pentest — Cheat-sheet",
+    "Pentest — Overview",
+    "Intégration Hermes Agent + Obsidian"
+   ],
+   "wikiLinks": [],
+   "connections": 13
+  },
+  {
+   "id": 174,
+   "label": "crunch",
+   "group": "wiki",
+   "tooltip": "# Crunch — générateur de wordlists\n\nGénérateur de listes de mots en ligne de commande. Souvent cou",
+   "file_path": "wiki/topics/pentest/crunch.md",
+   "type": "topic",
+   "wiki_links": [
+    "wpa-crack",
+    "john-the-ripper",
+    "Pentest — Cheat-sheet",
+    "WEP vs WPA crack",
+    "aircrack-ng",
+    "airolib-ng (tables WPA)"
+   ],
+   "wikiLinks": [],
+   "connections": 6
+  },
+  {
+   "id": 175,
+   "label": "krack-detector",
+   "group": "wiki",
+   "tooltip": "# Détection de l'attaque KRACK (WPA2)\n\n**KRACK** (Key Reinstallation Attacks, 2017) exploite la re",
+   "file_path": "wiki/topics/pentest/krack-detector.md",
+   "type": "topic",
+   "wiki_links": [
+    "wpa-crack",
+    "secu-hardening"
+   ],
+   "wikiLinks": [],
+   "connections": 2
+  },
+  {
+   "id": 176,
+   "label": "mac-spoofing",
+   "group": "wiki",
+   "tooltip": "# Spoofing / changement d'adresse MAC\n\nUtile pour (1) **contourner un filtrage MAC** sur un AP (se",
+   "file_path": "wiki/topics/pentest/mac-spoofing.md",
+   "type": "topic",
+   "wiki_links": [
+    "Pentest — Cheat-sheet"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 177,
+   "label": "gerix",
+   "group": "wiki",
+   "tooltip": "# Gerix WiFi Cracker (GUI front-end aircrack-ng)\n\nInterface graphique Python/Qt pour la suite airc",
+   "file_path": "wiki/topics/pentest/gerix.md",
+   "type": "topic",
+   "wiki_links": [
+    "wifite2",
+    "wep-crack",
+    "wpa-crack",
+    "Audit WiFi de A à Z",
+    "Références outils WiFi (dashboard)",
+    "Pentest — Cheat-sheet",
+    "Kali wifite (descriptif outil)",
+    "Installation (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 8
+  },
+  {
+   "id": 178,
+   "label": "audit-wifi-aaz",
+   "group": "wiki",
+   "tooltip": "# Audit WiFi de A à Z\n\nParcours end-to-end d'un **audit de son propre réseau WiFi** (ou cible auto",
+   "file_path": "wiki/topics/pentest/audit-wifi-aaz.md",
+   "type": "topic",
+   "wiki_links": [
+    "wifite2",
+    "awus036-fix",
+    "rtl8723be-driver",
+    "wifite2",
+    "mac-spoofing",
+    "wep-crack",
+    "wpa-crack",
+    "airolib-ng",
+    "crunch",
+    "wifite2",
+    "john-the-ripper",
+    "crunch",
+    "wireshark-tshark",
+    "loic",
+    "krack-detector",
+    "secu-hardening",
+    "shodan",
+    "wep-vs-wpa",
+    "cheat-sheet",
+    "pentest-Overview",
+    "Sessions Hermes — Index maitre",
+    "pixiedust-ibm",
+    "Gerix WiFi Cracker",
+    "Références outils WiFi (dashboard)",
+    "dico_john"
+   ],
+   "wikiLinks": [],
+   "connections": 25
+  },
+  {
+   "id": 179,
+   "label": "shodan",
+   "group": "wiki",
+   "tooltip": "# Shodan\n\nMoteur de recherche de **devices connectés à Internet** (serveurs, routeurs, caméras IP,",
+   "file_path": "wiki/topics/pentest/shodan.md",
+   "type": "topic",
+   "wiki_links": [
+    "secu-hardening",
+    "secu-hardening",
+    "wpa-crack",
+    "Pentest — Cheat-sheet",
+    "Pentest — Overview",
+    "Pyrit",
+    "wifite2",
+    "Pentest Dashboard"
+   ],
+   "wikiLinks": [],
+   "connections": 8
+  },
+  {
+   "id": 180,
+   "label": "secu-hardening",
+   "group": "wiki",
+   "tooltip": "# Hardening serveur (VPS) — défense\n\nNotes de durcissement d'un serveur (issu `secu.txt`, orienté",
+   "file_path": "wiki/topics/pentest/secu-hardening.md",
+   "type": "topic",
+   "wiki_links": [
+    "Pentest — Cheat-sheet",
+    "Audit WiFi de A à Z",
+    "Hermes VPS — Infra, Crons & Sauvegardes"
+   ],
+   "wikiLinks": [],
+   "connections": 3
+  },
+  {
+   "id": 181,
+   "label": "backtrack",
+   "group": "wiki",
+   "tooltip": "# BackTrack (distro pentest historique)\n\nAncienne distribution live-CD spécialisée tests d'intrusi",
+   "file_path": "wiki/topics/pentest/backtrack.md",
+   "type": "topic",
+   "wiki_links": [
+    "wep-crack",
+    "wpa-crack",
+    "mac-spoofing",
+    "wireshark-tshark"
+   ],
+   "wikiLinks": [],
+   "connections": 4
+  },
+  {
+   "id": 182,
+   "label": "pentest-dashboard",
+   "group": "wiki",
+   "tooltip": "# Pentest Dashboard (Flask + orchestrateur)\n\nDashboard web pour **auditer son propre réseau WiFi**",
+   "file_path": "wiki/topics/pentest/pentest-dashboard.md",
+   "type": "topic",
+   "wiki_links": [
+    "secu-hardening",
+    "pentest-dashboard",
+    "pentest-Overview",
+    "audit-wifi-aaz",
+    "cheat-sheet",
+    "wifite2",
+    "wep-crack",
+    "wpa-crack",
+    "Références outils WiFi (dashboard)",
+    "Pentest — Overview",
+    "Site poursavoirfaire (Symfony 5.4)"
+   ],
+   "wikiLinks": [],
+   "connections": 11
+  },
+  {
+   "id": 183,
+   "label": "Overview",
+   "group": "wiki",
+   "tooltip": "# Pentest — Overview (hub)\n\nEnsemble de notes de pentesting / audit sécurité issues de `/home/tito",
+   "file_path": "wiki/topics/pentest/Overview.md",
+   "type": "topic",
+   "wiki_links": [
+    "wifi-tools-Overview",
+    "wep-crack",
+    "wpa-crack",
+    "airolib-ng",
+    "mac-spoofing",
+    "gerix",
+    "backtrack",
+    "wifite2",
+    "john-the-ripper",
+    "crunch",
+    "loic",
+    "wireshark-tshark",
+    "secu-hardening",
+    "krack-detector",
+    "rtl8723be-driver",
+    "awus036-fix",
+    "kali-tools-overview",
+    "kali-wifite",
+    "wifi-tools-refs",
+    "john-the-ripper",
+    "cheat-sheet",
+    "audit-wifi-aaz",
+    "wep-vs-wpa",
+    "Pentest Dashboard",
+    "Hermes — Miroir Mémoire & Préférences"
+   ],
+   "wikiLinks": [],
+   "connections": 25
+  },
+  {
+   "id": 184,
+   "label": "cheat-sheet",
+   "group": "wiki",
+   "tooltip": "# Pentest — Cheat-sheet (toutes les commandes)\n\nCondensé de référence rapide. Chaque bloc renvoie",
+   "file_path": "wiki/topics/pentest/cheat-sheet.md",
+   "type": "topic",
+   "wiki_links": [
+    "awus036-fix",
+    "rtl8723be-driver",
+    "wep-crack",
+    "wpa-crack",
+    "crunch",
+    "airolib-ng",
+    "mac-spoofing",
+    "john-the-ripper",
+    "crunch",
+    "loic",
+    "wireshark-tshark",
+    "wireshark-tshark",
+    "krack-detector",
+    "secu-hardening",
+    "wifite2",
+    "shodan",
+    "WEP vs WPA crack",
+    "Références outils WiFi (dashboard)",
+    "dico_john",
+    "Audit WiFi de A à Z",
+    "Pentest — Overview"
+   ],
+   "wikiLinks": [],
+   "connections": 21
+  },
+  {
+   "id": 185,
+   "label": "wifi-tools-refs",
+   "group": "wiki",
+   "tooltip": "# Références outils WiFi (dashboard)\n\nLiens de référence pour les outils pilotés par le **dashboar",
+   "file_path": "wiki/topics/pentest/wifi-tools-refs.md",
+   "type": "topic",
+   "wiki_links": [
+    "wifite2",
+    "aircrack-ng",
+    "pentest-dashboard",
+    "Overview",
+    "Kali wifite (descriptif outil)",
+    "Pentest — Cheat-sheet",
+    "Gerix WiFi Cracker",
+    "Audit WiFi de A à Z",
+    "pixiedust-ibm"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 186,
+   "label": "wep-crack",
+   "group": "wiki",
+   "tooltip": "# Crack clé WEP\n\nWEP (Wired Equivalent Privacy) est **obsolète** : cassable en quelques minutes, m",
+   "file_path": "wiki/topics/pentest/wep-crack.md",
+   "type": "topic",
+   "wiki_links": [
+    "awus036-fix",
+    "mac-spoofing",
+    "wpa-crack",
+    "WEP vs WPA crack",
+    "Pentest — Cheat-sheet"
+   ],
+   "wikiLinks": [],
+   "connections": 5
+  },
+  {
+   "id": 187,
+   "label": "airolib-ng",
+   "group": "wiki",
+   "tooltip": "# airolib-ng — tables de hachage WPA (PMK pré-calculés)\n\n`airolib-ng` (suite aircrack-ng) pré-calc",
+   "file_path": "wiki/topics/pentest/airolib-ng.md",
+   "type": "topic",
+   "wiki_links": [
+    "wpa-crack",
+    "Pentest — Cheat-sheet",
+    "WEP vs WPA crack"
+   ],
+   "wikiLinks": [],
+   "connections": 3
+  },
+  {
+   "id": 188,
+   "label": "john-the-ripper",
+   "group": "wiki",
+   "tooltip": "# John the Ripper (JTR)\n\nCracker de mots de passe libre (openwall). Détecte auto le format de hash",
+   "file_path": "wiki/topics/pentest/john-the-ripper.md",
+   "type": "topic",
+   "wiki_links": [
+    "crunch",
+    "wpa-crack",
+    "Pentest — Cheat-sheet",
+    "dico_john",
+    "WEP vs WPA crack",
+    "Sessions Hermes — Index maitre",
+    "Hermes Agent — sessions liées"
+   ],
+   "wikiLinks": [],
+   "connections": 7
+  },
+  {
+   "id": 189,
+   "label": "wpa-crack",
+   "group": "wiki",
+   "tooltip": "# Crack clé WPA / WPA2\n\nWPA se casse par **dictionnaire sur le handshake** (4-way), pas par statis",
+   "file_path": "wiki/topics/pentest/wpa-crack.md",
+   "type": "topic",
+   "wiki_links": [
+    "crunch",
+    "john-the-ripper",
+    "airolib-ng",
+    "Pentest — Cheat-sheet",
+    "WEP vs WPA crack",
+    "aircrack-ng",
+    "WEP crack",
+    "dico_john"
+   ],
+   "wikiLinks": [],
+   "connections": 8
+  },
+  {
+   "id": 190,
+   "label": "kali-tools-overview",
+   "group": "wiki",
+   "tooltip": "# Kali Tools — Classification officielle\n\nExtraite de `kali.org/tools`. Vue par catégorie des outi",
+   "file_path": "wiki/topics/pentest/kali-tools-overview.md",
+   "type": "topic",
+   "wiki_links": [
+    "john-the-ripper",
+    "wpa-crack",
+    "wifite2",
+    "Overview",
+    "Kali wifite (descriptif outil)",
+    "Obsidian",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 7
+  },
+  {
+   "id": 191,
+   "label": "kali-wifite",
+   "group": "wiki",
+   "tooltip": "# Kali wifite (descriptif outil)\n\nScript Python (`derv82`, fork `kimocoder/wifite2` 2.8.1) qui **a",
+   "file_path": "wiki/topics/pentest/kali-wifite.md",
+   "type": "topic",
+   "wiki_links": [
+    "wifite2",
+    "aircrack-ng",
+    "pyrit",
+    "Overview",
+    "Références outils WiFi (dashboard)",
+    "Kali Tools — Classification officielle",
+    "Pentest — Cheat-sheet",
+    "Liens internes (Obsidian)",
+    "Installation (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 192,
+   "label": "rtl8723be-driver",
+   "group": "wiki",
+   "tooltip": "# Pilote WiFi Realtek RTL8723BE (compilation manuelle)\n\nLe chipset Realtek RTL8723BE pose souvent",
+   "file_path": "wiki/topics/pentest/rtl8723be-driver.md",
+   "type": "topic",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 193,
+   "label": "awus036-fix",
+   "group": "wiki",
+   "tooltip": "# Correctif déconnexion carte Alfa AWUS036\n\nLa carte USB Alfa AWUS036 (chipset RTL8187) déconnecte",
+   "file_path": "wiki/topics/pentest/awus036-fix.md",
+   "type": "topic",
+   "wiki_links": [
+    "wep-crack",
+    "wpa-crack"
+   ],
+   "wikiLinks": [],
+   "connections": 2
+  },
+  {
+   "id": 194,
+   "label": "wireshark-tshark",
+   "group": "wiki",
+   "tooltip": "# Wireshark / TShark — analyse de trafic\n\nSniffeur de paquets. Dans les tutos pentest, utilisé pou",
+   "file_path": "wiki/topics/pentest/wireshark-tshark.md",
+   "type": "topic",
+   "wiki_links": [
+    "loic",
+    "loic",
+    "Pentest — Cheat-sheet",
+    "WEP vs WPA crack",
+    "WEP crack"
+   ],
+   "wikiLinks": [],
+   "connections": 5
+  },
+  {
+   "id": 195,
+   "label": "loic",
+   "group": "wiki",
+   "tooltip": "# LOIC (Low Orbit Ion Cannon)\n\nOutil de **flood / DoS** (TCP/UDP/HTTP) sous Windows/Linux. Histori",
+   "file_path": "wiki/topics/pentest/loic.md",
+   "type": "topic",
+   "wiki_links": [
+    "wireshark-tshark",
+    "Kali wifite (descriptif outil)",
+    "Installation (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 3
+  },
+  {
+   "id": 196,
+   "label": "cron-troubleshooting",
+   "group": "wiki",
+   "tooltip": "# Cron Troubleshooting (Hermes)\n\nDiagnostic des jobs cron Hermes. 4 familles de pannes : **déclenc",
+   "file_path": "wiki/topics/hermes/cron-troubleshooting.md",
+   "type": "topic",
+   "wiki_links": [
+    "Hermes-Agent-Obsidian-Setup",
+    "Skills-System-Hermes",
+    "Managed-Scope-Hermes",
+    "Google Workspace (Hermes skill)",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 5
+  },
+  {
+   "id": 197,
+   "label": "google-workspace",
+   "group": "wiki",
+   "tooltip": "# Google Workspace (Hermes skill)\n\nSkill `skills/productivity/google-workspace/` : **Gmail, Calend",
+   "file_path": "wiki/topics/hermes/google-workspace.md",
+   "type": "topic",
+   "wiki_links": [
+    "Skills-System-Hermes",
+    "Hermes-Agent-Obsidian-Setup",
+    "Managed-Scope-Hermes",
+    "Hermes Agent",
+    "Cron Troubleshooting (Hermes)",
+    "Modules principaux (Obsidian)",
+    "Intégration Hermes Agent + Obsidian",
+    "Hermes Agent — sessions liées"
+   ],
+   "wikiLinks": [],
+   "connections": 8
+  },
+  {
+   "id": 198,
+   "label": "detecteur-radar-android",
+   "group": "wiki",
+   "tooltip": "# Détecteurs de radar & alternatives Coyote — Android gratuit\n\n> Recherche appli type Coyote (aler",
+   "file_path": "wiki/topics/android-apps/detecteur-radar-android.md",
+   "type": "topic",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 199,
+   "label": "Web-Clipper-Obsidian",
+   "group": "wiki",
+   "tooltip": "# Web Clipper (Obsidian)\n\n> Concept : extension de navigateur gratuite qui sauvegarde du contenu w",
+   "file_path": "wiki/concepts/Web-Clipper-Obsidian.md",
+   "type": "concept",
+   "wiki_links": [
+    "Obsidian-as-Note-Layer",
+    "Obsidian",
+    "Liens-internes-Obsidian",
+    "Modules-principaux-Obsidian",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "NEXT-ACTIONS",
+    "Installation (Hermes)",
+    "Memory Providers (Hermes)",
+    "Skills System (Hermes)",
+    "Hermes Agent",
+    "Managed Scope (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 12
+  },
+  {
+   "id": 200,
+   "label": "Liens-internes-Obsidian",
+   "group": "wiki",
+   "tooltip": "# Liens internes (Obsidian)\n\n> Concept : les liens internes `[[Note]]` sont « des citoyens de prem",
+   "file_path": "wiki/concepts/Liens-internes-Obsidian.md",
+   "type": "concept",
+   "wiki_links": [
+    "Note",
+    "Persistence-Layers",
+    "Persistence-Layers.md",
+    "Note#Entête",
+    "#Entête",
+    "Note#A#B",
+    "Note#^id-bloc",
+    "## entête",
+    "^^ bloc",
+    "Note|Nom perso",
+    "",
+    "Fichier.png",
+    "Note",
+    "Nom de la page",
+    "Obsidian",
+    "Modules-principaux-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Memory Providers (Hermes)",
+    "Installation (Hermes)",
+    "Skills System (Hermes)",
+    "Managed Scope (Hermes)",
+    "Agents IA branchés sur le même Obsidian (Graphify)"
+   ],
+   "wikiLinks": [],
+   "connections": 24
+  },
+  {
+   "id": 201,
+   "label": "Persistence-Layers",
+   "group": "wiki",
+   "tooltip": "# Persistence Layers (Hermes)\n\n> Concept clé : Hermes sépare les couches de persistance pour évite",
+   "file_path": "wiki/concepts/Persistence-Layers.md",
+   "type": "concept",
+   "wiki_links": [
+    "Hermes-Agent",
+    "Obsidian-as-Note-Layer",
+    "Hermes-Agent-Obsidian-Setup",
+    "raw/articles/hermes-agent-obsidian-integration"
+   ],
+   "wikiLinks": [],
+   "connections": 4
+  },
+  {
+   "id": 202,
+   "label": "Memory-Providers-Hermes",
+   "group": "wiki",
+   "tooltip": "# Memory Providers (Hermes)\n\n> Concept : Hermes possède une mémoire built-in (MEMORY.md / USER.md)",
+   "file_path": "wiki/concepts/Memory-Providers-Hermes.md",
+   "type": "concept",
+   "wiki_links": [
+    "Obsidian-as-Note-Layer",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Hermes-Agent",
+    "Skills-System-Hermes",
+    "Liens internes (Obsidian)",
+    "Hermes — Miroir Mémoire & Préférences",
+    "Web Clipper (Obsidian)",
+    "Installation (Hermes)",
+    "Obsidian"
+   ],
+   "wikiLinks": [],
+   "connections": 10
+  },
+  {
+   "id": 203,
+   "label": "Hermes-Memoire-Miroir",
+   "group": "wiki",
+   "tooltip": "# Hermes — Miroir Mémoire & Préférences\n\n> Copie de sauvegarde de la mémoire persistante Hermes +",
+   "file_path": "wiki/concepts/Hermes-Memoire-Miroir.md",
+   "type": "reference",
+   "wiki_links": [
+    "Hermes-VPS-Infra-Backup",
+    "Hermes-Anti-Injection-Curator",
+    "Hermes-VPS-Infra-Backup",
+    "Hermes-Anti-Injection-Curator",
+    "Memory Providers (Hermes)",
+    "Hermes Agent",
+    "Hermes Agent Obsidian Setup (safe)",
+    "Hermes Agent — sessions liées",
+    "Pentest — Overview"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 204,
+   "label": "Modules-principaux-Obsidian",
+   "group": "wiki",
+   "tooltip": "# Modules principaux (Obsidian)\n\n> Concept : fonctionnalités officielles développées par l'équipe",
+   "file_path": "wiki/concepts/Modules-principaux-Obsidian.md",
+   "type": "concept",
+   "wiki_links": [
+    "Hermes Agent Obsidian Setup (safe)",
+    "Google Workspace (Hermes skill)",
+    "Installation (Hermes)",
+    "Memory Providers (Hermes)",
+    "Skills System (Hermes)",
+    "Obsidian",
+    "Liens-internes-Obsidian",
+    "Web-Clipper-Obsidian",
+    "Persistence-Layers"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 205,
+   "label": "Installation-Hermes",
+   "group": "wiki",
+   "tooltip": "# Installation (Hermes)\n\n> Concept : installer Hermes Agent (cli + desktop) en < 2 min. Source : d",
+   "file_path": "wiki/concepts/Installation-Hermes.md",
+   "type": "concept",
+   "wiki_links": [
+    "Hermes-Agent",
+    "Managed-Scope-Hermes",
+    "Persistence-Layers",
+    "Hermes-Agent",
+    "Managed-Scope-Hermes",
+    "Persistence-Layers",
+    "Memory-Providers-Hermes",
+    "Hermes Agent Obsidian Setup (safe)",
+    "Liens internes (Obsidian)",
+    "Web Clipper (Obsidian)",
+    "Modules principaux (Obsidian)",
+    "Skills System (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 12
+  },
+  {
+   "id": 206,
+   "label": "Second-Cerveau-IA-Obsidian",
+   "group": "wiki",
+   "tooltip": "# Second cerveau IA avec Obsidian\n\nMéthode pour construire un « second cerveau » (base de connaiss",
+   "file_path": "wiki/concepts/Second-Cerveau-IA-Obsidian.md",
+   "type": "concept",
+   "wiki_links": [
+    "second-cerveau-ia-obsidian",
+    "Hermes-Agent-Obsidian-Setup",
+    "Obsidian",
+    "Modules-principaux-Obsidian",
+    "Hermes-Agent-Obsidian-Setup",
+    "README",
+    "Persistence-Layers",
+    "Vue-Graphique-Couleurs-Obsidian",
+    "Liens internes (Obsidian)",
+    "Site poursavoirfaire (Symfony 5.4)",
+    "Agents IA branchés sur le même Obsidian (Graphify)"
+   ],
+   "wikiLinks": [],
+   "connections": 11
+  },
+  {
+   "id": 207,
+   "label": "Obsidian-as-Note-Layer",
+   "group": "wiki",
+   "tooltip": "# Obsidian as Note Layer\n\n> Concept : Obsidian = l'espace de notes *lisible* autour de l'agent, PA",
+   "file_path": "wiki/concepts/Obsidian-as-Note-Layer.md",
+   "type": "concept",
+   "wiki_links": [
+    "Persistence-Layers",
+    "Hermes-Agent-Obsidian-Setup",
+    "Hermes-Agent",
+    "raw/articles/hermes-agent-obsidian-integration"
+   ],
+   "wikiLinks": [],
+   "connections": 4
+  },
+  {
+   "id": 208,
+   "label": "Site-Poursavoirfaire-Symfony",
+   "group": "wiki",
+   "tooltip": "# Site poursavoirfaire (Symfony 5.4)\n\nAudit d'un site web personnel « pour savoir faire » (tutorie",
+   "file_path": "wiki/concepts/Site-Poursavoirfaire-Symfony.md",
+   "type": "concept",
+   "wiki_links": [
+    "Hermes-Agent-Obsidian-Integration",
+    "Second-Cerveau-IA-Obsidian",
+    "Modules-principaux-Obsidian",
+    "Audit WiFi de A à Z",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 5
+  },
+  {
+   "id": 209,
+   "label": "Managed-Scope-Hermes",
+   "group": "wiki",
+   "tooltip": "# Managed Scope (Hermes)\n\n> Concept : un admin peut pousser une config + secrets **non modifiables",
+   "file_path": "wiki/concepts/Managed-Scope-Hermes.md",
+   "type": "concept",
+   "wiki_links": [
+    "Obsidian-as-Note-Layer",
+    "Persistence-Layers",
+    "Installation-Hermes",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Hermes-Agent",
+    "Liens internes (Obsidian)",
+    "Obsidian",
+    "Web Clipper (Obsidian)",
+    "Memory Providers (Hermes)",
+    "Skills System (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 11
+  },
+  {
+   "id": 210,
+   "label": "Vue-Graphique-Couleurs-Obsidian",
+   "group": "wiki",
+   "tooltip": "# Vue graphique colorée Obsidian\n\nMéthode pour rendre le graphe de liens Obsidian lisible et attra",
+   "file_path": "wiki/concepts/Vue-Graphique-Couleurs-Obsidian.md",
+   "type": "concept",
+   "wiki_links": [
+    "Obsidian",
+    "Modules-principaux-Obsidian",
+    "Liens-internes-Obsidian",
+    "Note"
+   ],
+   "wikiLinks": [],
+   "connections": 4
+  },
+  {
+   "id": 211,
+   "label": "Graph-First-Recall-Skill",
+   "group": "wiki",
+   "tooltip": "# Graph First Recall (skill Hermes)\n\nSkill Hermes qui applique la **méthode de rappel économe en t",
+   "file_path": "wiki/concepts/Graph-First-Recall-Skill.md",
+   "type": "concept",
+   "wiki_links": [
+    "Agents-IA-Obsidian-Graphify",
+    "...",
+    "Agents-IA-Obsidian-Graphify",
+    "Obsidian",
+    "Second-Cerveau-IA-Obsidian",
+    "Liens-internes-Obsidian",
+    "Note",
+    "Skills System (Hermes)",
+    "Agents-IA-Obsidian-Graphify"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 212,
+   "label": "Hermes-Anti-Injection-Curator",
+   "group": "wiki",
+   "tooltip": "# Hermes — Anti-Injection & Curator\n\n> Deux composants de sécurité/maintenance Hermes documentés l",
+   "file_path": "wiki/concepts/Hermes-Anti-Injection-Curator.md",
+   "type": "concept",
+   "wiki_links": [
+    "Managed-Scope-Hermes"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 213,
+   "label": "Hermes-VPS-Infra-Backup",
+   "group": "wiki",
+   "tooltip": "# Hermes VPS — Infra, Crons & Sauvegardes\n\n> Faits d'infrastructure déplacés depuis la mémoire per",
+   "file_path": "wiki/concepts/Hermes-VPS-Infra-Backup.md",
+   "type": "concept",
+   "wiki_links": [
+    "Hermes-Anti-Injection-Curator",
+    "Managed-Scope-Hermes",
+    "Hermes-Memoire-Miroir",
+    "Hardening serveur (VPS)"
+   ],
+   "wikiLinks": [],
+   "connections": 4
+  },
+  {
+   "id": 214,
+   "label": "Agents-IA-Obsidian-Graphify",
+   "group": "wiki",
+   "tooltip": "# Agents IA branchés sur le même Obsidian (Graphify)\n\nVidéo FR de **Mike Codeur** : « J'ai branché",
+   "file_path": "wiki/concepts/Agents-IA-Obsidian-Graphify.md",
+   "type": "concept",
+   "wiki_links": [
+    "Obsidian",
+    "Second-Cerveau-IA-Obsidian",
+    "Obsidian-as-Note-Layer",
+    "Modules-principaux-Obsidian",
+    "Liens-internes-Obsidian",
+    "Note",
+    "Graph-First-Recall-Skill",
+    "Références outils WiFi (dashboard)",
+    "Skills System (Hermes)"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 215,
+   "label": "Skills-System-Hermes",
+   "group": "wiki",
+   "tooltip": "# Skills System (Hermes)\n\n> Concept : les **skills** sont des documents de connaissance à la deman",
+   "file_path": "wiki/concepts/Skills-System-Hermes.md",
+   "type": "concept",
+   "wiki_links": [
+    "Hermes-Agent-Obsidian-Setup",
+    "Memory-Providers-Hermes",
+    "Persistence-Layers",
+    "Hermes-Agent",
+    "Persistence-Layers",
+    "Obsidian-as-Note-Layer",
+    "Memory-Providers-Hermes",
+    "Hermes-Anti-Injection-Curator",
+    "Hermes-VPS-Infra-Backup",
+    "Liens internes (Obsidian)",
+    "Google Workspace (Hermes skill)",
+    "Web Clipper (Obsidian)",
+    "Installation (Hermes)",
+    "Obsidian"
+   ],
+   "wikiLinks": [],
+   "connections": 14
+  },
+  {
+   "id": 216,
+   "label": "Hermes-Agent-Obsidian-Integration",
+   "group": "wiki",
+   "tooltip": "# Intégration Hermes Agent + Obsidian\n\nGuide officiel (7 juin 2026) sur la connexion d'Hermes Agen",
+   "file_path": "wiki/concepts/Hermes-Agent-Obsidian-Integration.md",
+   "type": "concept",
+   "wiki_links": [
+    "Managed-Scope-Hermes",
+    "Hermes-Agent-Obsidian-Setup",
+    "Managed-Scope-Hermes",
+    "Persistence-Layers",
+    "Obsidian",
+    "Second-Cerveau-IA-Obsidian",
+    "Modules-principaux-Obsidian",
+    "Hermes Agent",
+    "Hermes Agent — sessions liées",
+    "wifite2",
+    "Google Workspace (Hermes skill)",
+    "Liens internes (Obsidian)"
+   ],
+   "wikiLinks": [],
+   "connections": 12
+  },
+  {
+   "id": 217,
+   "label": "2026-07-16",
+   "group": "Daily",
+   "tooltip": "# 2026-07-16 — Daily\n\n## Résumé de la session\nAudit de santé complet du coffre Obsidian, consolida",
+   "file_path": "Daily/2026-07-16.md",
+   "type": "daily",
+   "wiki_links": [
+    "Cron-Troubleshooting",
+    "Agents-IA-Obsidian-Graphify",
+    "Graph-First-Recall-Skill",
+    "Agents-IA-Obsidian-Graphify",
+    "Hermes-Anti-Injection-Curator",
+    "Hermes-VPS-Infra-Backup",
+    "Hermes-Memoire-Miroir",
+    "Overview",
+    "Graph-First-Recall-Skill",
+    "Sessions-Index"
+   ],
+   "wikiLinks": [],
+   "connections": 10
+  },
+  {
+   "id": 218,
+   "label": "pentest-guide",
+   "group": "Exports",
+   "tooltip": "# PENTEST - Guide complet (export)\n\n> Export combine du coffre Obsidian (genere 2026-07-09). Sources",
+   "file_path": "Exports/pentest-guide.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 219,
+   "label": "obsidian-agents-graphify-3RuzdZZQ8no",
+   "group": "raw",
+   "tooltip": "# J'ai branché tous mes Agents IA sur le même Obsidian (Graphify)\n\n> Source brute (transcription Y",
+   "file_path": "raw/videos/obsidian-agents-graphify-3RuzdZZQ8no.md",
+   "type": "raw-video-transcript",
+   "wiki_links": [
+    "Agents-IA-Obsidian-Graphify"
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 220,
+   "label": "obsidian-couleurs-vue-graphique-8QV6NdaIzy8",
+   "group": "raw",
+   "tooltip": "# Obsidian — mettre des couleurs dans la vue graphique\n\n> Source brute (transcription YouTube FR,",
+   "file_path": "raw/videos/obsidian-couleurs-vue-graphique-8QV6NdaIzy8.md",
+   "type": "raw-video-transcript",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 221,
+   "label": "Pyrit",
+   "group": "raw",
+   "tooltip": "# Documentation extraite : Pyrit/README.md\n\n```\n# Pyrit #\nPyrit allows you to create massive datab",
+   "file_path": "raw/notes/wifi-tools/Pyrit.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 222,
+   "label": "bully",
+   "group": "raw",
+   "tooltip": "# Documentation extraite : bully/README.md\n\n```\n# OVERVIEW [![License](https://img.shields.io/badg",
+   "file_path": "raw/notes/wifi-tools/bully.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 223,
+   "label": "pixiedust",
+   "group": "raw",
+   "tooltip": "# Documentation extraite : pixiedust/README.md\n\n```\n# PixieDust\n\n[![PyPI version](https://badge.fu",
+   "file_path": "raw/notes/wifi-tools/pixiedust.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 224,
+   "label": "checkairmon",
+   "group": "raw",
+   "tooltip": "# Manifeste du dossier checkairmon\n\n```\nNB_FICHIERS=4\nTAILLE=2,1M\n--- TOP ---\nwordlist-top4800-pro",
+   "file_path": "raw/notes/wifi-tools/checkairmon.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 225,
+   "label": "captures",
+   "group": "raw",
+   "tooltip": "# Manifeste du dossier captures\n\n```\nNB_FICHIERS=5\nTAILLE=80K\n--- TOP ---\naircrack_test-01.cap\nair",
+   "file_path": "raw/notes/wifi-tools/captures.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 226,
+   "label": "dico_john",
+   "group": "raw",
+   "tooltip": "# Manifeste du dossier dico_john\n\n```\nNB_FICHIERS=4\nTAILLE=2,1M\n--- TOP ---\nwordlist-top4800-proba",
+   "file_path": "raw/notes/wifi-tools/dico_john.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 227,
+   "label": "wifite2",
+   "group": "raw",
+   "tooltip": "# Manifeste du dossier wifite2\n\n```\nNB_FICHIERS=58\nTAILLE=1,6M\n--- TOP ---\n```",
+   "file_path": "raw/notes/wifi-tools/wifite2.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 228,
+   "label": "aircrack-ng-1.7",
+   "group": "raw",
+   "tooltip": "# Documentation extraite : aircrack-ng-1.7/README\n\n```\nDocumentation, tutorials, ... can be found",
+   "file_path": "raw/notes/wifi-tools/aircrack-ng-1.7.md",
+   "type": "source",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 229,
+   "label": "wifi-tools-refs",
+   "group": "raw",
+   "tooltip": "# Ressources outils WiFi (airmon-ng / airodump-ng / wifite2)\n\nLiens de reference pour la gestion des",
+   "file_path": "raw/notes/pentest/wifi-tools-refs.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 230,
+   "label": "kali-john",
+   "group": "raw",
+   "tooltip": "# Source web — Kali Tools : john (John the Ripper)\nURL: https://www.kali.org/tools/john/\nRécupéré: 2",
+   "file_path": "raw/notes/pentest/kali-john.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 231,
+   "label": "kali-tools-overview",
+   "group": "raw",
+   "tooltip": "# Source web — Kali Tools (vue d'ensemble par catégorie)\nURL: https://www.kali.org/tools/\nRécupéré:",
+   "file_path": "raw/notes/pentest/kali-tools-overview.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 232,
+   "label": "kali-wifite",
+   "group": "raw",
+   "tooltip": "# Source web — Kali Tools : wifite\nURL: https://www.kali.org/tools/wifite/\nRécupéré: 2026-07-09\n\n##",
+   "file_path": "raw/notes/pentest/kali-wifite.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 233,
+   "label": "hermes-agent-obsidian-integration",
+   "group": "raw",
+   "tooltip": "Intégration d'Hermes Agent Obsidian : notes locales, mémoire et flux de travail Markdown\nMise à jo",
+   "file_path": "raw/articles/hermes-agent-obsidian-integration.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 234,
+   "label": "site-poursavoirfaire-symfony-audit",
+   "group": "raw",
+   "tooltip": "# Site poursavoirfaire — Symfony 5.4 (sauvegarde 2023-04-05)\n\nSource : `/mnt/2F5E52A776E13416/AA_s",
+   "file_path": "raw/articles/site-poursavoirfaire-symfony-audit.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 235,
+   "label": "second-cerveau-ia-obsidian",
+   "group": "raw",
+   "tooltip": "Guide complet : Votre second cerveau avec l'IA (Obsidian, wiki, LLM)\n27/5/2026\n\n\nRésumé\nFini la co",
+   "file_path": "raw/articles/second-cerveau-ia-obsidian.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 236,
+   "label": "skills-google-workspace",
+   "group": "raw",
+   "tooltip": "# Google Workspace Skill\n\nGmail, Calendar, Drive, Contacts, Sheets, and Docs integration for Herme",
+   "file_path": "raw/articles/hermes-docs/skills-google-workspace.md",
+   "type": "original",
+   "wiki_links": [
+    "\"new\",\"row\",\"data\""
+   ],
+   "wikiLinks": [],
+   "connections": 1
+  },
+  {
+   "id": 237,
+   "label": "work-with-skills",
+   "group": "raw",
+   "tooltip": "# Working with Skills\n\nSkills are on-demand knowledge documents that teach Hermes how to handle sp",
+   "file_path": "raw/articles/hermes-docs/work-with-skills.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 238,
+   "label": "cron-troubleshooting",
+   "group": "raw",
+   "tooltip": "# Cron Troubleshooting\n\nWhen a cron job isn't behaving as expected, work through these checks in o",
+   "file_path": "raw/articles/hermes-docs/cron-troubleshooting.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 239,
+   "label": "creating-skills",
+   "group": "raw",
+   "tooltip": "# Creating Skills\n\nSkills are the preferred way to add new capabilities to Hermes Agent. They're e",
+   "file_path": "raw/articles/hermes-docs/creating-skills.md",
+   "type": "original",
+   "wiki_links": [
+    "as_document",
+    "as_document"
+   ],
+   "wikiLinks": [],
+   "connections": 2
+  },
+  {
+   "id": 240,
+   "label": "installation",
+   "group": "raw",
+   "tooltip": "# Installation\n\nGet Hermes Agent up and running in under two minutes!\n\n:::tip Platform Support\nFor",
+   "file_path": "raw/articles/hermes-docs/installation.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 241,
+   "label": "memory-providers",
+   "group": "raw",
+   "tooltip": "# Memory Providers\n\nHermes Agent ships with 8 external memory provider plugins that give the agent",
+   "file_path": "raw/articles/hermes-docs/memory-providers.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 242,
+   "label": "managed-scope",
+   "group": "raw",
+   "tooltip": "# Managed Scope\n\n**Managed scope** lets an administrator push a baseline of configuration and\nsecr",
+   "file_path": "raw/articles/hermes-docs/managed-scope.md",
+   "type": "original",
+   "wiki_links": [],
+   "wikiLinks": [],
+   "connections": 0
+  },
+  {
+   "id": 243,
+   "label": "web-clipper",
+   "group": "raw",
+   "tooltip": "Obsidian Web Clipper est une extension de navigateur gratuite qui vous permet de surligner des page",
+   "file_path": "raw/articles/obsidian-help/web-clipper.md",
+   "type": "original",
+   "wiki_links": [
+    "Capturer des pages web",
+    "Surligneur|Surligneur",
+    "Lecteur|Lecteur",
+    "Interpréteur|Interpréteur",
+    "Résoudre les problèmes de Web Clipper|Dépannage",
+    "Obsidian Web Clipper/Modèles|Modèles",
+    "Variables",
+    "Filtres",
+    "Logique"
+   ],
+   "wikiLinks": [],
+   "connections": 9
+  },
+  {
+   "id": 244,
+   "label": "liens-internes",
+   "group": "raw",
+   "tooltip": "Apprenez à créer des liens vers des notes, des pièces jointes et d'autres fichiers depuis vos notes",
+   "file_path": "raw/articles/obsidian-help/liens-internes.md",
+   "type": "original",
+   "wiki_links": [
+    "Paramètres",
+    "Paramètres#Fichiers et liens|Fichiers et liens",
+    "Paramètres#Mettre à jour automatiquement les liens internes|Mettre à jour automatiquement les liens internes",
+    "Three laws of motion",
+    "Three laws of motion.md",
+    "Paramètres",
+    "",
+    "` dans l'éditeur, puis sélectionnez le fichier vers lequel vous souhaitez créer un lien.\n- Sélectionnez du texte dans l'éditeur, puis tapez `[[`.\n- Ouvrez la [[Palette de commandes",
+    "Sélecteur rapide#^search-autocomplete-large",
+    "Formats de fichiers acceptés",
+    "Figure 1.png",
+    "Incorporer des fichiers",
+    "Paramètres#Fichiers exclus|Fichiers exclus",
+    "#` pour obtenir la liste des entêtes de la note vers lesquels créer un lien.\n\nPar exemple, `[[#Prévisualiser un fichier lié",
+    "#Prévisualiser un fichier lié",
+    "À propos d'Obsidian#Les liens sont des citoyens de première classe",
+    "À propos d'Obsidian#Les liens sont des citoyens de première classe",
+    "Aide et support#Questions et conseils#Signaler des bugs et demander des fonctionnalités",
+    "Aide et support#Questions et conseils#Signaler des bugs et demander des fonctionnalités",
+    "## entête",
+    "##` recherchera de manière générique dans tout le coffre, tandis que `[[## équipe",
+    "internal-links-header.png#interface",
+    "2023-01-01#^37066d",
+    "^^bloc",
+    "#Lier un entête dans une note|liens d'entête",
+    "link-block-heading.png#interface",
+    "2023-01-01#^quote-of-the-day",
+    "Exemple",
+    "Exemple",
+    "Exemple#Détails",
+    "Exemple#Détails",
+    "Exemple|Nom personnalisé",
+    "Exemple|Nom personnalisé",
+    "Exemple#Détails|Nom de section",
+    "Exemple#Détails|Nom de section",
+    "Alias|alias",
+    "Three laws of motion",
+    "The 3 laws",
+    "#Modifier le texte d'affichage du lien|texte d'affichage du lien",
+    "Alias|alias",
+    "Aperçu de page"
+   ],
+   "wikiLinks": [],
+   "connections": 41
+  },
+  {
+   "id": 245,
+   "label": "modules-principaux",
+   "group": "raw",
+   "tooltip": "Cette page liste les modules principaux installés avec Obsidian. Les modules principaux sont offici",
+   "file_path": "raw/articles/obsidian-help/modules-principaux.md",
+   "type": "original",
+   "wiki_links": [
+    "Paramètres",
+    "#Autres modules|modules complémentaires open source",
+    "Modules complémentaires|modules développés par la communauté",
+    "Afficheur web",
+    "Aperçu de page",
+    "Introduction aux Bases|Bases",
+    "Canvas",
+    "Commandes Slash",
+    "Compositeur de note",
+    "Créateur de note unique",
+    "Diapositives",
+    "Enregistreur audio",
+    "Espaces de travail",
+    "Explorateur de fichiers",
+    "Importateur depuis des fichiers Markdown",
+    "Liens sortants",
+    "Modules/Modèles|Modèles",
+    "Nombre de mots",
+    "Note aléatoire",
+    "Notes quotidiennes",
+    "Palette de commandes",
+    "Plan",
+    "Introduction à Obsidian Publish|Publish",
+    "Rechercher",
+    "Récupération de fichier",
+    "Rétroliens",
+    "Signets",
+    "Introduction à Obsidian Sync|Sync",
+    "Sélecteur rapide",
+    "Volet de mots-clés|Vue des mots-clés",
+    "Vue des notes de bas de page",
+    "Vue des propriétés",
+    "Vue graphique",
+    "Galerie",
+    "Importer"
+   ],
+   "wikiLinks": [],
+   "connections": 35
+  },
+  {
+   "id": 246,
+   "label": "creer-coffre",
+   "group": "raw",
+   "tooltip": "Un coffre est un dossier sur votre système de fichiers local où Obsidian stocke vos notes. Vous pou",
+   "file_path": "raw/articles/obsidian-help/creer-coffre.md",
+   "type": "original",
+   "wiki_links": [
+    "Comment Obsidian stocke les données",
+    "Créer votre première note"
+   ],
+   "wikiLinks": [],
+   "connections": 2
+  }
+ ],
+ "edges": [
+  {
+   "from": 1,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 208,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 216,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 206,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 202,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 215,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 205,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 210,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 183,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 224,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 166,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 225,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 160,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 162,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 164,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 187,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 195,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 177,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 181,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 175,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 192,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 193,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 160,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 160,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 157,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 184,
+   "type": "wiki-link"
+  },
+  {
+   "from": 1,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "type": "wiki-link"
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "type": "wiki-link"
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 202,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 215,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 205,
+   "type": "wiki-link"
+  },
+  {
+   "from": 3,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 211,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 202,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 215,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 205,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 183,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 183,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 210,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 224,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 166,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 225,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 187,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 195,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 177,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 181,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 175,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 192,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 193,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 157,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 184,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 178,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 206,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 4,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 157,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 184,
+   "type": "wiki-link"
+  },
+  {
+   "from": 37,
+   "to": 178,
+   "type": "wiki-link"
+  },
+  {
+   "from": 89,
+   "to": 198,
+   "type": "wiki-link"
+  },
+  {
+   "from": 142,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 150,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 150,
+   "to": 7,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 175,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 187,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 157,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 158,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 159,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 159,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 159,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 159,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 159,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 51,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 125,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 28,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 36,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 141,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 57,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 116,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 83,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 150,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 67,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 91,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 29,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 32,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 39,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 24,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 23,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 55,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 47,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 126,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 132,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 31,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 94,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 88,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 18,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 40,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 70,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 104,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 56,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 58,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 20,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 42,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 111,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 81,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 110,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 113,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 107,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 121,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 87,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 138,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 144,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 136,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 134,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 130,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 101,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 151,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 45,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 133,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 30,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 86,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 119,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 50,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 102,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 21,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 79,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 139,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 59,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 131,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 137,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 147,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 90,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 72,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 66,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 44,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 96,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 103,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 22,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 77,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 115,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 120,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 118,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 122,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 155,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 35,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 76,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 64,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 61,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 109,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 108,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 125,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 28,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 36,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 150,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 104,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 143,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 142,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 75,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 43,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 148,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 41,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 89,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 112,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 145,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 62,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 106,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 37,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 46,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 38,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 95,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 93,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 73,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 84,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 140,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 63,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 78,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 49,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 69,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 92,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 98,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 19,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 149,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 99,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 114,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 27,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 153,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 68,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 135,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 26,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 54,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 82,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 52,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 154,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 105,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 25,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 117,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 74,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 152,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 48,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 34,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 129,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 123,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 80,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 146,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 71,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 60,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 97,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 127,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 100,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 156,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 124,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 53,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 65,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 85,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 33,
+   "type": "wiki-link"
+  },
+  {
+   "from": 160,
+   "to": 128,
+   "type": "wiki-link"
+  },
+  {
+   "from": 161,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 161,
+   "to": 7,
+   "type": "wiki-link"
+  },
+  {
+   "from": 161,
+   "to": 6,
+   "type": "wiki-link"
+  },
+  {
+   "from": 161,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 161,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 161,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 28,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 36,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 141,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 57,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 116,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 83,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 150,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 67,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 91,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 29,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 32,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 39,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 24,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 23,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 55,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 47,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 126,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 132,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 31,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 94,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 88,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 18,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 40,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 70,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 104,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 56,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 58,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 20,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 42,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 111,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 81,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 110,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 113,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 107,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 121,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 87,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 138,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 144,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 136,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 134,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 130,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 101,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 151,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 45,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 133,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 30,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 86,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 119,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 50,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 102,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 21,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 79,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 139,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 59,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 131,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 137,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 147,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 90,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 72,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 66,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 44,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 96,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 103,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 22,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 77,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 115,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 120,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 118,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 122,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 155,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 35,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 76,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 64,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 61,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 109,
+   "type": "wiki-link"
+  },
+  {
+   "from": 162,
+   "to": 108,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 5,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 202,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 215,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 205,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 210,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 198,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 4,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 1,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 5,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 1,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 4,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 6,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 7,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 3,
+   "type": "wiki-link"
+  },
+  {
+   "from": 163,
+   "to": 160,
+   "type": "wiki-link"
+  },
+  {
+   "from": 164,
+   "to": 28,
+   "type": "wiki-link"
+  },
+  {
+   "from": 164,
+   "to": 36,
+   "type": "wiki-link"
+  },
+  {
+   "from": 164,
+   "to": 150,
+   "type": "wiki-link"
+  },
+  {
+   "from": 164,
+   "to": 104,
+   "type": "wiki-link"
+  },
+  {
+   "from": 165,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 165,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 166,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 166,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 166,
+   "to": 224,
+   "type": "wiki-link"
+  },
+  {
+   "from": 166,
+   "to": 225,
+   "type": "wiki-link"
+  },
+  {
+   "from": 167,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 167,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 167,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 168,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 168,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 168,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 169,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 169,
+   "to": 166,
+   "type": "wiki-link"
+  },
+  {
+   "from": 169,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 169,
+   "to": 225,
+   "type": "wiki-link"
+  },
+  {
+   "from": 170,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 170,
+   "to": 224,
+   "type": "wiki-link"
+  },
+  {
+   "from": 170,
+   "to": 226,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 224,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 166,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 225,
+   "type": "wiki-link"
+  },
+  {
+   "from": 171,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 172,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 172,
+   "to": 166,
+   "type": "wiki-link"
+  },
+  {
+   "from": 173,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 173,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 173,
+   "to": 222,
+   "type": "wiki-link"
+  },
+  {
+   "from": 173,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 173,
+   "to": 224,
+   "type": "wiki-link"
+  },
+  {
+   "from": 173,
+   "to": 166,
+   "type": "wiki-link"
+  },
+  {
+   "from": 173,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 174,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 174,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 174,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 175,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 175,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 177,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 177,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 177,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 193,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 192,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 187,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 195,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 175,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 157,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 184,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 178,
+   "to": 226,
+   "type": "wiki-link"
+  },
+  {
+   "from": 179,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 179,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 179,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 179,
+   "to": 221,
+   "type": "wiki-link"
+  },
+  {
+   "from": 179,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 181,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 181,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 181,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 181,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 182,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 182,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 182,
+   "to": 178,
+   "type": "wiki-link"
+  },
+  {
+   "from": 182,
+   "to": 184,
+   "type": "wiki-link"
+  },
+  {
+   "from": 182,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 182,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 182,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 187,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 177,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 181,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 195,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 175,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 192,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 193,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 231,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 232,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 229,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 184,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 178,
+   "type": "wiki-link"
+  },
+  {
+   "from": 183,
+   "to": 157,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 193,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 192,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 187,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 195,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 175,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 180,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 179,
+   "type": "wiki-link"
+  },
+  {
+   "from": 184,
+   "to": 226,
+   "type": "wiki-link"
+  },
+  {
+   "from": 185,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 185,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 185,
+   "to": 182,
+   "type": "wiki-link"
+  },
+  {
+   "from": 185,
+   "to": 183,
+   "type": "wiki-link"
+  },
+  {
+   "from": 185,
+   "to": 167,
+   "type": "wiki-link"
+  },
+  {
+   "from": 186,
+   "to": 193,
+   "type": "wiki-link"
+  },
+  {
+   "from": 186,
+   "to": 176,
+   "type": "wiki-link"
+  },
+  {
+   "from": 186,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 187,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 188,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 188,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 188,
+   "to": 226,
+   "type": "wiki-link"
+  },
+  {
+   "from": 189,
+   "to": 174,
+   "type": "wiki-link"
+  },
+  {
+   "from": 189,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 189,
+   "to": 187,
+   "type": "wiki-link"
+  },
+  {
+   "from": 189,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 189,
+   "to": 226,
+   "type": "wiki-link"
+  },
+  {
+   "from": 190,
+   "to": 188,
+   "type": "wiki-link"
+  },
+  {
+   "from": 190,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 190,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 190,
+   "to": 183,
+   "type": "wiki-link"
+  },
+  {
+   "from": 190,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 191,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 191,
+   "to": 168,
+   "type": "wiki-link"
+  },
+  {
+   "from": 191,
+   "to": 172,
+   "type": "wiki-link"
+  },
+  {
+   "from": 191,
+   "to": 183,
+   "type": "wiki-link"
+  },
+  {
+   "from": 193,
+   "to": 186,
+   "type": "wiki-link"
+  },
+  {
+   "from": 193,
+   "to": 189,
+   "type": "wiki-link"
+  },
+  {
+   "from": 194,
+   "to": 195,
+   "type": "wiki-link"
+  },
+  {
+   "from": 194,
+   "to": 195,
+   "type": "wiki-link"
+  },
+  {
+   "from": 195,
+   "to": 194,
+   "type": "wiki-link"
+  },
+  {
+   "from": 196,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 196,
+   "to": 215,
+   "type": "wiki-link"
+  },
+  {
+   "from": 196,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 197,
+   "to": 215,
+   "type": "wiki-link"
+  },
+  {
+   "from": 197,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 197,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 199,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 199,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 199,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 199,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 199,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 199,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 199,
+   "to": 7,
+   "type": "wiki-link"
+  },
+  {
+   "from": 200,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 200,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 200,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 200,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 200,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 200,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 201,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 201,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 201,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 202,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 202,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 202,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 202,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 202,
+   "to": 215,
+   "type": "wiki-link"
+  },
+  {
+   "from": 202,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 203,
+   "to": 213,
+   "type": "wiki-link"
+  },
+  {
+   "from": 203,
+   "to": 212,
+   "type": "wiki-link"
+  },
+  {
+   "from": 203,
+   "to": 213,
+   "type": "wiki-link"
+  },
+  {
+   "from": 203,
+   "to": 212,
+   "type": "wiki-link"
+  },
+  {
+   "from": 204,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 204,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 204,
+   "to": 199,
+   "type": "wiki-link"
+  },
+  {
+   "from": 204,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 205,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 205,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 205,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 205,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 205,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 205,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 205,
+   "to": 202,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 235,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 5,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 206,
+   "to": 210,
+   "type": "wiki-link"
+  },
+  {
+   "from": 207,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 207,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 207,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 208,
+   "to": 216,
+   "type": "wiki-link"
+  },
+  {
+   "from": 208,
+   "to": 206,
+   "type": "wiki-link"
+  },
+  {
+   "from": 208,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 209,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 209,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 209,
+   "to": 205,
+   "type": "wiki-link"
+  },
+  {
+   "from": 209,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 209,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 209,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 209,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 210,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 210,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 210,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 211,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 211,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 211,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 211,
+   "to": 206,
+   "type": "wiki-link"
+  },
+  {
+   "from": 211,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 211,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 212,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 213,
+   "to": 212,
+   "type": "wiki-link"
+  },
+  {
+   "from": 213,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 213,
+   "to": 203,
+   "type": "wiki-link"
+  },
+  {
+   "from": 214,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 214,
+   "to": 206,
+   "type": "wiki-link"
+  },
+  {
+   "from": 214,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 214,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 214,
+   "to": 200,
+   "type": "wiki-link"
+  },
+  {
+   "from": 214,
+   "to": 211,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 202,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 159,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 207,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 202,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 212,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 213,
+   "type": "wiki-link"
+  },
+  {
+   "from": 215,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 161,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 209,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 201,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 158,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 206,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 204,
+   "type": "wiki-link"
+  },
+  {
+   "from": 216,
+   "to": 227,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 211,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 214,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 212,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 213,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 203,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 183,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 211,
+   "type": "wiki-link"
+  },
+  {
+   "from": 217,
+   "to": 160,
+   "type": "wiki-link"
+  },
+  {
+   "from": 219,
+   "to": 214,
+   "type": "wiki-link"
+  }
+ ]
+}

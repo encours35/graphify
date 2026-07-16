@@ -1,0 +1,2528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphify — Connaissances — Graphe</title>
+    <link rel="stylesheet" href="vis-network.min.css">
+    <!-- Linear Design System: Inter Variable with OpenType features -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;510;590&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* ========================================
+           Linear Design System Implementation
+           Ultra-minimal dark-mode, precision engineered
+        ======================================== */
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            font-feature-settings: "cv01", "ss03";  /* Linear's signature OpenType */
+            background: #08090a;  /* Marketing black */
+            color: #f7f8f8;  /* Primary text - not pure white */
+            min-height: 100vh;
+            padding: 32px;
+            line-height: 1.5;
+            letter-spacing: -0.011em;  /* Subtle compression */
+        }
+        
+        .workspace {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 16px;
+        }
+        
+        /* Sidebar: Tools Panel */
+        .sidebar {
+            width: 64px;
+            background: #0f1011;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+            display: flex;
+            flex-direction: column;
+            padding: 12px 8px;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+        
+        .sidebar-btn {
+            width: 48px;
+            height: 48px;
+            background: rgba(255,255,255,0.02);
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 6px;
+            color: #8a8f98;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            font-size: 9px;
+            font-weight: 510;
+            transition: all 0.15s ease;
+            line-height: 1.2;
+        }
+        
+        .sidebar-btn:hover {
+            background: rgba(255,255,255,0.06);
+            color: #f7f8f8;
+            border-color: rgba(255,255,255,0.12);
+        }
+        
+        .sidebar-btn.active {
+            background: #5e6ad2;
+            color: #fff;
+            border-color: #5e6ad2;
+        }
+        
+        .sidebar-btn svg {
+            width: 16px;
+            height: 16px;
+        }
+        
+        .main-content {
+            flex: 1;
+            min-width: 0;
+        }
+        
+        /* Header: Panel Dark (#0f1011) */
+        .header {
+            background: #0f1011;
+            padding: 16px 24px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);  /* Whisper-thin border */
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        
+        .search-container {
+            flex: 1;
+            min-width: 200px;
+            position: relative;
+        }
+        
+        #searchInput {
+            width: 100%;
+            padding: 8px 16px 8px 40px;
+            background: rgba(255,255,255,0.02);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 6px;
+            color: #f7f8f8;
+            font-size: 13px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
+            outline: none;
+            transition: background 0.15s ease;
+        }
+        
+        #searchInput:focus {
+            background: rgba(255,255,255,0.05);
+            border-color: #5e6ad2;  /* Brand indigo focus */
+        }
+        
+        #searchInput::placeholder {
+            color: #62666d;  /* Quaternary text */
+        }
+        
+        .search-icon {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #8a8f98;
+            font-size: 14px;
+        }
+        
+        /* Filter Buttons: Ghost/Subtle style */
+        .filter-buttons {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 6px 12px;
+            background: rgba(255,255,255,0.02);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 6px;
+            color: #d0d6e0;
+            font-size: 12px;
+            font-weight: 510;
+            font-feature-settings: "cv01", "ss03";
+            cursor: pointer;
+            transition: all 0.15s ease;
+            white-space: nowrap;
+        }
+        
+        .filter-btn:hover {
+            background: rgba(255,255,255,0.05);
+            color: #f7f8f8;
+        }
+        
+        .filter-btn.active {
+            background: #5e6ad2;
+            color: #fff;
+            border-color: #5e6ad2;
+        }
+        
+        /* Primary CTA Button */
+        .filter-btn.primary {
+            background: #5e6ad2;
+            color: #fff;
+            border-color: #5e6ad2;
+        }
+        
+        .filter-btn.primary:hover {
+            background: #828fff;
+        }
+        
+        /* Canvas Container: contient le graphe et les indicateurs */
+        .canvas-container {
+            position: relative;
+            width: 100%;
+        }
+        
+        /* Network Canvas: Elevated surface */
+        #mynetwork {
+            width: 100%;
+            height: 600px;
+            background: #191a1b;  /* Level 3 surface */
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.08);
+            overflow: hidden;
+        }
+        
+        /* Stats Panel */
+        #statsPanel {
+            background: #0f1011;
+            padding: 16px 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+            font-size: 11px;
+            font-weight: 510;
+            color: #8a8f98;
+            margin-top: 12px;
+            width: 64px;
+        }
+        
+        #statsPanel h3 {
+            font-size: 10px;
+            font-weight: 600;
+            color: #62666d;
+            margin-bottom: 8px;
+            text-align: center;
+            letter-spacing: 0.08em;
+        }
+        
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 6px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+        
+        .stat-item span:first-child {
+            font-size: 9px;
+            color: #62666d;
+        }
+        
+        .stat-value {
+            font-size: 14px;
+            font-weight: 600;
+            color: #e8590c;
+        }
+        
+        .stat-item:last-child { border-bottom: none; }
+        
+        .stat-value {
+            color: #f7f8f8;
+            font-weight: 590;
+        }
+        
+        /* Status Bar - haut gauche canvas */
+        #status {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            padding: 8px 16px;
+            background: rgba(15, 16, 17, 0.9);  /* fond semi-transparent */
+            border-radius: 6px;
+            border: 1px solid rgba(255,255,255,0.05);
+            font-size: 12px;
+            font-weight: 510;
+            color: #8a8f98;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(8px);  /* effet flou */
+            transition: all 0.2s ease;
+        }
+        
+        #status.success { color: #10b981; }
+        #status.warning { color: #f97316; }
+        #status.error { color: #ef4444; }
+        
+        /* Modal Overlay */
+        #modalOverlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.85);
+            z-index: 900;
+            display: none;
+        }
+        
+        /* Details Modal: Elevated panel */
+        #nodeDetailsModal {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 360px;
+            height: 100%;
+            background: #191a1b;
+            border-left: 1px solid rgba(255,255,255,0.08);
+            padding: 32px 24px;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 1000;
+            overflow-y: auto;
+        }
+        
+        #nodeDetailsModal.open {
+            transform: translateX(0);
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 24px;
+            right: 24px;
+            width: 32px;
+            height: 32px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 6px;
+            color: #8a8f98;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            transition: all 0.15s ease;
+        }
+        
+        .close-modal:hover {
+            background: rgba(255,255,255,0.08);
+            color: #f7f8f8;
+        }
+        
+        #nodeTitle {
+            font-size: 20px;
+            font-weight: 590;
+            color: #f7f8f8;
+            letter-spacing: -0.015em;
+            margin-bottom: 8px;
+        }
+        
+        #nodeCategory {
+            display: inline-block;
+            padding: 4px 10px;
+            background: #5e6ad2;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 510;
+            color: #fff;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+        
+        .node-meta-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        
+        .node-connections-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 10px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 510;
+            color: #8a8f98;
+        }
+        
+        .node-file-path {
+            font-size: 11px;
+            font-family: 'JetBrains Mono', monospace;
+            color: #62666d;
+            padding: 6px 10px;
+            background: rgba(255,255,255,0.02);
+            border-radius: 4px;
+            border: 1px solid rgba(255,255,255,0.05);
+            margin-bottom: 16px;
+            word-break: break-all;
+        }
+        
+        .node-preview-content {
+            font-size: 13px;
+            font-weight: 400;
+            color: #8a8f98;
+            line-height: 1.7;
+            padding: 16px;
+            background: rgba(255,255,255,0.02);
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.05);
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .node-preview-content h1,
+        .node-preview-content h2,
+        .node-preview-content h3 {
+            color: #f7f8f8;
+            margin: 12px 0 8px 0;
+            font-weight: 590;
+        }
+        
+        .node-preview-content h1 { font-size: 18px; }
+        .node-preview-content h2 { font-size: 15px; }
+        .node-preview-content h3 { font-size: 13px; }
+        
+        .node-preview-content blockquote {
+            border-left: 3px solid #5e6ad2;
+            padding: 8px 12px;
+            margin: 8px 0;
+            background: rgba(94, 106, 210, 0.08);
+            border-radius: 0 4px 4px 0;
+            color: #d0d6e0;
+            font-style: italic;
+        }
+        
+        .node-preview-content code {
+            font-family: 'JetBrains Mono', monospace;
+            background: rgba(255,255,255,0.06);
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 12px;
+            color: #e8590c;
+        }
+        
+        .node-preview-content strong {
+            color: #f7f8f8;
+            font-weight: 590;
+        }
+        
+        .node-preview-content em {
+            color: #d0d6e0;
+        }
+        
+        .node-preview-content p {
+            margin: 6px 0;
+        }
+        
+        .node-preview-content ul,
+        .node-preview-content ol {
+            padding-left: 20px;
+            margin: 6px 0;
+        }
+        
+        .node-preview-content li {
+            margin: 4px 0;
+        }
+        
+        .node-preview-content a,
+        .node-preview-content .wiki-link-inline {
+            color: #5e6ad2;
+            text-decoration: none;
+            cursor: pointer;
+            border-bottom: 1px solid rgba(94, 106, 210, 0.3);
+            transition: border-color 0.15s ease;
+        }
+        
+        .node-preview-content a:hover,
+        .node-preview-content .wiki-link-inline:hover {
+            border-bottom-color: #5e6ad2;
+        }
+        
+        /* Wiki Links Section */
+        .wiki-links-section {
+            margin-top: 16px;
+            display: none;  /* Caché par défaut, affiché si données */
+        }
+        
+        .wiki-links-section.has-links {
+            display: block;
+        }
+        
+        .wiki-links-header {
+            font-size: 12px;
+            font-weight: 510;
+            color: #62666d;
+            letter-spacing: 0.05em;
+            margin-bottom: 10px;
+            padding-left: 2px;
+        }
+        
+        #wikiLinksList {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        
+        .wiki-link-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            background: rgba(94, 106, 210, 0.1);
+            border: 1px solid rgba(94, 106, 210, 0.2);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        
+        .wiki-link-item:hover {
+            background: rgba(94, 106, 210, 0.15);
+            border-color: rgba(94, 106, 210, 0.3);
+        }
+        
+        .wiki-link-icon {
+            color: #5e6ad2;
+            font-size: 14px;
+        }
+        
+        .wiki-link-title {
+            font-size: 13px;
+            font-weight: 510;
+            color: #f7f8f8;
+        }
+        
+        .wiki-link-reason {
+            font-size: 11px;
+            color: #8a8f98;
+            margin-left: auto;
+        }
+        
+        /* Action Buttons in Modal */
+        .modal-actions {
+            display: flex;
+            gap: 8px;
+            margin-top: 24px;
+        }
+        
+        .btn-open {
+            flex: 1;
+            padding: 10px 16px;
+            background: #5e6ad2;
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+            font-size: 12px;
+            font-weight: 510;
+            cursor: pointer;
+            transition: background 0.15s ease;
+        }
+        
+        .btn-open:hover { background: #828fff; }
+        
+        .btn-close {
+            padding: 10px 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 6px;
+            color: #d0d6e0;
+            font-size: 12px;
+            font-weight: 510;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        
+        .btn-close:hover {
+            background: rgba(255,255,255,0.08);
+            color: #f7f8f8;
+        }
+        
+        /* Keyboard Shortcut Hint */
+        .shortcut-hint {
+            position: fixed;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%);  /* centré */
+            background: #0f1011;
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid rgba(255,255,255,0.05);
+            font-size: 11px;
+            font-weight: 510;
+            color: #62666d;
+            z-index: 100;
+            opacity: 0.6;
+            transition: opacity 0.2s ease;
+        }
+        
+        .shortcut-hint:hover {
+            opacity: 1;
+        }
+        
+        .shortcut-hint kbd {
+            padding: 2px 6px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 3px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 10px;
+            color: #d0d6e0;
+            margin: 0 2px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            body { padding: 24px; }
+            #statsPanel { display: none; }
+            .shortcut-hint { display: none; }
+            #nodeDetailsModal { width: 100%; }
+        }
+        
+        @media (max-width: 768px) {
+            body { padding: 16px; }
+            .header {
+                flex-direction: column;
+                gap: 12px;
+            }
+            #mynetwork { height: 400px; }
+        }
+        
+        /* Node tooltip styling via vis-network */
+        .vis-tooltip {
+            background: #191a1b !important;
+            border: 1px solid rgba(255,255,255,0.08) !important;
+            border-radius: 6px !important;
+            color: #f7f8f8 !important;
+            padding: 8px 12px !important;
+            font-size: 12px !important;
+            font-family: 'Inter', sans-serif !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="workspace">
+        <!-- Sidebar: Tool Buttons + Stats -->
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div class="sidebar" id="sidebar">
+            <button class="sidebar-btn" onclick="detectIslands()" title="Détection d'îlots">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>
+                îlot
+            </button>
+            <button class="sidebar-btn" onclick="analyzeInfluence()" title="influenceparties析">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 9l-5 5-4-4-3 3"/></svg>
+                influence
+            </button>
+            <button class="sidebar-btn" onclick="togglePathMode()" title="CheminTracé">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M5 5l14 14"/></svg>
+                Chemin
+            </button>
+            <button class="sidebar-btn" onclick="showHeatmap()" title="Pop.°Statistiques">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c5.5 0 10 4.5 10 10s-10 10-10 10-10-4.5-10-10 4.5-10 10-10"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>
+                Pop.°
+            </button>
+            <button class="sidebar-btn" onclick="showEdgeLabels()" title="Relation线Note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-8-8v16"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><circle cx="12" cy="4" r="2"/><circle cx="12" cy="20" r="2"/></svg>
+                Relation
+            </button>
+            <button class="sidebar-btn" onclick="exportPNG()" title="ExporterPNG">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4m4-5l5 5 5-5m-5 5V3"/></svg>
+                Exporter
+            </button>
+            <button class="sidebar-btn" id="darkModeBtn" onclick="toggleDarkMode()" title="Changer de thème">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                Thème
+            </button>
+        </div>
+        
+        <!-- Stats Panel (below sidebar) -->
+        <div id="statsPanel">
+            <h3>Statistiques</h3>
+            <div class="stat-item"><span>Nœud</span><span class="stat-value" id="nodeCount">—</span></div>
+            <div class="stat-item"><span>Connexion</span><span class="stat-value" id="edgeCount">—</span></div>
+            <div class="stat-item"><span>Visible</span><span class="stat-value" id="visibleCount">—</span></div>
+        </div>
+        
+        <!-- Keyboard Shortcut Hint -->
+        <div class="shortcut-hint">
+            <kbd>Ctrl</kbd>+<kbd>K</kbd> Rechercher · <kbd>ESC</kbd> Fermer · <kbd>Ctrl</kbd>+<kbd>R</kbd> Réinitialiser
+        </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <div class="search-container">
+                    <span class="search-icon">⌘</span>
+                    <input type="text" id="searchInput" placeholder="RechercherConnaissancesNœud...">
+                </div>
+                <div class="filter-buttons">
+                    <!-- Rendu dynamique filtrebouton -->
+                </div>
+            </div>
+            
+            <!-- Canvas Container: Contient le graphe et les indicateurs -->
+            <div class="canvas-container">
+                <div id="mynetwork"></div>
+                <div id="status" class="success">
+                    <span>●</span> Graphe chargé
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal Overlay -->
+    <div id="modalOverlay" onclick="closeModal()"></div>
+    
+    <!-- Node Details Modal (Slide-in from right) -->
+    <div id="nodeDetailsModal" onclick="event.stopPropagation()">
+        <button class="close-modal" onclick="closeModal()">×</button>
+        <h2 id="nodeTitle">NœudTitre</h2>
+        <div class="node-meta-row">
+            <span id="nodeCategory">partiestype</span>
+            <span id="nodeConnections" class="node-connections-badge"></span>
+        </div>
+        <div id="nodeFilePath" class="node-file-path"></div>
+        <div id="nodePreview" class="node-preview-content">aperçu...</div>
+        <div id="nodeWikiLinks" class="wiki-links-section">
+            <div class="wiki-links-header">LiéNote</div>
+            <div id="wikiLinksList"></div>
+        </div>
+        <div class="modal-actions">
+            <button class="btn-open" onclick="openInObsidian()">Ouvrir dans Obsidian</button>
+            <button class="btn-close" onclick="closeModal()">Fermer</button>
+        </div>
+    </div>
+
+    <!-- vis-network library -->
+    <script src="vis-network.min.js"></script>
+    
+    <!-- Graph data embedded -->
+    <script id="graphDataScript">
+        // ========== Configuration ==========
+        const OBSIDIAN_VAULT_NAME = "obsidian-notes";
+        
+        // ========== Dynamic data area - modify directly here ==========
+        // Généré automatiquement - ne pas modifier
+        const graphData = {
+    "nodes": [
+        {
+            "id": 1,
+            "label": "README",
+            "group": "General",
+            "tooltip": "# Obsidian Notes Connaissancesbase\n\n基于 Graphify  de 交互式Connaissances — GrapheNoteSystème。\n\n## 文件夹结构\n\n```\nobsidian-notes/\n├── 01-System/",
+            "file_path": "README.md",
+            "type": "original",
+            "wiki_links": [
+                "目标NoteTitre",
+                "其他Note"
+            ],
+            "wikiLinks": [],
+            "connections": 2
+        },
+        {
+            "id": 2,
+            "label": "SOUL",
+            "group": "System",
+            "tooltip": "# Graphify SOUL - Connaissances — GrapheSystème de 灵魂\n## LiéLien\n- [[Graphify Connaissances — GrapheSystème]]\n- [[LLM-Wiki personneConnaissancesbaseSystèmeConception]]\n\n> **版本**: 1.0",
+            "file_path": "01-System/Core/SOUL.md",
+            "type": "original",
+            "wiki_links": [
+                "Graphify Connaissances — GrapheSystème",
+                "LLM-Wiki personneConnaissancesbaseSystèmeConception"
+            ],
+            "wikiLinks": [],
+            "connections": 2
+        },
+        {
+            "id": 3,
+            "label": "personne de cognition到底是如何transformation de ",
+            "group": "Knowledge",
+            "tooltip": "# personne de cognition到底是如何transformation de \n\n> cognitiontransformation不是渐进过程，而是illumination式 de bond。当大脑神经元Connexion成网，nouveau de 理解instant涌现。\n\npersonne de cognition，不止是思想 et modèle，而更应该是感受 et 直觉！思想 et modèle，只是vous为了理解这",
+            "file_path": "02-Knowledge/Wisdom/personne de cognition到底是如何transformation de .md",
+            "type": "original",
+            "wiki_links": [
+                "vous de cognition体系是怎么émerger de "
+            ],
+            "wikiLinks": [
+                {
+                    "title": "vous de cognition体系是怎么émerger de ",
+                    "reason": "cognition成长"
+                }
+            ],
+            "connections": 1
+        },
+        {
+            "id": 4,
+            "label": "从raisonconflit到sagesse之境",
+            "group": "Knowledge",
+            "tooltip": "# 从raisonconflit到sagesse之境\n\n> raisonconflit往往陷入逻辑对立，而sagesse之境超越对立，理解每raison背后 de 真实情境。\n\n很多personne搞不清，讲raison de 真实用途。大多nbpersonne，总想追求一确定 de 结果，希望有句\"确定Aucun疑\" de ",
+            "file_path": "02-Knowledge/Wisdom/从raisonconflit到sagesse之境.md",
+            "type": "original",
+            "wiki_links": [
+                "communication de art如何让raisonestvéritableentendre",
+                "véritable de sagesse从何而来"
+            ],
+            "wikiLinks": [
+                {
+                    "title": "communication de art如何让raisonestvéritableentendre",
+                    "reason": "sagesse、communication"
+                },
+                {
+                    "title": "véritable de sagesse从何而来",
+                    "reason": "sagesse"
+                }
+            ],
+            "connections": 2
+        },
+        {
+            "id": 5,
+            "label": "vous de cognition体系是怎么émerger de ",
+            "group": "Knowledge",
+            "tooltip": "# vous de cognition体系是怎么émerger de \n\n> cognition体系不是est动接收Connaissances，而是主动Construit de 思维框架。每 foisnouveauConnaissances de 吸收都在重塑整网络。\n\n30岁前：我们都在\"攒面粉\"\n\n回想一下，30岁之前，我们学 de 东西像que",
+            "file_path": "02-Knowledge/Wisdom/vous de cognition体系是怎么émerger de .md",
+            "type": "original",
+            "wiki_links": [
+                "personne de cognition到底是如何transformation de "
+            ],
+            "wikiLinks": [
+                {
+                    "title": "personne de cognition到底是如何transformation de ",
+                    "reason": "cognition"
+                }
+            ],
+            "connections": 1
+        },
+        {
+            "id": 6,
+            "label": "comment acquérir la créativité",
+            "group": "Knowledge",
+            "tooltip": "# comment acquérir la créativité\n\n> 创造力不是天赋，而是思维习惯。打破惯性思维，Connexion不同领域，灵感自然涌现。\n\n创造力不是que稀缺 de 能力，而是vous缺乏看到创造力 de 视角，提取不到它 de 存在，因此，认为我没有。personne",
+            "file_path": "02-Knowledge/Wisdom/comment acquérir la créativité.md",
+            "type": "original",
+            "wiki_links": [
+                "personne de cognition到底是如何transformation de ",
+                "vous de cognition体系是怎么émerger de "
+            ],
+            "wikiLinks": [
+                {
+                    "title": "personne de cognition到底是如何transformation de ",
+                    "reason": "cognition视角transformation"
+                },
+                {
+                    "title": "vous de cognition体系是怎么émerger de ",
+                    "reason": "精神能量"
+                }
+            ],
+            "connections": 2
+        },
+        {
+            "id": 7,
+            "label": "temps objectif et temps de conscience de impact différencié",
+            "group": "Knowledge",
+            "tooltip": "# temps objectif et temps de conscience de impact différencié\n\n> 客观时间是物理测量，意识时间是主观感知。精神高°集中时，时间感会发生扭曲。\n\n我们 de 肉体栖居于同一片物理空间，但每personne de 意识与灵魂，却活在截然不同 de  \"意识时",
+            "file_path": "02-Knowledge/Wisdom/temps objectif et temps de conscience de impact différencié.md",
+            "type": "original",
+            "wiki_links": [
+                "personne de cognition到底是如何transformation de ",
+                "vous de cognition体系是怎么émerger de "
+            ],
+            "wikiLinks": [
+                {
+                    "title": "personne de cognition到底是如何transformation de ",
+                    "reason": "cognition跃迁"
+                },
+                {
+                    "title": "vous de cognition体系是怎么émerger de ",
+                    "reason": "精神坐标"
+                }
+            ],
+            "connections": 2
+        },
+        {
+            "id": 8,
+            "label": "communication de art如何让raisonestvéritableentendre",
+            "group": "Knowledge",
+            "tooltip": "# communication de art如何让raisonestvéritableentendre\n\n> 讲raison de 本质是\"围着raison讲事实\"。不直接讲raison，而是讲raison周围 de 事实，让raison自己显出来。\n\n讲raison，通常很容易变成说教。问题不在于raison本身，而在于传递 de mode",
+            "file_path": "02-Knowledge/Wisdom/communication de art如何让raisonestvéritableentendre.md",
+            "type": "original",
+            "wiki_links": [
+                "从raisonconflit到sagesse之境",
+                "véritable de sagesse从何而来"
+            ],
+            "wikiLinks": [
+                {
+                    "title": "从raisonconflit到sagesse之境",
+                    "reason": "sagesse、communication"
+                },
+                {
+                    "title": "véritable de sagesse从何而来",
+                    "reason": "sagesse"
+                }
+            ],
+            "connections": 2
+        },
+        {
+            "id": 9,
+            "label": "véritable de sagesse从何而来",
+            "group": "Knowledge",
+            "tooltip": "# véritable de sagesse从何而来\n\n> véritable de sagesse来源于不加思索 de illumination。记录 de instant，就是下载sagesse de 关clé契机。\n\nvéritable de sagesse来源于不加思索 de illumination（personne de illumination、AI de 啊哈时刻）。而vous记录 de instant，就是vous下载智",
+            "file_path": "02-Knowledge/Wisdom/véritable de sagesse从何而来.md",
+            "type": "original",
+            "wiki_links": [
+                "从raisonconflit到sagesse之境",
+                "communication de art如何让raisonestvéritableentendre"
+            ],
+            "wikiLinks": [
+                {
+                    "title": "从raisonconflit到sagesse之境",
+                    "reason": "sagesse"
+                },
+                {
+                    "title": "communication de art如何让raisonestvéritableentendre",
+                    "reason": "sagesse"
+                }
+            ],
+            "connections": 2
+        },
+        {
+            "id": 10,
+            "label": "这mondemax de tragédie是que",
+            "group": "Knowledge",
+            "tooltip": "# 这mondemax de tragédie是que\n\n> max de tragédie不是苦难本身，而是对苦难 de 理解缺失。理解苦难 de 意义，tragédie就转化为成长。\n\n这mondemax de tragédie莫过于：\n\n最有资格抱怨\"生活是苦难\" de personne，只有婴儿，可惜他",
+            "file_path": "02-Knowledge/Wisdom/这mondemax de tragédie是que.md",
+            "type": "original",
+            "wiki_links": [
+                "communication de art如何让raisonestvéritableentendre",
+                "从raisonconflit到sagesse之境"
+            ],
+            "wikiLinks": [
+                {
+                    "title": "communication de art如何让raisonestvéritableentendre",
+                    "reason": "表达悖论"
+                },
+                {
+                    "title": "从raisonconflit到sagesse之境",
+                    "reason": "理解与sagesse"
+                }
+            ],
+            "connections": 2
+        }
+    ],
+    "edges": [
+        {
+            "from": 3,
+            "to": 5,
+            "type": "wiki-link"
+        },
+        {
+            "from": 4,
+            "to": 8,
+            "type": "wiki-link"
+        },
+        {
+            "from": 4,
+            "to": 9,
+            "type": "wiki-link"
+        },
+        {
+            "from": 5,
+            "to": 3,
+            "type": "wiki-link"
+        },
+        {
+            "from": 6,
+            "to": 3,
+            "type": "wiki-link"
+        },
+        {
+            "from": 6,
+            "to": 5,
+            "type": "wiki-link"
+        },
+        {
+            "from": 7,
+            "to": 3,
+            "type": "wiki-link"
+        },
+        {
+            "from": 7,
+            "to": 5,
+            "type": "wiki-link"
+        },
+        {
+            "from": 8,
+            "to": 4,
+            "type": "wiki-link"
+        },
+        {
+            "from": 8,
+            "to": 9,
+            "type": "wiki-link"
+        },
+        {
+            "from": 9,
+            "to": 4,
+            "type": "wiki-link"
+        },
+        {
+            "from": 9,
+            "to": 8,
+            "type": "wiki-link"
+        },
+        {
+            "from": 10,
+            "to": 8,
+            "type": "wiki-link"
+        },
+        {
+            "from": 10,
+            "to": 4,
+            "type": "wiki-link"
+        }
+    ]
+};
+        // ======================================================
+        
+        let currentNodes, currentEdges, network;
+        
+        // Fonction utilitaire : couleur de texte selon le fond (inversion)
+        function getContrastColor(bgColor) {
+            // Fond clair -> texte foncé, fond sombre -> texte clair
+            const lightColors = ['#f7f8f8', '#ffffff', 'white', '#FDCB6E', '#FFD700', '#C0C0C0', '#CD7F32', '#B2BEC3', '#fef3c7', '#fde68a', '#e6fffa', '#f0fdfa'];
+            const darkThreshold = 150; // seuil luminance RGB
+            
+            // Si couleur claire prédéfinie, texte foncé
+            if (lightColors.some(c => bgColor.toLowerCase().includes(c.toLowerCase()))) {
+                return '#1e293b'; // Texte foncé
+            }
+            
+            // tente de parser RGB
+            if (bgColor.startsWith('#')) {
+                const hex = bgColor.slice(1);
+                const r = parseInt(hex.substr(0, 2), 16);
+                const g = parseInt(hex.substr(2, 2), 16);
+                const b = parseInt(hex.substr(4, 2), 16);
+                const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+                if (brightness > darkThreshold) {
+                    return '#1e293b'; // Texte foncé
+                }
+            }
+            
+            return '#f7f8f8'; // Texte clair
+        }
+        
+        // Fonction utilitaire : tronque le label (max12中文car.符）
+        function truncateLabel(label) {
+            const maxChars = 12;  // max 12 caractères
+            if (label.length <= maxChars) return label;
+            return label.substring(0, maxChars) + '...';
+        }
+        
+        // partiestype名称翻译（anglais → 中文）
+        function translateCategory(cat) {
+            const map = {
+                'Root': '根Nœud',
+                'System': 'Système',
+                'Knowledge': 'Connaissances',
+                'Projects': 'Projet',
+                'Daily': 'Quotidien',
+                'General': 'Général',
+                'AI-ML': 'AI/ML',
+                'Architecture': 'Architecture',
+                'Tools': 'Outils',
+                'Graphify': 'Graphify',
+                'Hermes-Agent': 'Hermes',
+                'Integration': 'Intégration',
+                'Materials': 'Ressources',
+                'MLOps': 'MLOps',
+                'DevOps': 'DevOps',
+                'Research': 'Recherche',
+                'Creative': 'Créatif'
+            };
+            return map[cat] || cat;  // Sinon renvoie le nom d'origine
+        }
+        
+        // Rendu dynamique filtrebouton（从 graphData 中提取partiestype）
+        function renderFilterButtons() {
+            if (!graphData || !graphData.nodes) return;
+            
+            // 提取所有唯一partiestype
+            const categories = [...new Set(graphData.nodes.map(n => n.group))];
+            
+            // Tri par nb de nœuds (plus en premier)
+            const categoryCounts = {};
+            graphData.nodes.forEach(n => {
+                categoryCounts[n.group] = (categoryCounts[n.group] || 0) + 1;
+            });
+            categories.sort((a, b) => categoryCounts[b] - categoryCounts[a]);
+            
+            // Génère les boutons de filtre HTML（simple, sans nombre)
+            const container = document.querySelector('.filter-buttons');
+            container.innerHTML = `
+                <button class="filter-btn active primary" data-filter="all" onclick="filterByGroup('all')">Tout</button>
+                ${categories.map(cat => `
+                    <button class="filter-btn" data-filter="${cat}" onclick="filterByGroup('${cat}')">${translateCategory(cat)}</button>
+                `).join('')}
+            `;
+            
+            console.log('Boutons de filtre rendus dynamiquement:', categories.length, 'partiestype');
+        }
+        
+// Gestion du clic filtre (appelle applyFilter + Mise à jourboutonÉtat + Mise à jourStyle）
+        function filterByGroup(group) {
+            // Mise à jourboutonÉtat actif et Style
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+                btn.classList.remove('primary');
+                
+                if (btn.dataset.filter === group) {
+                    btn.classList.add('active');
+                    // Style actif :Linear indigo Surbrillance (indépendante du thème)
+                    btn.style.background = '#5e6ad2';
+                    btn.style.color = '#ffffff';
+                    btn.style.border = '1px solid #5e6ad2';
+                } else {
+                    // Style normal : selon le thème courant
+                    if (isDarkMode) {
+                        btn.style.background = 'rgba(255,255,255,0.02)';
+                        btn.style.color = '#f7f8f8';
+                        btn.style.border = '1px solid rgba(255,255,255,0.06)';
+                    } else {
+                        btn.style.background = '#ffffff';
+                        btn.style.color = '#475569';
+                        btn.style.border = '1px solid rgba(0,0,0,0.06)';
+                    }
+                }
+            });
+            
+            // Appelle la fonction de filtre existante
+            applyFilter(group);
+        }
+        
+        function getGroupColor(group) {
+            const colors = {
+                Root: '#5e6ad2',  // Linear indigo
+                System: '#f7f8f8',  // White
+                Knowledge: '#FF6B6B',
+                Projects: '#4ECDC4',
+                Daily: '#FFA500',
+                General: '#9370DB',
+                'AI-ML': '#74B9FF',
+                Architecture: '#A29BFE',
+                Tools: '#00B894',
+                Graphify: '#E17055',
+                'Hermes-Agent': '#FDCB6E',
+                Integration: '#E84393',
+                Materials: '#B2BEC3'
+            };
+            return colors[group] || '#8a8f98';  // Linear gray fallback
+        }
+        
+        function renderMarkdown(text) {
+            if (!text) return '';
+            let html = text;
+            html = html.replace(/^### (.+)$/gm, '<h3>$1</h3>');
+            html = html.replace(/^## (.+)$/gm, '<h2>$1</h2>');
+            html = html.replace(/^# (.+)$/gm, '<h1>$1</h1>');
+            html = html.replace(/^> (.+)$/gm, '<blockquote>$1</blockquote>');
+            html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            html = html.replace(/\*(.+?)\*/g, '<em>$1</em>');
+            html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+            html = html.replace(/\[\[([^\]]+)\]\]/g, '<span class="wiki-link-inline" data-title="$1">$1</span>');
+            html = html.replace(/^- (.+)$/gm, '<li>$1</li>');
+            html = html.replace(/(<li>.*<\/li>\n?)+/g, '<ul>$&</ul>');
+            html = html.replace(/\n{2,}/g, '</p><p>');
+            html = html.replace(/\n/g, '<br>');
+            html = '<p>' + html + '</p>';
+            html = html.replace(/<p><\/p>/g, '');
+            html = html.replace(/<p>(<h[1-3]>)/g, '$1');
+            html = html.replace(/(<\/h[1-3]>)<\/p>/g, '$1');
+            html = html.replace(/<p>(<blockquote>)/g, '$1');
+            html = html.replace(/(<\/blockquote>)<\/p>/g, '$1');
+            html = html.replace(/<p>(<ul>)/g, '$1');
+            html = html.replace(/(<\/ul>)<\/p>/g, '$1');
+            return html;
+        }
+        
+        function getNodeConnections(nodeId) {
+            let count = 0;
+            graphData.edges.forEach(edge => {
+                if (edge.from === nodeId || edge.to === nodeId) count++;
+            });
+            return count;
+        }
+        
+        function showNodeDetails(node) {
+            const originalNode = graphData.nodes.find(n => n.id === node.id) || node;
+            
+            recordClick(originalNode.id);
+            
+            const bgColor = getGroupColor(originalNode.group);
+            const borderColor = isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)';
+            const connections = getNodeConnections(originalNode.id);
+            
+            document.getElementById('nodeTitle').textContent = originalNode.label;
+            document.getElementById('nodeCategory').textContent = translateCategory(originalNode.group);
+            document.getElementById('nodeCategory').style.backgroundColor = bgColor;
+            document.getElementById('nodeCategory').style.color = getContrastColor(bgColor);
+            document.getElementById('nodeCategory').style.border = '1px solid ' + borderColor;
+            
+            const connBadge = document.getElementById('nodeConnections');
+            connBadge.textContent = connections + ' Connexion';
+            
+            const filePathEl = document.getElementById('nodeFilePath');
+            if (originalNode.file_path) {
+                filePathEl.textContent = originalNode.file_path;
+                filePathEl.style.display = 'block';
+            } else {
+                filePathEl.style.display = 'none';
+            }
+            
+            const previewEl = document.getElementById('nodePreview');
+            if (originalNode.tooltip) {
+                previewEl.innerHTML = renderMarkdown(originalNode.tooltip);
+                previewEl.querySelectorAll('.wiki-link-inline').forEach(el => {
+                    el.addEventListener('click', function() {
+                        const title = this.getAttribute('data-title');
+                        const targetNode = graphData.nodes.find(n => n.label === title);
+                        if (targetNode) {
+                            network.focus(targetNode.id, { animation: true });
+                            showNodeDetails(targetNode);
+                        } else {
+                            const encodedPath = encodeURIComponent(title + '.md');
+                            const obsidianUrl = `obsidian://open?vault=${OBSIDIAN_VAULT_NAME}&file=${encodedPath}`;
+                            window.location.href = obsidianUrl;
+                        }
+                    });
+                });
+            } else {
+                previewEl.textContent = 'Aucun aperçu';
+            }
+            
+            const wikiSection = document.getElementById('nodeWikiLinks');
+            const wikiList = document.getElementById('wikiLinksList');
+            wikiList.innerHTML = '';
+            
+            if (originalNode.wikiLinks && originalNode.wikiLinks.length > 0) {
+                wikiSection.classList.add('has-links');
+                
+                originalNode.wikiLinks.forEach(link => {
+                    const linkItem = document.createElement('div');
+                    linkItem.className = 'wiki-link-item';
+                    linkItem.innerHTML = `
+                        <span class="wiki-link-icon">→</span>
+                        <span class="wiki-link-title">${link.title}</span>
+                        <span class="wiki-link-reason">${link.reason || ''}</span>
+                    `;
+                    linkItem.onclick = () => {
+                        const targetNode = graphData.nodes.find(n => n.label === link.title);
+                        if (targetNode) {
+                            network.focus(targetNode.id, { animation: true });
+                            showNodeDetails(targetNode);
+                        } else {
+                            const encodedPath = encodeURIComponent(link.title + '.md');
+                            const obsidianUrl = `obsidian://open?vault=${OBSIDIAN_VAULT_NAME}&file=${encodedPath}`;
+                            window.location.href = obsidianUrl;
+                        }
+                    };
+                    wikiList.appendChild(linkItem);
+                });
+            } else {
+                wikiSection.classList.remove('has-links');
+            }
+            
+            document.querySelector('.modal-actions').style.display = 'flex';
+            
+            const modal = document.getElementById('nodeDetailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            modal.classList.add('open');
+            overlay.style.display = 'block';
+        }
+        
+        function closeModal() {
+            const modal = document.getElementById('nodeDetailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            modal.classList.remove('open');
+            overlay.style.display = 'none';
+        }
+        
+        // compat ancien nom
+        function closeNodeDetails() { closeModal(); }
+        
+        function openInObsidian() {
+            const title = document.getElementById('nodeTitle').textContent;
+            if (title && title !== 'Cliquez un nœud pour voir les détails') {
+                const encodedPath = encodeURIComponent(title + '.md');
+                const obsidianUrl = `obsidian://open?vault=${OBSIDIAN_VAULT_NAME}&file=${encodedPath}`;
+                window.location.href = obsidianUrl;
+            }
+            closeNodeDetails();
+        }
+        
+        function initGraph() {
+            document.getElementById('status').innerHTML = '<span>●</span> Initialisation...';
+            document.getElementById('status').classList.add('warning');
+            
+            try {
+                const staticNodes = graphData.nodes;
+                const staticEdges = graphData.edges;
+                
+                currentNodes = new vis.DataSet(staticNodes.map(node => ({
+                    id: node.id,
+                    label: truncateLabel(node.label),
+                    group: node.group,
+                    title: node.tooltip,
+                    shape: 'dot',
+                    size: 25
+                })));
+                
+                currentEdges = new vis.DataSet(staticEdges.map(edge => ({
+                    from: edge.from,
+                    to: edge.to,
+                    color: { color: '#666666' },
+                    width: 2
+                })));
+                
+                const options = {
+                    groups: {
+                        Root: { color: { background: '#5e6ad2', border: '#828fff' }, shape: 'dot' },  // Linear indigo
+                        System: { color: { background: '#f7f8f8', border: '#d0d6e0' }, shape: 'dot' },  // White
+                        Knowledge: { color: { background: '#FF6B6B', border: '#CC5555' }, shape: 'dot' },
+                        Projects: { color: { background: '#4ECDC4', border: '#3DA8A0' }, shape: 'dot' },
+                        Daily: { color: { background: '#FFA500', border: '#CC8400' }, shape: 'dot' },
+                        General: { color: { background: '#9370DB', border: '#765AAB' }, shape: 'dot' },
+                        'AI-ML': { color: { background: '#74B9FF', border: '#5a9fe6' }, shape: 'dot' },
+                        Architecture: { color: { background: '#A29BFE', border: '#8b82e5' }, shape: 'dot' },
+                        Tools: { color: { background: '#00B894', border: '#009975' }, shape: 'dot' },
+                        Graphify: { color: { background: '#E17055', border: '#c85a44' }, shape: 'dot' },
+                        'Hermes-Agent': { color: { background: '#FDCB6E', border: '#e5b45c' }, shape: 'dot' },
+                        Integration: { color: { background: '#E84393', border: '#d03282' }, shape: 'dot' },
+                        Materials: { color: { background: '#B2BEC3', border: '#99a5af' }, shape: 'dot' }
+                    },
+                    nodes: {
+                        font: { color: '#f7f8f8', size: 12, face: 'Inter' },  // Light text for dark bg
+                        borderWidth: 2
+                    },
+                    edges: {
+                        color: { color: '#8a8f98', highlight: '#5e6ad2' },  // Linear gray edges
+                        width: 1.5
+                    },
+                    physics: {
+                        enabled: true,
+                        stabilization: { iterations: 100 }
+                    },
+                    interaction: {
+                        hover: true,
+                        navigationButtons: true,
+                        dragNodes: true,
+                        dragView: true,
+                        zoomView: true
+                    }
+                };
+                
+                const container = document.getElementById('mynetwork');
+                const data = { nodes: currentNodes, edges: currentEdges };
+                network = new vis.Network(container, data, options);
+                
+                network.on('stabilizationIterationsDone', function() {
+                    document.getElementById('status').innerHTML = '<span>●</span> Graphe chargé';
+                    document.getElementById('status').classList.add('success');
+                    updateStatsPanel(staticNodes, staticEdges);
+                    renderFilterButtons();  // Rendu dynamique filtrebouton
+                });
+                
+                // Clic nœud - détails ou sélection de chemin
+                network.on("click", function(params) {
+                    if (params.nodes.length > 0) {
+                        const nodeId = params.nodes[0];
+                        const node = staticNodes.find(n => n.id == nodeId);
+                        
+                        // CheminMode下处理Chemin选择
+                        if (isPathMode) {
+                            handlePathModeClick(nodeId);
+                        } else {
+                            showNodeDetails(node);
+                        }
+                    }
+                });
+                
+                // Double-clic nœud - ouverture directeObsidian
+                network.on("doubleClick", function(params) {
+                    if (params.nodes.length > 0) {
+                        const nodeId = params.nodes[0];
+                        const node = staticNodes.find(n => n.id == nodeId);
+                        if (node && node.file_path) {
+                            // ConstruitObsidian URL
+                            const encodedPath = encodeURIComponent(node.file_path);
+                            const obsidianUrl = `obsidian://open?vault=${OBSIDIAN_VAULT_NAME}&file=${encodedPath}`;
+                            window.location.href = obsidianUrl;
+                        }
+                    }
+                });
+                
+            } catch (error) {
+                console.error('Error:', error);
+                const status = document.getElementById('status');
+                status.innerHTML = '<span>●</span> Erreur :' + error.message;
+                status.classList.remove('success');
+                status.classList.add('error');
+            }
+        }
+        
+        // Fonction de filtrage
+        function applyFilter(filterType) {
+            const staticNodes = graphData.nodes;
+            const staticEdges = graphData.edges;
+            
+            let filteredNodes, filteredEdges;
+            
+            if (filterType === 'all') {
+                filteredNodes = [...staticNodes];
+                filteredEdges = [...staticEdges];
+            } else {
+                filteredNodes = staticNodes.filter(node => node.group === filterType);
+                const filteredNodeIds = new Set(filteredNodes.map(node => node.id));
+                filteredEdges = staticEdges.filter(edge => 
+                    filteredNodeIds.has(edge.from) && filteredNodeIds.has(edge.to)
+                );
+            }
+            
+            currentNodes.clear();
+            currentNodes.add(filteredNodes.map(node => ({
+                id: node.id,
+                label: truncateLabel(node.label),
+                group: node.group,
+                title: node.tooltip,
+                shape: 'dot',
+                size: 25
+            })));
+            
+            currentEdges.clear();
+            currentEdges.add(filteredEdges.map(edge => ({
+                from: edge.from,
+                to: edge.to,
+                color: { color: '#666666' },
+                width: 2
+            })));
+            
+            document.getElementById('status').innerHTML = 
+                '<span>●</span> Filtrage terminé :' + filteredNodes.length + ' Nœud';
+        }
+        
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                const filterType = this.dataset.filter;
+                applyFilter(filterType);
+                network.fit();
+            });
+        });
+        
+        // Recherche améliorée - floue + surbrillance
+        let searchDebounceTimer = null;
+        
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const query = e.target.value.trim().toLowerCase();
+            const staticNodes = graphData.nodes;
+            const staticEdges = graphData.edges;
+            
+            // Anti-rebond
+            if (searchDebounceTimer) {
+                clearTimeout(searchDebounceTimer);
+            }
+            
+            searchDebounceTimer = setTimeout(() => {
+                if (!query) {
+                    currentNodes.clear();
+                    currentNodes.add(staticNodes.map(node => ({
+                        id: node.id,
+                        label: truncateLabel(node.label),
+                        group: node.group,
+                        title: node.tooltip,
+                        shape: 'dot',
+                        size: 25
+                    })));
+                    
+                    currentEdges.clear();
+                    currentEdges.add(staticEdges.map(edge => ({
+                        from: edge.from,
+                        to: edge.to,
+                        color: { color: '#666666' },
+                        width: 2
+                    })));
+                    
+                    document.getElementById('status').innerHTML = 
+                        '<span>●</span> Recherche terminée :' + staticNodes.length + ' Nœud';
+                    return;
+                }
+                
+                // Recherche floue - initiales pinyin + correspondances partielles
+                const filteredNodes = staticNodes.filter(node => {
+                    const label = node.label.toLowerCase();
+                    const tooltip = node.tooltip.toLowerCase();
+                    const pinyinInitials = getPinyinInitials(node.label);
+                    
+                    return label.includes(query) || 
+                           tooltip.includes(query) ||
+                           pinyinInitials.includes(query);
+                });
+                
+                const filteredNodeIds = new Set(filteredNodes.map(node => node.id));
+                const filteredEdges = staticEdges.filter(edge => 
+                    filteredNodeIds.has(edge.from) && filteredNodeIds.has(edge.to)
+                );
+                
+                currentNodes.clear();
+                currentNodes.add(filteredNodes.map(node => ({
+                    id: node.id,
+                    label: truncateLabel(node.label),
+                    group: node.group,
+                    title: node.tooltip,
+                    shape: 'dot',
+                    size: 25
+                })));
+                
+                currentEdges.clear();
+                currentEdges.add(filteredEdges.map(edge => ({
+                    from: edge.from,
+                    to: edge.to,
+                    color: { color: '#666666' },
+                    width: 2
+                })));
+                
+                document.getElementById('status').innerHTML = 
+                    '<span>●</span> Résultats :' + filteredNodes.length + ' Nœud';
+            }, 300);
+        });
+        
+        // Conversion initiales pinyin (simple)
+        function getPinyinInitials(text) {
+            const pinyinMap = {
+                'Connaissances': 'zs', 'Projet': 'xm', 'Journal': 'rj', 'Général': 'ty',
+                'Système': 'xt', 'Architecture': 'jg', 'Conception': 'sj', 'Documents': 'wd',
+                'AI': 'ai', 'ML': 'ml', 'LLM': 'llm', 'API': 'api'
+            };
+            
+            let initials = '';
+            for (const [cn, py] of Object.entries(pinyinMap)) {
+                if (text.includes(cn)) {
+                    initials += py;
+                }
+            }
+            return initials.toLowerCase();
+        }
+        
+        // Mise à jourStatistiquespanneau（Linear style - simplified）
+        function updateStatsPanel(nodes, edges) {
+            document.getElementById('nodeCount').textContent = nodes.length;
+            document.getElementById('edgeCount').textContent = edges.length;
+            document.getElementById('visibleCount').textContent = nodes.length;
+        }
+        
+        // ========== Détection d'îlots ==========
+        function detectIslands() {
+            const staticNodes = graphData.nodes;
+            const staticEdges = graphData.edges;
+            
+            // Statistiques每Nœud de Connexionnb
+            const connectionCount = {};
+            staticNodes.forEach(node => {
+                connectionCount[node.id] = 0;
+            });
+            
+            staticEdges.forEach(edge => {
+                connectionCount[edge.from] = (connectionCount[edge.from] || 0) + 1;
+                connectionCount[edge.to] = (connectionCount[edge.to] || 0) + 1;
+            });
+            
+            // 找出îlotNœud（Connexionnb为0）
+            const islandNodes = staticNodes.filter(node => connectionCount[node.id] === 0);
+            
+            // Met en surbrillance les nœuds îlots
+            currentNodes.clear();
+            currentNodes.add(staticNodes.map(node => ({
+                id: node.id,
+                label: truncateLabel(node.label),
+                group: node.group,
+                title: node.tooltip,
+                shape: 'dot',
+                size: connectionCount[node.id] === 0 ? 40 : 25,  // îlotNœud更大
+                color: {
+                    background: connectionCount[node.id] === 0 ? '#FF4757' : getGroupColor(node.group),
+                    border: connectionCount[node.id] === 0 ? '#FF2222' : undefined
+                },
+                font: {
+                    color: connectionCount[node.id] === 0 ? '#FF4757' : '#333'
+                }
+            })));
+            
+            currentEdges.clear();
+            currentEdges.add(staticEdges.map(edge => ({
+                from: edge.from,
+                to: edge.to,
+                color: { color: '#666666' },
+                width: 2
+            })));
+            
+            // Mise à jourÉtat
+            if (islandNodes.length > 0) {
+                document.getElementById('status').innerHTML = 
+                    '<span>●</span> 发现îlot：' + islandNodes.length + ' Nœud';
+                
+                // affiche liste îlots
+                showIslandList(islandNodes);
+            } else {
+                document.getElementById('status').innerHTML = 
+                    '<span>●</span> Aucun îlot - tous les nœuds sont reliés';
+            }
+            
+            network.fit();
+        }
+        
+        // affiche liste îlots
+        function showIslandList(islands) {
+            const listHtml = islands.map(node => `
+                <div style="padding: 8px 12px; background: #fff5f5; border-radius: 8px; margin: 4px 0; cursor: pointer;" 
+                     onclick="focusNode(${node.id})">
+                    <span style="font-weight: 600;">${node.label}</span>
+                    <span style="color: #666; font-size: 12px;"> - ${node.group}</span>
+                </div>
+            `).join('');
+            
+            // Ajoute des notes explicatives
+            const explainHtml = `
+                <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+                    <p style="font-size: 12px; color: #8a8f98; margin: 0 0 8px 0;">
+                        <strong>Note :</strong>îlot是指没有任何 Wiki LienConnexion de Note。
+                    </p>
+                    <p style="font-size: 11px; color: #62666d; margin: 0;">
+                        Ces notes ne sont pas accessibles par navigation dans le graphe. Ajoutez Wiki des liens pour les relier à d'autres notes.
+                    </p>
+                </div>
+            `;
+            
+            // Met à jour le panneau de détails (liste îlots)
+            document.getElementById('nodeTitle').textContent = 'Découvrir ' + islands.length + ' îlotNote';
+            document.getElementById('nodeCategory').textContent = 'Ajoutez Wiki Lien';
+            document.getElementById('nodeCategory').style.backgroundColor = '#FF4757';
+            document.getElementById('nodeCategory').style.color = getContrastColor('#FF4757');
+            document.getElementById('nodeCategory').style.border = '1px solid ' + (isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)');
+            document.getElementById('nodePreview').innerHTML = listHtml + explainHtml;
+            
+            // Utilisation CSS class Contrôle l'affichage (Linear style）
+            const modal = document.getElementById('nodeDetailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            modal.classList.add('open');
+            overlay.style.display = 'block';
+        }
+        
+        // Focus sur un nœud précis
+        function focusNode(nodeId) {
+            network.focus(nodeId, { scale: 1.5, animation: true });
+            const node = graphData.nodes.find(n => n.id === nodeId);
+            if (node) {
+                showNodeDetails(node);
+            }
+        }
+        
+        // ========== ExporterPNGfonction ==========
+        function exportPNG() {
+            // Affiche la progression de l'export
+            document.getElementById('status').innerHTML = '<span>●</span> 正在ExporterGraphe...';
+            
+            // Utilisation vis-network 内置方法获取 canvas
+            const container = document.getElementById('mynetwork');
+            const canvas = container.querySelector('canvas');
+            
+            if (canvas) {
+                // 创建Exporter canvas（带白色背景）
+                const exportCanvas = document.createElement('canvas');
+                exportCanvas.width = canvas.width;
+                exportCanvas.height = canvas.height;
+                
+                const ctx = exportCanvas.getContext('2d');
+                
+                // Dessine un fond blanc
+                ctx.fillStyle = '#ffffff';
+                ctx.fillRect(0, 0, exportCanvas.width, exportCanvas.height);
+                
+                // Dessine le contenu du graphe
+                ctx.drawImage(canvas, 0, 0);
+                
+                // Ajoute un filigrane/Titre
+                ctx.fillStyle = '#666666';
+                ctx.font = '14px -apple-system, sans-serif';
+                ctx.fillText(`Graphify Graphe de connaissances - ${new Date().toLocaleDateString()}`, 20, exportCanvas.height - 20);
+                ctx.fillText(`${graphData.nodes.length}Nœud, ${graphData.edges.length}Arête`, 20, exportCanvas.height - 40);
+                
+                // convertit PNG + télécharge
+                const dataUrl = exportCanvas.toDataURL('image/png');
+                const link = document.createElement('a');
+                link.download = `graphify-${new Date().toISOString().slice(0,10)}.png`;
+                link.href = dataUrl;
+                link.click();
+                
+                document.getElementById('status').innerHTML = 
+                    '<span>●</span> 已Exporter：graphify-' + new Date().toISOString().slice(0,10) + '.png';
+            } else {
+                document.getElementById('status').innerHTML = 
+                    '<span>●</span> Échec export : graphe introuvable';
+            }
+        }
+        
+        // ========== Analyse d'influence du nœud ==========
+        let influenceData = {};
+        
+        function analyzeInfluence() {
+            const staticNodes = graphData.nodes;
+            const staticEdges = graphData.edges;
+            
+            // Calcule connexions + citations par nœud
+            const connections = {};
+            const citations = {};
+            
+            staticNodes.forEach(node => {
+                connections[node.id] = 0;
+                citations[node.id] = 0;
+            });
+            
+            staticEdges.forEach(edge => {
+                connections[edge.from]++;
+                connections[edge.to]++;
+                // Nb de citations (comme nœud cible)
+                citations[edge.to]++;
+            });
+            
+            // Calcule le score d'influence
+            const influenceScores = {};
+            staticNodes.forEach(node => {
+                // influence = Poids du nb de connexions * 0.4 + Poids de citation * 0.6
+                const connectionWeight = connections[node.id] / Math.max(...Object.values(connections)) || 0;
+                const citationWeight = citations[node.id] / Math.max(...Object.values(citations)) || 0;
+                influenceScores[node.id] = (connectionWeight * 0.4 + citationWeight * 0.6) * 100;
+            });
+            
+            // tri par influence
+            const sortedNodes = staticNodes.map(node => ({
+                ...node,
+                influence: influenceScores[node.id],
+                connections: connections[node.id],
+                citations: citations[node.id]
+            })).sort((a, b) => b.influence - a.influence);
+            
+            // Met à jour l'affichage - taille/couleur = influence
+            currentNodes.clear();
+            currentNodes.add(sortedNodes.map(node => {
+                const influenceLevel = node.influence / 100;
+                const size = 20 + influenceLevel * 30;  // 20-50
+                const hue = 200 - influenceLevel * 180;  // Bleu(200) 到 Rouge(20)
+                
+                return {
+                    id: node.id,
+                    label: truncateLabel(node.label),
+                    group: node.group,
+                    title: node.tooltip + '\nInfluence: ' + Math.round(node.influence) + ' | Connections: ' + node.connections,
+                    shape: 'dot',
+                    size: size,
+                    color: {
+                        background: `hsl(${hue}, 70%, 50%)`,
+                        border: `hsl(${hue}, 70%, 40%)`
+                    }
+                };
+            }));
+            
+            currentEdges.clear();
+            currentEdges.add(staticEdges.map(edge => ({
+                from: edge.from,
+                to: edge.to,
+                color: { color: '#999999' },
+                width: 2
+            })));
+            
+            // affiche classement influence
+            showInfluenceRanking(sortedNodes);
+            
+            network.fit();
+        }
+        
+        // affiche classement influence
+        function showInfluenceRanking(nodes) {
+            const top10 = nodes.slice(0, 10);
+            const rankHtml = top10.map((node, index) => `
+                <div style="padding: 8px 12px; background: ${index < 3 ? '#fef3c7' : '#f8fafc'}; border-radius: 8px; margin: 4px 0; cursor: pointer; display: flex; justify-content: space-between;" 
+                     onclick="focusNode(${node.id})">
+                    <span>
+                        <span style="font-weight: 700; color: ${index === 0 ? '#FFD700' : index === 1 ? '#C0C0C0' : index === 2 ? '#CD7F32' : '#666'};">${index + 1}.</span>
+                        <span style="color: #333; font-weight: 600;">${node.label}</span>
+                    </span>
+                    <span style="color: #8B5CF6; font-weight: 600;">${Math.round(node.influence)}parties</span>
+                </div>
+            `).join('');
+            
+            // Ajoute des notes explicatives
+            const explainHtml = `
+                <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+                    <p style="font-size: 12px; color: #8a8f98; margin: 0 0 8px 0;">
+                        <strong>Note :</strong>Influence = connexions + citations.
+                    </p>
+                    <p style="font-size: 11px; color: #62666d; margin: 0;">
+                        influence = Poids de connexion×40% + Poids de citation×60%。Plus le nœud est gros, plus il est rouge = Plus influent = nœud central du graphe.
+                    </p>
+                </div>
+            `;
+            
+            document.getElementById('nodeTitle').textContent = 'influence排行榜';
+            document.getElementById('nodeCategory').textContent = 'Top 10 核心ConnaissancesNœud';
+            document.getElementById('nodeCategory').style.backgroundColor = '#8B5CF6';
+            document.getElementById('nodeCategory').style.color = getContrastColor('#8B5CF6');
+            document.getElementById('nodeCategory').style.border = '1px solid ' + (isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)');
+            document.getElementById('nodePreview').innerHTML = rankHtml + explainHtml;
+            
+            // Utilisation CSS class Contrôle l'affichage (Linear style）
+            const modal = document.getElementById('nodeDetailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            modal.classList.add('open');
+            overlay.style.display = 'block';
+            
+            document.getElementById('status').innerHTML = 
+                '<span>●</span> Analyse d'influence finie - nœud central :' + (top10[0]?.label || 'Aucun') + ' (' + Math.round(top10[0]?.influence || 0) + 'parties)';
+        }
+        
+        // ========== Mode sombre ==========
+        // Mode sombre par défaut (fond initial #08090a）
+        let isDarkMode = true;
+        let isPathMode = false;
+        let pathStartNode = null;
+        let pathEndNode = null;
+        
+        function toggleDarkMode() {
+            isDarkMode = !isDarkMode;
+            
+            if (isDarkMode) {
+                // Mode sombre：UI Style
+                document.body.style.background = '#08090a';
+                document.body.style.color = '#f7f8f8';
+                document.querySelector('.workspace').style.background = '#08090a';
+                document.querySelector('.header').style.background = '#0f1011';
+                document.querySelector('.header').style.border = '1px solid rgba(255,255,255,0.08)';
+                document.getElementById('searchInput').style.background = '#191a1b';
+                document.getElementById('searchInput').style.color = '#f7f8f8';
+                document.getElementById('searchInput').style.border = '1px solid rgba(255,255,255,0.06)';
+                document.getElementById('mynetwork').style.background = '#08090a';
+                document.getElementById('statsPanel').style.background = '#0f1011';
+                document.getElementById('statsPanel').style.color = '#8a8f98';
+                document.getElementById('statsPanel').style.border = '1px solid rgba(255,255,255,0.08)';
+                document.querySelector('#statsPanel h3').style.color = '#62666d';
+                document.querySelectorAll('.stat-item').forEach(item => {
+                    item.style.borderBottom = '1px solid rgba(255,255,255,0.03)';
+                });
+                document.querySelectorAll('.stat-value').forEach(val => {
+                    val.style.color = '#e8590c';  // orangeStatistiquesnbcar.
+                });
+                document.getElementById('nodeDetailsModal').style.background = '#191a1b';
+                document.getElementById('nodeDetailsModal').style.borderLeft = '1px solid rgba(255,255,255,0.08)';
+                document.getElementById('status').style.color = '#f7f8f8';
+                
+                // Met à jour le style de la page de détails (mode sombre)
+                document.getElementById('nodeTitle').style.color = '#f7f8f8';
+                document.getElementById('nodePreview').style.color = '#8a8f98';
+                document.getElementById('nodePreview').style.background = 'rgba(255,255,255,0.02)';
+                document.getElementById('nodePreview').style.border = '1px solid rgba(255,255,255,0.05)';
+                document.getElementById('nodeCategory').style.border = '1px solid rgba(255,255,255,0.15)';
+                
+                // Met à jour le style du bouton fermer (mode sombre)
+                document.querySelector('.close-modal').style.color = '#8a8f98';
+                document.querySelector('.close-modal').style.background = 'rgba(255,255,255,0.05)';
+                document.querySelector('.close-modal').style.border = '1px solid rgba(255,255,255,0.08)';
+                
+                // Met à jour le style des boutons du bas (mode sombre)
+                document.querySelector('.btn-open').style.color = '#f7f8f8';
+                document.querySelector('.btn-open').style.background = '#5e6ad2';
+                document.querySelector('.btn-close').style.color = '#8a8f98';
+                document.querySelector('.btn-close').style.background = 'rgba(255,255,255,0.05)';
+                
+                // Mise à jour sidebar Style (mode sombre)
+                document.getElementById('sidebar').style.background = '#0f1011';
+                document.getElementById('sidebar').style.border = '1px solid rgba(255,255,255,0.05)';
+                document.querySelectorAll('.sidebar-btn').forEach(btn => {
+                    btn.style.background = 'rgba(255,255,255,0.02)';
+                    btn.style.color = '#8a8f98';
+                    btn.style.border = '1px solid rgba(255,255,255,0.06)';
+                });
+                
+                // Mise à jour status Style (mode sombre)
+                document.getElementById('status').style.background = 'rgba(15, 16, 17, 0.9)';
+                document.getElementById('status').style.border = '1px solid rgba(255,255,255,0.05)';
+                // Mode sombre impose l'orange (plus visible)
+                document.getElementById('status').style.color = '#f97316';
+                
+                // Met à jour l'indice de raccourci (mode sombre)
+                document.querySelector('.shortcut-hint').style.background = '#0f1011';
+                document.querySelector('.shortcut-hint').style.color = '#62666d';
+                document.querySelectorAll('.shortcut-hint kbd').forEach(kbd => {
+                    kbd.style.background = 'rgba(255,255,255,0.08)';
+                    kbd.style.color = '#f7f8f8';
+                });
+                
+                // Met à jour le style des boutons de filtre (mode sombre) - distinguer actif/inactif
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    if (btn.classList.contains('active') || btn.classList.contains('primary')) {
+                        // État actif : conserve Linear indigo Surbrillance
+                        btn.style.background = '#5e6ad2';
+                        btn.style.color = '#ffffff';
+                        btn.style.border = '1px solid #5e6ad2';
+                    } else {
+                        // État normal : fond sombre
+                        btn.style.background = 'rgba(255,255,255,0.02)';
+                        btn.style.color = '#f7f8f8';
+                        btn.style.border = '1px solid rgba(255,255,255,0.06)';
+                    }
+                });
+                
+                // Met à jour la couleur du texte (blanc)
+                if (network) {
+                    network.setOptions({
+                        nodes: { font: { color: '#f7f8f8' } },
+                        edges: { color: { color: '#8a8f98' } }
+                    });
+                }
+                
+                document.getElementById('status').innerHTML = '<span>●</span> Mode sombreactivé';
+            } else {
+                // Mode clair：UI Style
+                document.body.style.background = '#f7f8f8';
+                document.body.style.color = '#1e293b';
+                document.querySelector('.workspace').style.background = '#f7f8f8';
+                document.querySelector('.header').style.background = '#ffffff';
+                document.querySelector('.header').style.border = '1px solid rgba(0,0,0,0.08)';
+                document.getElementById('searchInput').style.background = '#ffffff';
+                document.getElementById('searchInput').style.color = '#1e293b';
+                document.getElementById('searchInput').style.border = '1px solid rgba(0,0,0,0.06)';
+                document.getElementById('mynetwork').style.background = '#f7f8f8';
+                document.getElementById('statsPanel').style.background = '#ffffff';
+                document.getElementById('statsPanel').style.color = '#475569';
+                document.getElementById('statsPanel').style.border = '1px solid rgba(0,0,0,0.08)';
+                document.querySelector('#statsPanel h3').style.color = '#94a3b8';
+                document.querySelectorAll('.stat-item').forEach(item => {
+                    item.style.borderBottom = '1px solid rgba(0,0,0,0.03)';
+                });
+                document.querySelectorAll('.stat-value').forEach(val => {
+                    val.style.color = '#e8590c';  // orangeStatistiquesnbcar.
+                });
+                document.getElementById('nodeDetailsModal').style.background = '#ffffff';
+                document.getElementById('nodeDetailsModal').style.borderLeft = '1px solid rgba(0,0,0,0.08)';
+                document.getElementById('status').style.color = '#1e293b';
+                
+                // Met à jour le style de la page de détails (mode clair)
+                document.getElementById('nodeTitle').style.color = '#1e293b';
+                document.getElementById('nodePreview').style.color = '#64748b';
+                document.getElementById('nodePreview').style.background = 'rgba(0,0,0,0.02)';
+                document.getElementById('nodePreview').style.border = '1px solid rgba(0,0,0,0.05)';
+                document.getElementById('nodeCategory').style.border = '1px solid rgba(0,0,0,0.15)';
+                
+                // Met à jour le style du bouton fermer (mode clair)
+                document.querySelector('.close-modal').style.color = '#475569';
+                document.querySelector('.close-modal').style.background = 'rgba(0,0,0,0.05)';
+                document.querySelector('.close-modal').style.border = '1px solid rgba(0,0,0,0.08)';
+                
+                // Met à jour le style des boutons du bas (mode clair)
+                document.querySelector('.btn-open').style.color = '#1e293b';
+                document.querySelector('.btn-open').style.background = '#5e6ad2';
+                document.querySelector('.btn-close').style.color = '#475569';
+                document.querySelector('.btn-close').style.background = 'rgba(0,0,0,0.05)';
+                
+                // Mise à jour sidebar Style (mode clair)
+                document.getElementById('sidebar').style.background = '#ffffff';
+                document.getElementById('sidebar').style.border = '1px solid rgba(0,0,0,0.08)';
+                document.querySelectorAll('.sidebar-btn').forEach(btn => {
+                    btn.style.background = 'rgba(0,0,0,0.02)';
+                    btn.style.color = '#475569';
+                    btn.style.border = '1px solid rgba(0,0,0,0.06)';
+                });
+                
+                // Mise à jour status Style (mode clair)
+                document.getElementById('status').style.background = 'rgba(255, 255, 255, 0.9)';
+                document.getElementById('status').style.border = '1px solid rgba(0,0,0,0.08)';
+                // Mode clair utilise un orange foncé (visible)
+                document.getElementById('status').style.color = '#ea580c';
+                
+                // Met à jour l'indice de raccourci (mode clair)
+                document.querySelector('.shortcut-hint').style.background = '#ffffff';
+                document.querySelector('.shortcut-hint').style.color = '#94a3b8';
+                document.querySelectorAll('.shortcut-hint kbd').forEach(kbd => {
+                    kbd.style.background = 'rgba(0,0,0,0.08)';
+                    kbd.style.color = '#1e293b';
+                });
+                
+                // Met à jour le style des boutons de filtre (mode clair) - distinguer actif/inactif
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    if (btn.classList.contains('active') || btn.classList.contains('primary')) {
+                        // État actif : conserve Linear indigo Surbrillance
+                        btn.style.background = '#5e6ad2';
+                        btn.style.color = '#ffffff';
+                        btn.style.border = '1px solid #5e6ad2';
+                    } else {
+                        // État normal : fond clair
+                        btn.style.background = '#ffffff';
+                        btn.style.color = '#475569';
+                        btn.style.border = '1px solid rgba(0,0,0,0.06)';
+                    }
+                });
+                
+                // Met à jour la couleur du texte (noir)
+                if (network) {
+                    network.setOptions({
+                        nodes: { font: { color: '#1e293b' } },
+                        edges: { color: { color: '#94a3b8' } }
+                    });
+                }
+                
+                document.getElementById('status').innerHTML = '<span>●</span> Mode clairactivé';
+            }
+        }
+        
+        // ========== CheminTracéfonction ==========
+        function togglePathMode() {
+            isPathMode = !isPathMode;
+            pathStartNode = null;
+            pathEndNode = null;
+            
+            if (isPathMode) {
+                document.getElementById('status').innerHTML = '<span>●</span> Mode chemin activé - cliquez le premier nœud';
+                
+                // Affiche l'aide du mode chemin
+                const explainHtml = `
+                    <div style="padding: 12px;">
+                        <p style="font-size: 14px; color: #8a8f98; margin: 0 0 12px 0;">
+                            <strong>Mode traçage de chemin activé</strong>
+                        </p>
+                        <p style="font-size: 12px; color: #62666d; margin: 0 0 8px 0;">
+                            1. clic第一Nœudcomme<strong style="color: #F59E0B;">Départ</strong>
+                        </p>
+                        <p style="font-size: 12px; color: #62666d; margin: 0 0 8px 0;">
+                            2. clic第二Nœudcomme<strong style="color: #10B981;">Arrivée</strong>
+                        </p>
+                        <p style="font-size: 12px; color: #62666d; margin: 0;">
+                            Système将calcule两点间 de <strong style="color: #5e6ad2;">Plus court Wiki LienChemin</strong>
+                        </p>
+                    </div>
+                    <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+                        <p style="font-size: 11px; color: #62666d; margin: 0;">
+                            提示：再 foisclic"Chemin"bouton可退出CheminMode
+                        </p>
+                    </div>
+                `;
+                
+                document.getElementById('nodeTitle').textContent = 'CheminTracé';
+                document.getElementById('nodeCategory').textContent = 'ActionNote';
+                document.getElementById('nodeCategory').style.backgroundColor = '#F59E0B';
+                document.getElementById('nodeCategory').style.color = getContrastColor('#F59E0B');
+                document.getElementById('nodeCategory').style.border = '1px solid ' + (isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)');
+                document.getElementById('nodePreview').innerHTML = explainHtml;
+                
+                // Affiche une fenêtre
+                const modal = document.getElementById('nodeDetailsModal');
+                const overlay = document.getElementById('modalOverlay');
+                modal.classList.add('open');
+                overlay.style.display = 'block';
+                
+                // 恢复原始NœudStyle
+                resetGraphDisplay();
+            } else {
+                document.getElementById('status').innerHTML = '<span>●</span> CheminMode已Fermer';
+                closeModal();
+                resetGraphDisplay();
+            }
+        }
+        
+        // Réinitialiser l'affichage
+        function resetGraphDisplay() {
+            currentNodes.clear();
+            currentNodes.add(graphData.nodes.map(node => ({
+                id: node.id,
+                label: truncateLabel(node.label),
+                group: node.group,
+                title: node.tooltip,
+                shape: 'dot',
+                size: 25,
+                color: { background: getGroupColor(node.group), border: '#ffffff' }
+            })));
+            
+            currentEdges.clear();
+            currentEdges.add(graphData.edges.map(edge => ({
+                from: edge.from,
+                to: edge.to,
+                color: { color: '#999999' },
+                width: 2
+            })));
+        }
+        
+        // Gestion du clic de nœud en mode chemin
+        function handlePathModeClick(nodeId) {
+            if (!isPathMode) return;
+            
+            if (!pathStartNode) {
+                pathStartNode = nodeId;
+                const node = graphData.nodes.find(n => n.id == nodeId);
+                document.getElementById('status').innerHTML = 
+                    '<span>●</span> Départ :' + node.label + ' - clic第二Nœud';
+                
+                // Met en surbrillance le départ
+                network.body.data.nodes.update({
+                    id: nodeId,
+                    color: { background: '#F59E0B', border: '#D97706' },
+                    size: 35
+                });
+            } else if (!pathEndNode && nodeId !== pathStartNode) {
+                pathEndNode = nodeId;
+                const node = graphData.nodes.find(n => n.id == nodeId);
+                document.getElementById('status').innerHTML = 
+                    '<span>●</span> Arrivée :' + node.label + ' - Calcule dans le chemin...';
+                
+                // Met en surbrillance l'arrivée
+                network.body.data.nodes.update({
+                    id: nodeId,
+                    color: { background: '#10B981', border: '#059669' },
+                    size: 35
+                });
+                
+                // Calcule le plus court chemin
+                const path = findShortestPath(pathStartNode, pathEndNode);
+                if (path) {
+                    highlightPath(path);
+                }
+            }
+        }
+        
+        // BFS Plus courtCheminalgorithme
+        function findShortestPath(startId, endId) {
+            const edges = graphData.edges;
+            
+            // Construit la table d'adjacence
+            const adjacency = {};
+            graphData.nodes.forEach(node => {
+                adjacency[node.id] = [];
+            });
+            
+            edges.forEach(edge => {
+                adjacency[edge.from].push(edge.to);
+                adjacency[edge.to].push(edge.from);  // 双向
+            });
+            
+            // BFS
+            const queue = [[startId]];
+            const visited = new Set([startId]);
+            
+            while (queue.length > 0) {
+                const path = queue.shift();
+                const current = path[path.length - 1];
+                
+                if (current === endId) {
+                    return path;
+                }
+                
+                for (const neighbor of adjacency[current]) {
+                    if (!visited.has(neighbor)) {
+                        visited.add(neighbor);
+                        queue.push([...path, neighbor]);
+                    }
+                }
+            }
+            
+            return null;  // 没有Chemin
+        }
+        
+        // Met en surbrillance le chemin
+        function highlightPath(path) {
+            // Réinitialiser le graphe
+            resetGraphDisplay();
+            
+            // Met en surbrillance les nœuds du chemin
+            path.forEach(nodeId => {
+                network.body.data.nodes.update({
+                    id: nodeId,
+                    color: { background: '#F59E0B', border: '#D97706' },
+                    size: 35
+                });
+            });
+            
+            // Met en surbrillance départ et arrivée
+            network.body.data.nodes.update({
+                id: pathStartNode,
+                color: { background: '#EF4444', border: '#B91C1C' },
+                size: 40
+            });
+            network.body.data.nodes.update({
+                id: pathEndNode,
+                color: { background: '#10B981', border: '#059669' },
+                size: 40
+            });
+            
+            // Met en surbrillance les arêtes du chemin
+            for (let i = 0; i < path.length - 1; i++) {
+                const from = path[i];
+                const to = path[i + 1];
+                
+                // 找到对应 de Arête并Surbrillance
+                currentEdges.forEach(edge => {
+                    if ((edge.from == from && edge.to == to) || 
+                        (edge.from == to && edge.to == from)) {
+                        network.body.data.edges.update({
+                            id: edge.id,
+                            color: { color: '#F59E0B' },
+                            width: 4
+                        });
+                    }
+                });
+            }
+            
+            // AfficherCheminDétails
+            const startNode = graphData.nodes.find(n => n.id == pathStartNode);
+            const endNode = graphData.nodes.find(n => n.id == pathEndNode);
+            const pathNodes = path.map(id => graphData.nodes.find(n => n.id == id));
+            
+            document.getElementById('status').innerHTML = 
+                '<span>●</span> Chemin长°：' + (path.length - 1) + '  étapes | ' + startNode.label + ' → ' + endNode.label;
+            
+            // AfficherCheminpanneau détails
+            showPathDetails(pathNodes);
+        }
+        
+        // AfficherCheminDétails
+        function showPathDetails(pathNodes) {
+            const pathHtml = pathNodes.map((node, index) => `
+                <div style="padding: 8px 12px; background: ${index === 0 ? '#fee2e2' : index === pathNodes.length - 1 ? '#d1fae5' : '#fef3c7'}; border-radius: 8px; margin: 4px 0; cursor: pointer;" 
+                     onclick="focusNode(${node.id})">
+                    <span style="color: ${index === 0 ? '#EF4444' : index === pathNodes.length - 1 ? '#10B981' : '#F59E0B'}; font-weight: 700;">
+                        ${index === 0 ? 'Départ' : index === pathNodes.length - 1 ? 'Arrivée' : 'Relais'}
+                    </span>
+                    <span style="color: #333; font-weight: 600;">${node.label}</span>
+                </div>
+            `).join('');
+            
+            // Ajoute des notes explicatives
+            const explainHtml = `
+                <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+                    <p style="font-size: 12px; color: #8a8f98; margin: 0 0 8px 0;">
+                        <strong>Note :</strong>Affiche le plus court chemin entre deux points de connaissance.
+                    </p>
+                    <p style="font-size: 11px; color: #62666d; margin: 0;">
+                        Après traçage de chemin, cliquez deux nœuds à la suite ; le système utilisera BFS algorithme calcule le plus court chemin entre eux.Wiki LienChemin。
+                    </p>
+                </div>
+            `;
+            
+            document.getElementById('nodeTitle').textContent = 'Plus courtChemin';
+            document.getElementById('nodeCategory').textContent = `${pathNodes.length - 1} 步Connexion`;
+            document.getElementById('nodeCategory').style.backgroundColor = '#F59E0B';
+            document.getElementById('nodeCategory').style.color = getContrastColor('#F59E0B');
+            document.getElementById('nodeCategory').style.border = '1px solid ' + (isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)');
+            document.getElementById('nodePreview').innerHTML = pathHtml + explainHtml;
+            // Utilisation CSS class Contrôle l'affichage (Linear style）
+            const modal = document.getElementById('nodeDetailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            modal.classList.add('open');
+            overlay.style.display = 'block';
+        }
+        
+        // ========== ConnaissancesPop.°Statistiques ==========
+        // Utilisation localStorage Enregistre la popularité des clics
+        function recordClick(nodeId) {
+            const heatData = JSON.parse(localStorage.getItem('graphify_heat') || '{}');
+            heatData[nodeId] = (heatData[nodeId] || 0) + 1;
+            localStorage.setItem('graphify_heat', JSON.stringify(heatData));
+        }
+        
+        function getHeatData() {
+            return JSON.parse(localStorage.getItem('graphify_heat') || '{}');
+        }
+        
+        function showHeatmap() {
+            const heatData = getHeatData();
+            const staticNodes = graphData.nodes;
+            
+            // Calcule la popularité max
+            const maxHeat = Math.max(...Object.values(heatData), 1);
+            
+            // appuyezPop.°排序
+            const sortedNodes = staticNodes.map(node => ({
+                ...node,
+                heat: heatData[node.id] || 0
+            })).sort((a, b) => b.heat - a.heat);
+            
+            // Met à jour l'affichage - taille/couleur = popularité
+            currentNodes.clear();
+            currentNodes.add(sortedNodes.map(node => {
+                const heatLevel = node.heat / maxHeat;
+                const size = 20 + heatLevel * 40;  // 20-60
+                
+                // Gris(冷) → Rouge(Pop.)
+                const hue = 0;  // Rouge
+                const saturation = heatLevel * 100;
+                const lightness = 50 + (1 - heatLevel) * 30;  // 50-80
+                
+                return {
+                    id: node.id,
+                    label: truncateLabel(node.label),
+                    group: node.group,
+                    title: node.tooltip + '\nNb de clics: ' + node.heat,
+                    shape: 'dot',
+                    size: size,
+                    color: {
+                        background: node.heat > 0 
+                            ? `hsl(0, ${saturation}%, ${lightness}%)` 
+                            : '#cccccc',
+                        border: node.heat > 0 
+                            ? `hsl(0, ${saturation}%, ${lightness - 10}%)` 
+                            : '#999999'
+                    }
+                };
+            }));
+            
+            currentEdges.clear();
+            currentEdges.add(graphData.edges.map(edge => ({
+                from: edge.from,
+                to: edge.to,
+                color: { color: '#999999' },
+                width: 2
+            })));
+            
+            // AfficherPop.°排行榜
+            showHeatRanking(sortedNodes);
+            
+            network.fit();
+        }
+        
+        // AfficherPop.°排行榜
+        function showHeatRanking(nodes) {
+            const top10 = nodes.filter(n => n.heat > 0).slice(0, 10);
+            
+            let rankHtml = '';
+            if (top10.length === 0) {
+                rankHtml = '<div style="padding: 12px; color: #666; text-align: center;">Aucun clic enregistré<br><small>clicNœud开始记录Pop.°</small></div>';
+            } else {
+                rankHtml = top10.map((node, index) => `
+                    <div style="padding: 8px 12px; background: linear-gradient(135deg, #fdf2f8, #fce7f3); border-radius: 8px; margin: 4px 0; cursor: pointer; display: flex; justify-content: space-between;" 
+                         onclick="focusNode(${node.id})">
+                        <span>
+                            <span style="font-weight: 700; color: #EC4899;">${index + 1}.</span>
+                            <span style="color: #333; font-weight: 600;">${node.label}</span>
+                        </span>
+                        <span style="color: #EC4899; font-weight: 600;">${node.heat} fois</span>
+                    </div>
+                `).join('');
+            }
+            
+            document.getElementById('nodeTitle').textContent = 'ConnaissancesPop.°Statistiques';
+            document.getElementById('nodeCategory').textContent = 'Top 10 Pop.Connaissances';
+            document.getElementById('nodeCategory').style.backgroundColor = '#EC4899';
+            document.getElementById('nodeCategory').style.color = getContrastColor('#EC4899');
+            document.getElementById('nodeCategory').style.border = '1px solid ' + (isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)');
+            
+            // Ajoute des notes explicatives
+            const explainHtml = `
+                <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+                    <p style="font-size: 12px; color: #8a8f98; margin: 0 0 8px 0;">
+                        <strong>Note :</strong>Popularité = nb de clics sur les nœuds du graphe.
+                    </p>
+                    <p style="font-size: 11px; color: #62666d; margin: 0;">
+                        Plus le nœud est gros, plus il est rouge = Plus vous cliquez, plus ce point de connaissance vous intéresse. Données stockées localement.
+                    </p>
+                </div>
+                <button onclick="clearHeatData()" style="margin-top: 12px; padding: 8px 16px; background: rgba(239,68,153,0.1); border: 1px solid rgba(239,68,153,0.3); border-radius: 6px; color: #EC4899; font-size: 12px; cursor: pointer; width: 100%; transition: all 0.15s ease;">
+                    EffacerPop.°记录
+                </button>
+            `;
+            document.getElementById('nodePreview').innerHTML = rankHtml + explainHtml;
+            
+            // Page de popularité sans boutons en bas (cliquez un élément du classement pour y aller)
+            document.querySelector('.modal-actions').style.display = 'none';
+            
+            // Utilisation CSS class Contrôle l'affichage (Linear style）
+            const modal = document.getElementById('nodeDetailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            modal.classList.add('open');
+            overlay.style.display = 'block';
+            
+            document.getElementById('status').innerHTML = 
+                '<span>●</span> Popularité - enregistrements : ' + Object.keys(getHeatData()).length + ' Nœud de clic';
+        }
+        
+        // EffacerPop.°记录
+        function clearHeatData() {
+            localStorage.removeItem('graphify_heat');
+            document.getElementById('status').innerHTML = '<span>●</span> Pop.°记录已Effacer';
+            showHeatmap();
+        }
+        
+        // ========== Relation线标注fonction ==========
+        let showingEdgeLabels = false;
+        
+        // RelationType定义
+        const edgeTypes = {
+            'wiki-link': { label: 'WikiLien', color: '#94a3b8', style: 'solid' },
+            'reference': { label: 'Citation', color: '#3b82f6', style: 'solid' },
+            'dependency': { label: 'Dépendance', color: '#f97316', style: 'dashed' },
+            'related': { label: 'Lié', color: '#22c55e', style: 'solid' },
+            'extends': { label: 'Extensions', color: '#8b5cf6', style: 'solid' },
+            'implements': { label: 'Implémentation', color: '#ec4899', style: 'dashed' }
+        };
+        
+        function showEdgeLabels() {
+            showingEdgeLabels = !showingEdgeLabels;
+            
+            if (showingEdgeLabels) {
+                // Ajoute label + style à chaque arête
+                const edgesWithLabels = graphData.edges.map(edge => {
+                    // Infère le type depuis les relations (règle simple)
+                    const fromNode = graphData.nodes.find(n => n.id == edge.from);
+                    const toNode = graphData.nodes.find(n => n.id == edge.to);
+                    
+                    // inférenceRelationType
+                    let type = 'wiki-link';  // Défaut
+                    
+                    // Les nœuds système sont généralement des dépendances
+                    if (toNode?.group === 'System' || toNode?.group === 'Tools') {
+                        type = 'dependency';
+                    }
+                    // 同typeNœudsont généralementLiéRelation
+                    else if (fromNode?.group === toNode?.group) {
+                        type = 'related';
+                    }
+                    // AI/ML LiéNœud
+                    else if (toNode?.group === 'AI-ML' || fromNode?.group === 'AI-ML') {
+                        type = 'reference';
+                    }
+                    
+                    const edgeStyle = edgeTypes[type];
+                    
+                    return {
+                        ...edge,
+                        label: edgeStyle.label,
+                        color: { color: edgeStyle.color },
+                        width: 2,
+                        dashes: edgeStyle.style === 'dashed',
+                        font: {
+                            color: edgeStyle.color,
+                            strokeWidth: 0,
+                            size: 12,
+                            align: 'middle'
+                        },
+                        smooth: {
+                            type: 'curvedCW',
+                            roundness: 0.2
+                        },
+                        arrows: {
+                            to: { enabled: true, scaleFactor: 0.8 }
+                        }
+                    };
+                });
+                
+                currentEdges.clear();
+                currentEdges.add(edgesWithLabels);
+                
+                document.getElementById('status').innerHTML = 
+                    '🔗 Relation标签已Afficher - WikiLien/Citation/Dépendance/Lié';
+                
+                // AfficherRelationTypeNote
+                showEdgeTypeLegend();
+            } else {
+                // Retire le tag, restaure le style d'origine
+                currentEdges.clear();
+                currentEdges.add(graphData.edges.map(edge => ({
+                    from: edge.from,
+                    to: edge.to,
+                    color: { color: '#999999' },
+                    width: 2,
+                    label: '',
+                    dashes: false
+                })));
+                
+                document.getElementById('status').innerHTML = '🔗 Relation标签已隐藏';
+            }
+        }
+        
+        // AfficherRelationTypeNote
+        function showEdgeTypeLegend() {
+            const legendHtml = Object.entries(edgeTypes).map(([key, style]) => `
+                <div style="padding: 8px 12px; background: #f8fafc; border-radius: 8px; margin: 4px 0; display: flex; align-items: center;">
+                    <div style="width: 30px; height: 4px; background: ${style.color}; ${style.style === 'dashed' ? 'background: repeating-linear-gradient(90deg, ${style.color}, ${style.color} 4px, transparent 4px, transparent 8px);' : ''} margin-right: 12px;"></div>
+                    <span style="color: ${style.color}; font-weight: 600;">${style.label}</span>
+                </div>
+            `).join('');
+            
+            // Ajoute des notes explicatives
+            const explainHtml = `
+                <div style="margin-top: 16px; padding: 12px; background: rgba(255,255,255,0.05); border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
+                    <p style="font-size: 12px; color: #8a8f98; margin: 0 0 8px 0;">
+                        <strong>Note :</strong>Les arêtes représentent différents types de relation.
+                    </p>
+                    <p style="font-size: 11px; color: #62666d; margin: 0;">
+                        Type de relation inféré auto depuis la catégorie.WikiLien是 Obsidian 中 de  [[Lien]]，Dépendance = outil/système ; 'lié' = association de même type de connaissance.
+                    </p>
+                </div>
+            `;
+            
+            document.getElementById('nodeTitle').textContent = 'RelationTypeNote';
+            document.getElementById('nodeCategory').textContent = 'ConnaissancesConnexionmode';
+            document.getElementById('nodeCategory').style.backgroundColor = '#64748B';
+            document.getElementById('nodeCategory').style.color = getContrastColor('#64748B');
+            document.getElementById('nodeCategory').style.border = '1px solid ' + (isDarkMode ? 'rgba(255,255,255,0.15)' : 'rgba(0,0,0,0.15)');
+            document.getElementById('nodePreview').innerHTML = legendHtml + explainHtml;
+            
+            // Utilisation CSS class Contrôle l'affichage (Linear style）
+            const modal = document.getElementById('nodeDetailsModal');
+            const overlay = document.getElementById('modalOverlay');
+            modal.classList.add('open');
+            overlay.style.display = 'block';
+        }
+        
+        // Initialisé au chargement
+        document.addEventListener('DOMContentLoaded', initGraph);
+        
+        // ESC  pour fermer le panneau de détails
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+        
+        // Raccourci clavier
+        document.addEventListener('keydown', function(e) {
+            // Ctrl/Cmd + K: 聚焦Rechercher框
+            if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+                e.preventDefault();
+                document.getElementById('searchInput').focus();
+                document.getElementById('searchInput').select();
+            }
+            
+            // Ctrl/Cmd + R: 刷nouveauGraphe
+            if ((e.ctrlKey || e.metaKey) && e.key === 'r') {
+                e.preventDefault();
+                location.reload();
+            }
+            
+            // Ctrl/Cmd + F: Focus la recherche (remplace le défaut)
+            if ((e.ctrlKey || e.metaKey) && e.key === 'f') {
+                e.preventDefault();
+                document.getElementById('searchInput').focus();
+                document.getElementById('searchInput').select();
+            }
+        });
+    </script>
+</html>
